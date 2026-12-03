@@ -236,19 +236,20 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
 .angela-cover-stack-action{color:var(--pink-deep);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:560px){.angela-cover-stack{grid-template-columns:1fr;gap:4px;padding:20px 16px;text-align:center}.angela-cover-stack-art{width:100%;height:190px}.angela-cover-stack-art img{top:5px;width:100px;height:141px}.angela-cover-stack-badge{align-self:center}}
 </style>
+<link rel="stylesheet" href="/author/assets/catalog-engine.css?v=20261203">
 </head>
 <body>
 <header>
  <div class="wrap nav">
   <a class="brand" href="#top">Angela <em>Davis</em></a>
   <nav class="links">
-   <a href="#books">Books</a><a href="#studies">Bible Growth Guides</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#live">Angela Davis Live</a>
+   <a href="#books">Books</a><a href="#studies">Study Vault</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#live">Angela Davis Live</a>
   </nav>
   <a class="btn btn-glow" href="#books">Shop Books</a>
   <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('mm').classList.toggle('open')">&#9776;</button>
  </div>
  <nav class="mobile-menu" id="mm" onclick="this.classList.remove('open')">
-  <a href="#books">Books</a><a href="#studies">Bible Growth Guides</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#live">Angela Davis Live</a>
+  <a href="#books">Books</a><a href="#studies">Study Vault</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#live">Angela Davis Live</a>
  </nav>
 </header>
 
@@ -261,7 +262,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
    <p class="lead">Scripture-based understanding for women who want to grow with purpose, depth and clarity, not confusion.</p>
    <div class="ctas">
     <a class="btn btn-glow" href="#books">Explore Her Books</a>
-    <a class="btn btn-plum" href="#studies">Browse Bible Growth Guides</a>
+    <a class="btn btn-plum" href="#studies">Enter the Study Vault</a>
    </div>
    <div class="sig">Real answers. Real growth. Real clarity.</div>
   </div>
@@ -284,12 +285,15 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
 <section class="bg-ivory" id="studies" aria-labelledby="bgg-title">
  <div class="wrap">
   <div style="text-align:center;max-width:800px;margin:0 auto 42px">
-   <div class="eyebrow">The Study Library</div>
+   <div class="eyebrow">The Study Vault</div>
    <h2 class="title" id="bgg-title">Bible Growth <em>Guides.</em></h2>
    <p class="body" style="margin:0 auto">Short, practical Scripture-based Bible Growth Guides by Apostle Angela Davis. Each digital guide is delivered after purchase.</p>
   </div>
 
-  <a class="angela-cover-stack" href="#angela-study-list" aria-label="View all Bible Growth Guides by Apostle Angela Davis">
+  <div class="adl-vault" id="adlVault"></div>
+  <div id="adlCatalogTop"></div>
+  <div class="adl-catalog" id="angela-study-list" aria-live="polite"></div>
+  <noscript><a class="angela-cover-stack" href="#angela-study-list" aria-label="View all Bible Growth Guides by Apostle Angela Davis">
    <span class="angela-cover-stack-art" aria-hidden="true">
     <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/stop-calling-it-a-season_Angela-Davis-Edition_2000x2828_0d44baf7-1a36-4946-9b39-dc2db1b9ddea.jpg?v=1795442838" data-bgg-handle="stop-calling-it-a-season-angela-davis-edition" alt="" loading="lazy">
     <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-fake-christian-checklist_Angela-Davis-Edition_2000x2828_ffb806a8-c071-4418-9dd0-e545c5867967.jpg?v=1795442848" data-bgg-handle="the-fake-christian-checklist-angela-davis-edition" alt="" loading="lazy">
@@ -438,7 +442,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
     <span class="angela-cover-stack-action">View all studies &rarr;</span>
    </span>
   </a>
-  <div class="bgg-grid" id="angela-study-list">
+<div class="bgg-grid">
    <article class="bgg-card">
     <a href="https://cj52jm-ie.myshopify.com/products/stop-calling-it-a-season-angela-davis-edition" aria-label="Shop Stop Calling It a Season"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/stop-calling-it-a-season_Angela-Davis-Edition_2000x2828_0d44baf7-1a36-4946-9b39-dc2db1b9ddea.jpg?v=1795442838" data-bgg-handle="stop-calling-it-a-season-angela-davis-edition" alt="Stop Calling It a Season study cover" loading="lazy"></a>
     <div class="bgg-info"><span class="eyebrow">Christian Living</span><h3>Stop Calling It a Season</h3><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/stop-calling-it-a-season-angela-davis-edition">Get It Now</a></div>
@@ -995,7 +999,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
     <a href="https://cj52jm-ie.myshopify.com/products/the-kingdom-experience-angela-davis-edition" aria-label="Shop The Kingdom Experience"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-kingdom-experience-angela-davis-edition-card-34.jpg" data-bgg-cover="the-kingdom-experience-angela-davis-edition" alt="The Kingdom Experience by Apostle Angela Davis study cover" loading="lazy"></a>
     <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>The Kingdom Experience</h3><p class="bgg-series">You Must Be Born Again into the Government of God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-kingdom-experience-angela-davis-edition">Get It Now</a></div>
    </article>
-  </div>
+  </div></noscript>
   <p class="bgg-store"><a class="btn btn-plum" href="https://cj52jm-ie.myshopify.com/collections/books">Visit IronPen Publishing Bookstore — Books</a></p>
  </div>
 </section>
@@ -1104,7 +1108,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
  <div class="wrap">
   <div class="grid">
    <div><div class="brand">Angela <em>Davis</em></div><p>Apostle, author, speaker and founder of InfluencHer. Scripture-based teaching for women who want to grow with purpose, depth and clarity.</p></div>
-   <div><h4>Explore</h4><a href="#books">Books</a><a href="#studies">Bible Growth Guides</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#watch">Watch</a></div>
+   <div><h4>Explore</h4><a href="#books">Books</a><a href="#studies">Study Vault</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#watch">Watch</a></div>
    <div><h4>Connect</h4><a href="https://angeladavislive.com">Angela Davis Live</a><a href="https://angeladavislive.com/influencHer">InfluencHer Conference</a><a href="https://www.youtube.com/@angeladavislive" target="_blank" rel="noopener">YouTube</a><a href="mailto:AngelaDavisLive@gmail.com">AngelaDavisLive@gmail.com</a></div>
   </div>
   <div class="legal"><span>© 2026 Angela Davis</span><span class="imprint"><picture><source type="image/webp" srcset="/author/assets/ironpen-mark-64.webp 1x, /author/assets/ironpen-mark-128.webp 2x"><img src="/author/assets/ironpen-mark-64.png" width="31" height="32" alt="" loading="lazy" decoding="async"></picture><span>Published by Iron Pen Publishing</span></span></div>
@@ -1166,5 +1170,6 @@ document.querySelectorAll('#studies img[data-bgg-handle]:not([src])').forEach(fu
  .catch(function(){img.alt='Cover available on the product page';});
 });
 </script>
+<script src="/author/assets/catalog-engine.js?v=20261203" defer></script>
 </body>
 </html>
