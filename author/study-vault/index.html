@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Vault | Bible Growth Guides by Apostle Angela Davis</title>
+<meta name="description" content="The Study Vault: search every Bible Growth Guide by Apostle Angela Davis by title, topic or Scripture reference.">
+<!-- LOCAL BUILD ONLY. Not deployed. Book links go to the Iron Pen Publishing Shopify store once titles are published (see STORE_LIVE below). -->
+<style>
+@font-face{font-family:'Playfair Display';src:url(/author/assets/fonts/playfair-display-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url(/author/assets/fonts/playfair-display-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url(/author/assets/fonts/playfair-display-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url(/author/assets/fonts/playfair-display-latin-600-italic.woff2) format('woff2');font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url(/author/assets/fonts/playfair-display-latin-700-normal.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url(/author/assets/fonts/playfair-display-latin-700-italic.woff2) format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'DM Sans';src:url(/author/assets/fonts/dm-sans-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'DM Sans';src:url(/author/assets/fonts/dm-sans-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'DM Sans';src:url(/author/assets/fonts/dm-sans-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'DM Sans';src:url(/author/assets/fonts/dm-sans-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+
+:root{
+ --plum:#2a0a1e; --plum-soft:#5a3a4c; --pink:#ff2d8d; --pink-deep:#d81b72; --pink-light:#ff80bf;
+ --blush:#fdf0f5; --blush-2:#fae3ec; --ivory:#fffaf8; --line:#f1d3e0;
+ --serif:'Playfair Display',Georgia,serif; --sans:'DM Sans','Segoe UI',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--plum);background:var(--ivory);font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.eyebrow{font-family:var(--sans);font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;color:var(--pink-deep);font-weight:700}
+h2.title{font-family:var(--serif);font-weight:600;font-size:clamp(2.3rem,4vw,3.4rem);line-height:1.12;margin:14px 0 18px;letter-spacing:-.01em}
+h2.title em{font-style:italic;color:var(--pink-deep)}
+p.body{font-size:1.1rem;color:var(--plum-soft);max-width:620px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:17px 32px;border-radius:999px;font-family:var(--sans);font-weight:600;font-size:1.02rem;letter-spacing:.01em;transition:transform .15s,background .15s,box-shadow .15s;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px)}
+.btn-glow{background:var(--pink);color:#fff;box-shadow:0 12px 30px rgba(255,45,141,.38)}
+.btn-glow:hover{background:var(--pink-deep)}
+.btn-plum{border:2px solid var(--plum);color:var(--plum);background:transparent}
+.btn-plum:hover{background:var(--plum);color:#fff}
+.btn-sm{padding:12px 20px;font-size:.92rem}
+section{padding:120px 0}
+.bg-ivory{background:var(--ivory)} .bg-blush{background:var(--blush)} .bg-white{background:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(255,250,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px}
+.brand{font-family:var(--serif);font-size:1.6rem;font-weight:600;letter-spacing:.01em}
+.brand em{font-style:italic;color:var(--pink-deep)}
+.links{display:flex;gap:34px;font-size:1.02rem;font-weight:500}
+.links a{position:relative;padding:6px 0}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--pink);transform:scaleX(0);transition:transform .2s}
+.links a:hover::after{transform:scaleX(1)}
+.nav .btn{padding:12px 24px;font-size:.95rem}
+.menu-btn{display:none;background:none;border:0;font-size:1.7rem;color:var(--plum)}
+.mobile-menu{display:none}
+
+/* hero */
+.hero{position:relative;background:#f9e1eb url('/author/assets/hero-atelier-blush.jpg') left center/cover no-repeat;overflow:hidden;padding:0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:24px;min-height:min(88vh,820px);max-width:1360px}
+.hero-photo{align-self:end;display:flex;justify-content:center;position:relative}
+.hero-photo img{position:relative;height:min(84vh,790px);width:auto;filter:drop-shadow(0 34px 44px rgba(90,10,50,.22))}
+.hero-copy{padding:70px 0 80px 8px}
+.pill{display:inline-block;background:#fff;color:var(--pink-deep);border:1px solid var(--line);font-weight:700;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;padding:9px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(216,27,114,.12)}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(3rem,5.4vw,5.4rem);line-height:1.04;letter-spacing:-.015em;margin:26px 0 24px;color:var(--plum)}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--pink-deep)}
+.hero .lead{font-size:1.24rem;line-height:1.65;color:var(--plum-soft);max-width:520px}
+.hero .ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:38px}
+.hero .sig{margin-top:40px;padding-top:24px;border-top:1px solid rgba(42,10,30,.14);font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--plum-soft)}
+
+/* books */
+.books{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 36px}
+.book{display:flex;flex-direction:column}
+.book .cover{background:linear-gradient(160deg,#fff,var(--blush-2));border-radius:20px;padding:40px 30px;display:flex;justify-content:center;transition:transform .25s,box-shadow .25s}
+.book:hover .cover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(216,27,114,.14)}
+.book .cover img{height:340px;width:auto;box-shadow:0 18px 34px rgba(42,10,30,.28);border-radius:3px}
+.book .series{margin-top:22px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--pink-deep);font-weight:700;min-height:1.2em}
+.book h3{font-family:var(--serif);font-weight:600;font-size:1.55rem;line-height:1.2;margin:6px 0 6px}
+.book .sub{font-family:var(--serif);font-style:italic;color:var(--plum-soft);font-size:1.02rem}
+.book .by{font-size:.92rem;color:var(--plum-soft);margin-top:8px}
+.book .row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px}
+.book .price{font-weight:700;font-size:1.05rem}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;font-weight:600;color:var(--plum-soft);background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pink-light)}
+.formats{font-size:.88rem;color:var(--plum-soft)}
+.store-note{margin-top:46px;font-size:1rem;color:var(--plum-soft);text-align:center}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:center}
+.about .portrait{border-radius:28px;overflow:hidden;box-shadow:0 30px 60px rgba(42,10,30,.14)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.fact{border-top:2px solid var(--pink);padding-top:14px}
+.fact b{display:block;font-family:var(--serif);font-size:1.25rem;font-weight:600}
+.fact span{font-size:.95rem;color:var(--plum-soft)}
+blockquote{margin-top:34px;font-family:var(--serif);font-style:italic;font-size:1.4rem;line-height:1.5;color:var(--plum);padding-left:24px;border-left:3px solid var(--pink)}
+blockquote cite{display:block;margin-top:10px;font-family:var(--sans);font-style:normal;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--plum-soft)}
+
+/* influencher (light rendition of the conference brand) */
+.inf{position:relative;overflow:hidden;background:linear-gradient(135deg,#fff 0%,#ffe6f1 55%,#ffd3e6 100%)}
+.inf::after{content:"";position:absolute;right:-160px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,45,141,.18),transparent 70%)}
+.inf .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center;position:relative;z-index:1}
+.inf h2.title{font-family:var(--sans);font-weight:800;letter-spacing:-.02em}
+.inf h2.title span{color:var(--pink)}
+.inf .photo{border-radius:28px;background:#fff;padding:14px;box-shadow:0 0 0 2px var(--pink-light),0 30px 60px rgba(255,45,141,.22)}
+.inf .photo img{border-radius:18px;width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;object-position:50% 20%}
+.leave{list-style:none;margin:30px 0 38px;display:grid;gap:4px}
+.leave li{display:flex;align-items:baseline;gap:18px;padding:14px 0;border-bottom:1px solid rgba(216,27,114,.18);font-weight:700;font-size:1.25rem}
+.leave li small{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--pink-deep);font-size:1rem;min-width:28px}
+.leave li span{color:var(--pink-deep)}
+.inf .ctas{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.note{font-size:.9rem;color:var(--plum-soft);margin-top:16px}
+
+/* speaking */
+.speaking .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.topics{display:grid;gap:16px}
+.topic{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 26px}
+.topic b{font-family:var(--serif);font-weight:600;font-size:1.25rem;display:block;margin-bottom:4px}
+.topic span{color:var(--plum-soft);font-size:1rem}
+
+/* live */
+.live .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.qs{display:grid;gap:14px}
+.qs a{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px;font-weight:600;font-size:1.05rem;transition:border-color .15s,transform .15s}
+.qs a:hover{border-color:var(--pink);transform:translateX(4px)}
+.qs a::after{content:"→";color:var(--pink-deep)}
+
+
+/* watch (YouTube) */
+.watch .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.watch .player{position:relative;border-radius:28px;background:#fff;padding:14px;box-shadow:0 0 0 2px var(--pink-light),0 30px 60px rgba(255,45,141,.18)}
+.watch .player .frame{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:var(--plum)}
+.watch .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch .ctas{display:flex;gap:14px;flex-wrap:wrap}
+/* shared calling */
+.shared .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.shared .photo{border-radius:28px;overflow:hidden;background:#111;box-shadow:0 30px 60px rgba(42,10,30,.18)}
+
+/* footer */
+footer{background:var(--blush-2);color:var(--plum);padding:80px 0 36px;border-top:1px solid var(--line)}
+footer .grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:50px}
+footer .brand{font-size:1.8rem}
+footer p{color:var(--plum-soft);margin-top:12px;max-width:380px}
+footer h4{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--pink-deep);margin-bottom:14px}
+footer a{display:block;padding:5px 0;color:var(--plum-soft)}
+footer a:hover{color:var(--pink-deep)}
+footer .legal{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;font-size:.85rem;color:var(--plum-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+footer .imprint{display:inline-flex;align-items:center;gap:10px;letter-spacing:.03em}
+footer .imprint img{display:block;width:31px;height:32px}
+
+/* modal for unpublished titles */
+dialog{border:0;border-radius:24px;padding:0;max-width:560px;width:92vw;box-shadow:0 40px 80px rgba(42,10,30,.3)}
+dialog::backdrop{background:rgba(42,10,30,.45)}
+.dlg{display:grid;grid-template-columns:150px 1fr;gap:26px;padding:30px}
+.dlg img{width:150px;box-shadow:0 12px 24px rgba(42,10,30,.25)}
+.dlg h3{font-family:var(--serif);font-size:1.5rem;line-height:1.2}
+.dlg p{font-size:.98rem;color:var(--plum-soft);margin-top:8px}
+.dlg .close{margin-top:18px}
+
+/* responsive */
+@media (max-width:1000px){
+ .links,.nav .btn{display:none}.menu-btn{display:block}
+ .mobile-menu.open{display:grid;gap:4px;padding:10px 32px 24px;background:var(--ivory);border-bottom:1px solid var(--line)}
+ .mobile-menu a{padding:12px 0;font-size:1.1rem;font-weight:500;border-bottom:1px solid var(--line)}
+ .hero{background-position:25% center}
+ .hero .wrap{grid-template-columns:1fr;min-height:auto;gap:0;padding-top:8px}
+ .hero-photo img{height:auto;width:min(84vw,380px)}
+ .hero-copy{padding:10px 0 56px}
+ .hero h1{font-size:clamp(2.5rem,10.5vw,3.4rem);margin:18px 0 16px}
+ .hero .lead{font-size:1.1rem}
+ .hero .ctas{margin-top:26px}
+ section{padding:80px 0}
+ .books{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 18px}
+ .book .cover{padding:24px 14px}.book .cover img{height:220px}
+ .book h3{font-size:1.2rem}.book .sub{font-size:.92rem}
+ .about .wrap,.inf .wrap,.speaking .wrap,.live .wrap,.shared .wrap{grid-template-columns:1fr;gap:44px}
+ .facts{grid-template-columns:1fr 1fr}
+ footer .grid{grid-template-columns:1fr;gap:30px}
+}
+@media (max-width:480px){
+ body{font-size:17px}
+ .wrap{padding:0 22px}
+ .nav{height:70px}.brand{font-size:1.4rem}
+ .hero-photo{height:318px;overflow:hidden;align-items:flex-start}
+ .hero-photo img{width:min(76vw,296px);filter:none}
+ .hero-copy{padding-top:14px}
+ .pill{font-size:.66rem;padding:7px 14px;letter-spacing:.16em}
+ .hero .lead{font-size:1.02rem;line-height:1.55}
+ .hero h1{margin:12px 0 10px;font-size:2.35rem;line-height:1.06}
+ .hero .ctas{margin-top:18px;gap:10px}
+ .hero .ctas .btn{flex:1 1 100%}
+ .hero .sig{margin-top:30px}
+ .book .cover img{height:180px}
+ .book .row{gap:8px}.status{font-size:.8rem;padding:7px 12px}
+ .facts{grid-template-columns:1fr}
+ .leave li{display:block;font-size:1.12rem}.leave li small{margin-right:10px}
+ .book .series{font-size:.68rem;letter-spacing:.12em}
+ .book .row .status{display:none}
+ .dlg{grid-template-columns:1fr;text-align:left}.dlg img{width:120px}
+ .btn{padding:16px 26px}
+}
+
+/* Bible Growth Guides — Angela's pink/ivory storefront treatment */
+#studies{padding:88px 0;background:#fffaf8}
+.bgg-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.bgg-card{background:white;border:1px solid #f1d3e0;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(42,10,30,.08);display:flex;flex-direction:column}
+.bgg-card>a{display:block;background:#fdf0f5;aspect-ratio:2000/2828;overflow:hidden}
+.bgg-card img{display:block;width:100%;height:100%;object-fit:cover}
+.bgg-info{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.bgg-info .eyebrow{font-size:10px;letter-spacing:.14em}
+.bgg-info h3{font-family:var(--serif);color:var(--plum);font-size:1.3rem;line-height:1.2}
+.bgg-series{font-size:.76rem;font-weight:600;color:var(--plum-soft);line-height:1.4}
+.bgg-edition-badge{align-self:flex-start;display:inline-block;background:var(--plum);color:white;border-radius:999px;padding:7px 12px;font-size:10px;font-weight:700;letter-spacing:.07em}
+.bgg-card.bgg-complete>a{aspect-ratio:3/4}
+.bgg-author{font-size:.8rem;color:var(--plum-soft)}
+.bgg-price{color:var(--pink-deep);font-size:1.4rem;font-weight:700;margin-top:auto}
+.bgg-info .btn{width:100%;padding:12px 10px;text-align:center}
+.bgg-store{text-align:center;margin-top:35px}
+@media(max-width:1000px){.bgg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#studies{padding:60px 0}.bgg-grid{grid-template-columns:1fr}.bgg-card{max-width:440px;margin:auto;width:100%}}
+
+/* Angela Bible Growth Guides collection stack; existing product cards remain unchanged */
+.angela-cover-stack{display:grid;grid-template-columns:minmax(190px,300px) minmax(0,1fr);gap:32px;align-items:center;max-width:850px;margin:0 auto 44px;padding:24px 28px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(125deg,#fff,#fdf0f5);box-shadow:0 14px 35px rgba(90,10,50,.09);transition:transform .2s,box-shadow .2s}
+.angela-cover-stack:hover{transform:translateY(-3px);box-shadow:0 22px 42px rgba(90,10,50,.15)}
+.angela-cover-stack:focus-visible{outline:3px solid var(--pink-deep);outline-offset:4px}
+.angela-cover-stack-art{height:205px;position:relative;isolation:isolate;display:block}
+.angela-cover-stack-art img{position:absolute;top:8px;left:50%;width:114px;height:161px;object-fit:cover;border-radius:5px;border:2px solid #fff;box-shadow:0 11px 25px rgba(42,10,30,.32);transform-origin:bottom center;transition:transform .2s}
+.angela-cover-stack-art img:nth-child(1){transform:translateX(-105%) rotate(-16deg);z-index:1}
+.angela-cover-stack-art img:nth-child(2){transform:translateX(-74%) rotate(-8deg);z-index:2}
+.angela-cover-stack-art img:nth-child(3){transform:translateX(-39%) rotate(4deg);z-index:3}
+.angela-cover-stack-art img:nth-child(4){transform:translateX(-6%) rotate(13deg);z-index:4}
+.angela-cover-stack-copy{display:flex;flex-direction:column;gap:10px}
+.angela-cover-stack-badge{align-self:flex-start;padding:5px 13px;border-radius:30px;background:#fbd6e6;color:var(--pink-deep);font-size:.8rem;font-weight:700}
+.angela-cover-stack-title{font-family:var(--serif);font-size:clamp(1.5rem,2.5vw,2rem);font-weight:600;line-height:1.2}
+.angela-cover-stack-action{color:var(--pink-deep);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:560px){.angela-cover-stack{grid-template-columns:1fr;gap:4px;padding:20px 16px;text-align:center}.angela-cover-stack-art{width:100%;height:190px}.angela-cover-stack-art img{top:5px;width:100px;height:141px}.angela-cover-stack-badge{align-self:center}}
+</style>
+<link rel="stylesheet" href="/author/assets/catalog-engine.css?v=20261203d">
+<link rel="preload" as="image" href="/author/assets/vault/door-800.webp"><link rel="preload" as="image" href="/author/assets/vault/frame-1672.webp">
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="/author/">Angela <em>Davis</em></a>
+  <nav class="links">
+   <a href="/author/#books">Books</a><a href="/author/study-vault/" aria-current="page">Study Vault</a><a href="/author/#about">About Angela</a><a href="/author/#influencher">InfluencHer</a><a href="/author/#speaking">Speaking</a><a href="/author/#live">Angela Davis Live</a>
+  </nav>
+  <a class="btn btn-glow" href="/author/#books">Shop Books</a>
+  <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('mm').classList.toggle('open')">&#9776;</button>
+ </div>
+ <nav class="mobile-menu" id="mm" onclick="this.classList.remove('open')">
+  <a href="/author/#books">Books</a><a href="/author/study-vault/" aria-current="page">Study Vault</a><a href="/author/#about">About Angela</a><a href="/author/#influencher">InfluencHer</a><a href="/author/#speaking">Speaking</a><a href="/author/#live">Angela Davis Live</a>
+ </nav>
+</header>
+<main>
+<section class="bg-ivory" id="studies" style="padding-top:48px" aria-labelledby="bgg-title">
+ <div class="wrap">
+  <div style="text-align:center;max-width:800px;margin:0 auto 42px">
+   <div class="eyebrow">The Study Vault</div>
+   <h2 class="title" id="bgg-title">Bible Growth <em>Guides.</em></h2>
+   <p class="body" style="margin:0 auto">Short, practical Scripture-based Bible Growth Guides by Apostle Angela Davis. Each digital guide is delivered after purchase.</p>
+  </div>
+
+  <div class="adl-vault" id="adlVault"></div>
+  <script src="/author/assets/catalog-engine.js?v=20261203d"></script>
+  <div id="adlCatalogTop"></div>
+  <div class="adl-catalog" id="angela-study-list" aria-live="polite"></div>
+  <noscript><a class="angela-cover-stack" href="#studies" aria-label="View all Bible Growth Guides by Apostle Angela Davis">
+   <span class="angela-cover-stack-art" aria-hidden="true">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/stop-calling-it-a-season_Angela-Davis-Edition_2000x2828_0d44baf7-1a36-4946-9b39-dc2db1b9ddea.jpg?v=1795442838" data-bgg-handle="stop-calling-it-a-season-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-fake-christian-checklist_Angela-Davis-Edition_2000x2828_ffb806a8-c071-4418-9dd0-e545c5867967.jpg?v=1795442848" data-bgg-handle="the-fake-christian-checklist-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/why-your-faith-isnt-working_Angela-Davis-Edition_2000x2828_21156799-125d-4af8-a912-ad935fe493e2.jpg?v=1795442850" data-bgg-handle="why-your-faith-isnt-working-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/when-prayer-feels-dead_Angela-Davis-Edition_2000x2828_149f4b22-1103-4027-83fc-b633f814abe5.jpg?v=1795442853" data-bgg-handle="when-prayer-feels-dead-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/how-to-pray-to-god_Angela-Davis-Edition_COVER_1024x1536_fa5836f2-5b0a-4db3-8585-3064d0b91919.png?v=1795453038" data-bgg-handle="how-to-pray-to-god-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Mammon_Prostrate_Cover_APPROVED.png?v=1795458500" data-bgg-handle="the-god-called-mammon-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Great_Debate_Cover_APPROVED.png?v=1795460339" data-bgg-handle="the-great-debate-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Called_Is_Not_Chosen_Cover_APPROVED.png?v=1795463826" data-bgg-handle="called-is-not-chosen-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Not_My_Will_Cover_APPROVED.png?v=1795465284" data-bgg-handle="not-my-will-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Be_Ye_Sanctified_Cover_APPROVED.png?v=1795467127" data-bgg-handle="be-ye-sanctified-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Possess_Your_Vessel_Cover_APPROVED.png?v=1795468903" data-bgg-handle="possess-your-vessel-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Complete_Edition_Cover.png?v=1795469717" data-bgg-handle="the-few-the-proud-the-chosen-complete-edition-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Truth_On_Trial_Cover_APPROVED.png?v=1795472141" data-bgg-handle="truth-on-trial-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Proper_Partnership_Cover_APPROVED.png?v=1795476163" data-bgg-handle="the-power-of-proper-partnership-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Growth_Has_a_Cost_Cover_APPROVED.png?v=1795479321" data-bgg-handle="growth-has-a-cost-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Grow_Hard_or_Go_Home_Cover_APPROVED.png?v=1795486610" data-bgg-handle="grow-hard-or-go-home-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Build_My_Church_Cover_APPROVED.png?v=1795486614" data-bgg-handle="build-my-church-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Get_Committed_Cover_APPROVED.png?v=1795487683" data-bgg-handle="get-committed-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Kings_Court_Cover_APPROVED.png?v=1795487684" data-bgg-handle="the-kings-court-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Purpose_of_Protocol_Cover_APPROVED.png?v=1795487686" data-bgg-handle="purpose-of-protocol-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Understanding_First_Fruit_Cover_APPROVED.png?v=1795532036" data-bgg-handle="understanding-first-fruit-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Its_Going_to_Rain_Cover_APPROVED.png?v=1795532038" data-bgg-handle="its-going-to-rain-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Last_Laugh_Cover_APPROVED.png?v=1795532040" data-bgg-handle="the-last-laugh-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_And_God_Said_Cover_APPROVED.png?v=1795532041" data-bgg-handle="and-god-said-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_I_Cant_Come_Down_Cover_APPROVED.png?v=1795532043" data-bgg-handle="i-cant-come-down-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Fear_Factor_Cover_APPROVED.png?v=1795543705" data-bgg-handle="the-fear-factor-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Keep_On_Moving_Cover_APPROVED.png?v=1795543707" data-bgg-handle="keep-on-moving-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Watch_What_You_Say_Cover_APPROVED.png?v=1795543709" data-bgg-handle="watch-what-you-say-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Connect_the_Dots_Cover_APPROVED.png?v=1795543711" data-bgg-handle="connect-the-dots-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Mirror_Mirror_on_the_Wall_Cover_APPROVED.png?v=1795543713" data-bgg-handle="mirror-mirror-on-the-wall-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Quitters_Never_Win_Cover_APPROVED.png?v=1795557339" data-bgg-handle="quitters-never-win-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Built_to_Last_Cover_APPROVED.png?v=1795557342" data-bgg-handle="built-to-last-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Assassination_Attempt_Cover_APPROVED.png?v=1795557343" data-bgg-handle="the-assassination-attempt-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Minority_Report_Cover_APPROVED.png?v=1795557345" data-bgg-handle="the-minority-report-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_As_for_Me_and_My_House_Cover_APPROVED.png?v=1795557347" data-bgg-handle="as-for-me-and-my-house-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Gods_Calling_You_Cover_APPROVED.png?v=1795565804" data-bgg-handle="gods-calling-you-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_God_of_Order_Cover_APPROVED.png?v=1795565806" data-bgg-handle="god-of-order-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Mountaintop_Anointing_Cover_APPROVED.png?v=1795565808" data-bgg-handle="mountaintop-anointing-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Frustrated_Grace_Cover_APPROVED.png?v=1795565810" data-bgg-handle="frustrated-grace-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Ichabod_Cover_APPROVED.png?v=1795565811" data-bgg-handle="ichabod-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Mishandled_God_Cover_APPROVED.png?v=1795580665" data-bgg-handle="the-mishandled-god-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Blessing_of_Brokenness_Cover_APPROVED.png?v=1795580667" data-bgg-handle="the-blessing-of-brokenness-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Dont_Waste_Your_Wilderness_Cover_APPROVED.png?v=1795580669" data-bgg-handle="dont-waste-your-wilderness-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Church_Gone_Wild_Cover_APPROVED.png?v=1795580670" data-bgg-handle="church-gone-wild-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_99_and_a_Half_Wont_Do_Cover_APPROVED.png?v=1795580672" data-bgg-handle="99-and-a-half-wont-do-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Just_Do_Your_Job_Cover_APPROVED.png?v=1795618293" data-bgg-handle="just-do-your-job-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Law_You_Cannot_Pray_Around_Cover_APPROVED.png?v=1795618295" data-bgg-handle="the-law-you-cannot-pray-around-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Unbreakable_Cover_APPROVED.png?v=1795618297" data-bgg-handle="unbreakable-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_You_Shall_Not_Fail_Cover_APPROVED.png?v=1795618299" data-bgg-handle="you-shall-not-fail-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Rejected_God_Cover_APPROVED.png?v=1795618300" data-bgg-handle="the-rejected-god-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/character-test-angela-davis-edition-card-34.jpg" data-bgg-cover="character-test-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/what-is-man-angela-davis-edition-card-34.jpg" data-bgg-cover="what-is-man-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/from-information-to-revelation-angela-davis-edition-card-34.jpg" data-bgg-cover="from-information-to-revelation-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/friends-choose-wisely-angela-davis-edition-card-34.jpg" data-bgg-cover="friends-choose-wisely-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-resurrection-angela-davis-edition-card-34.jpg" data-bgg-cover="the-resurrection-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/pushed-out-on-purpose-angela-davis-edition-card-34.jpg" data-bgg-cover="pushed-out-on-purpose-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/a-word-of-focus-angela-davis-edition-card-34.jpg" data-bgg-cover="a-word-of-focus-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/top-priority-angela-davis-edition-card-34.jpg" data-bgg-cover="top-priority-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/identity-shift-angela-davis-edition-card-34.jpg" data-bgg-cover="identity-shift-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-power-of-your-yes-angela-davis-edition-card-34.jpg" data-bgg-cover="the-power-of-your-yes-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/no-vision-certain-death-angela-davis-edition-card-34.jpg" data-bgg-cover="no-vision-certain-death-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/this-kind-angela-davis-edition-card-34.jpg" data-bgg-cover="this-kind-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/activate-your-faith-angela-davis-edition-card-34.jpg" data-bgg-cover="activate-your-faith-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/secret-identities-angela-davis-edition-card-34.jpg" data-bgg-cover="secret-identities-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/its-the-small-things-angela-davis-edition-card-34.jpg" data-bgg-cover="its-the-small-things-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/why-do-i-need-to-get-saved-angela-davis-edition-card-34.jpg" data-bgg-cover="why-do-i-need-to-get-saved-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/im-about-business-angela-davis-edition-card-34.jpg" data-bgg-cover="im-about-business-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/one-voice-one-heart-one-vision-angela-davis-edition-card-34.jpg" data-bgg-cover="one-voice-one-heart-one-vision-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/feast-in-the-famine-angela-davis-edition-card-34.jpg" data-bgg-cover="feast-in-the-famine-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/answered-prayers-angela-davis-edition-card-34.jpg" data-bgg-cover="answered-prayers-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/in-trouble-with-god-angela-davis-edition-card-34.jpg" data-bgg-cover="in-trouble-with-god-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/power-of-poverty-angela-davis-edition-card-34.jpg" data-bgg-cover="power-of-poverty-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/im-expecting-something-angela-davis-edition-card-34.jpg" data-bgg-cover="im-expecting-something-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/qualified-for-a-miracle-angela-davis-edition-card-34.jpg" data-bgg-cover="qualified-for-a-miracle-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/need-a-light-angela-davis-edition-card-34.jpg" data-bgg-cover="need-a-light-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/eyes-that-can-see-angela-davis-edition-card-34.jpg" data-bgg-cover="eyes-that-can-see-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/destroying-the-stronghold-angela-davis-edition-card-34.jpg" data-bgg-cover="destroying-the-stronghold-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/problem-solver-angela-davis-edition-card-34.jpg" data-bgg-cover="problem-solver-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/never-bow-down-angela-davis-edition-card-34.jpg" data-bgg-cover="never-bow-down-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/storms-of-life-angela-davis-edition-card-34.jpg" data-bgg-cover="storms-of-life-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/its-a-thin-line-angela-davis-edition-card-34.jpg" data-bgg-cover="its-a-thin-line-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/im-gifted-angela-davis-edition-card-34.jpg" data-bgg-cover="im-gifted-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/till-death-do-us-part-angela-davis-edition-card-34.jpg" data-bgg-cover="till-death-do-us-part-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/purpose-over-everything-angela-davis-edition-card-34.jpg" data-bgg-cover="purpose-over-everything-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/pursuing-righteousness-angela-davis-edition-card-34.jpg" data-bgg-cover="pursuing-righteousness-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/reinforcing-the-right-mind-angela-davis-edition-card-34.jpg" data-bgg-cover="reinforcing-the-right-mind-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/its-my-time-angela-davis-edition-card-34.jpg" data-bgg-cover="its-my-time-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/what-if-angela-davis-edition-card-34.jpg" data-bgg-cover="what-if-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/ears-that-can-hear-angela-davis-edition-card-34.jpg" data-bgg-cover="ears-that-can-hear-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/choose-him-angela-davis-edition-card-34.jpg" data-bgg-cover="choose-him-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/im-just-a-nobody-angela-davis-edition-card-34.jpg" data-bgg-cover="im-just-a-nobody-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/in-spirit-and-in-truth-angela-davis-edition-card-34-v2.jpg" data-bgg-cover="in-spirit-and-in-truth-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/god-over-everything-angela-davis-edition-card-34.jpg" data-bgg-cover="god-over-everything-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/2-blind-2-see-angela-davis-edition-card-34.jpg" data-bgg-cover="2-blind-2-see-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/how-excellent-angela-davis-edition-card-34.jpg" data-bgg-cover="how-excellent-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/when-faith-comes-angela-davis-edition-card-34.jpg" data-bgg-cover="when-faith-comes-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/to-obey-angela-davis-edition-card-34.jpg" data-bgg-cover="to-obey-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/fight-2-be-faithful-angela-davis-edition-card-34.jpg" data-bgg-cover="fight-2-be-faithful-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/fueled-by-faith-angela-davis-edition-card-34.jpg" data-bgg-cover="fueled-by-faith-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/living-unoffended-angela-davis-edition-card-34.jpg" data-bgg-cover="living-unoffended-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-key-to-your-keys-angela-davis-edition-card-34.jpg" data-bgg-cover="the-key-to-your-keys-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/spiritual-momentum-angela-davis-edition-card-34.jpg" data-bgg-cover="spiritual-momentum-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-foolish-things-angela-davis-edition-card-34.jpg" data-bgg-cover="the-foolish-things-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/pay-the-price-angela-davis-edition-card-34.jpg" data-bgg-cover="pay-the-price-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/abiding-in-him-angela-davis-edition-card-34.jpg" data-bgg-cover="abiding-in-him-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/birthing-under-pressure-angela-davis-edition-card-34.jpg" data-bgg-cover="birthing-under-pressure-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/under-the-right-authority-angela-davis-edition-card-34.jpg" data-bgg-cover="under-the-right-authority-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/for-whom-it-is-prepared-angela-davis-edition-card-34.jpg" data-bgg-cover="for-whom-it-is-prepared-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/trusted-with-a-trial-angela-davis-edition-card-34.jpg" data-bgg-cover="trusted-with-a-trial-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/baptized-by-god-angela-davis-edition-card-34.jpg" data-bgg-cover="baptized-by-god-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-laws-of-marriage-angela-davis-edition-card-34.jpg" data-bgg-cover="the-laws-of-marriage-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-power-of-a-trusted-voice-angela-davis-edition-card-34.jpg" data-bgg-cover="the-power-of-a-trusted-voice-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/adopted-for-the-king-angela-davis-edition-card-34.jpg" data-bgg-cover="adopted-for-the-king-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/whats-love-got-to-do-with-it-angela-davis-edition-card-34.jpg" data-bgg-cover="whats-love-got-to-do-with-it-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/members-of-the-body-angela-davis-edition-card-34.jpg" data-bgg-cover="members-of-the-body-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/no-empty-hands-angela-davis-edition-card-34.jpg" data-bgg-cover="no-empty-hands-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-power-of-generosity-angela-davis-edition-card-34.jpg" data-bgg-cover="the-power-of-generosity-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/one-for-all-and-all-for-one-angela-davis-edition-card-34.jpg" data-bgg-cover="one-for-all-and-all-for-one-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/its-in-the-book-angela-davis-edition-card-34.jpg" data-bgg-cover="its-in-the-book-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/getting-to-understand-god-angela-davis-edition-card-34.jpg" data-bgg-cover="getting-to-understand-god-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/patty-cake-angela-davis-edition-card-34.jpg" data-bgg-cover="patty-cake-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/fully-committed-angela-davis-edition-card-34.jpg" data-bgg-cover="fully-committed-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-year-of-the-fathers-business-angela-davis-edition-card-34.jpg" data-bgg-cover="the-year-of-the-fathers-business-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/thy-word-angela-davis-edition-card-34.jpg" data-bgg-cover="thy-word-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/why-god-created-the-church-angela-davis-edition-card-34.jpg" data-bgg-cover="why-god-created-the-church-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/spiritual-balance-angela-davis-edition-card-34.jpg" data-bgg-cover="spiritual-balance-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/fit-4-the-kingdom-angela-davis-edition-card-34.jpg" data-bgg-cover="fit-4-the-kingdom-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/youre-not-deep-enough-angela-davis-edition-card-34.jpg" data-bgg-cover="youre-not-deep-enough-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/representation-by-the-sons-angela-davis-edition-card-34.jpg" data-bgg-cover="representation-by-the-sons-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/life-in-the-spirit-angela-davis-edition-card-34.jpg" data-bgg-cover="life-in-the-spirit-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/grown-folk-stuff-angela-davis-edition-card-34.jpg" data-bgg-cover="grown-folk-stuff-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/grown-folk-business-angela-davis-edition-card-34.jpg" data-bgg-cover="grown-folk-business-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-right-diet-angela-davis-edition-card-34.jpg" data-bgg-cover="the-right-diet-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/im-coming-out-angela-davis-edition-card-34.jpg" data-bgg-cover="im-coming-out-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-assignment-of-the-kingdom-angela-davis-edition-card-34.jpg" data-bgg-cover="the-assignment-of-the-kingdom-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/revealing-the-kingdom-angela-davis-edition-card-34.jpg" data-bgg-cover="revealing-the-kingdom-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-wrong-love-angela-davis-edition-card-34.jpg" data-bgg-cover="the-wrong-love-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/laws-to-uncover-the-truth-angela-davis-edition-card-34.jpg" data-bgg-cover="laws-to-uncover-the-truth-angela-davis-edition" alt="" loading="lazy">
+    <img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-kingdom-experience-angela-davis-edition-card-34.jpg" data-bgg-cover="the-kingdom-experience-angela-davis-edition" alt="" loading="lazy">
+   </span>
+   <span class="angela-cover-stack-copy">
+    <span class="angela-cover-stack-badge" id="angela-study-count">4 Bible Growth Guides</span>
+    <span class="angela-cover-stack-title">Explore Angela's Study Library</span>
+    <span>Practical Scripture-based guides, with more to come.</span>
+    <span class="angela-cover-stack-action">View all studies &rarr;</span>
+   </span>
+  </a>
+<div class="bgg-grid">
+   <article class="bgg-card">
+    <a href="https://cj52jm-ie.myshopify.com/products/stop-calling-it-a-season-angela-davis-edition" aria-label="Shop Stop Calling It a Season"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/stop-calling-it-a-season_Angela-Davis-Edition_2000x2828_0d44baf7-1a36-4946-9b39-dc2db1b9ddea.jpg?v=1795442838" data-bgg-handle="stop-calling-it-a-season-angela-davis-edition" alt="Stop Calling It a Season study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Christian Living</span><h3>Stop Calling It a Season</h3><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/stop-calling-it-a-season-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-fake-christian-checklist-angela-davis-edition" aria-label="Shop Fake Christian Checklist"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-fake-christian-checklist_Angela-Davis-Edition_2000x2828_ffb806a8-c071-4418-9dd0-e545c5867967.jpg?v=1795442848" data-bgg-handle="the-fake-christian-checklist-angela-davis-edition" alt="The Fake Christian Checklist study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Christian Living / Faith</span><h3>The Fake Christian Checklist</h3><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$1.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-fake-christian-checklist-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card">
+    <a href="https://cj52jm-ie.myshopify.com/products/why-your-faith-isnt-working-angela-davis-edition" aria-label="Shop Why Your Faith Isn't Working"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/why-your-faith-isnt-working_Angela-Davis-Edition_2000x2828_21156799-125d-4af8-a912-ad935fe493e2.jpg?v=1795442850" data-bgg-handle="why-your-faith-isnt-working-angela-davis-edition" alt="Why Your Faith Isn't Working study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith</span><h3>Why Your Faith Isn't Working</h3><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/why-your-faith-isnt-working-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card">
+    <a href="https://cj52jm-ie.myshopify.com/products/when-prayer-feels-dead-angela-davis-edition" aria-label="Shop When Prayer Feels Dead"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/when-prayer-feels-dead_Angela-Davis-Edition_2000x2828_149f4b22-1103-4027-83fc-b633f814abe5.jpg?v=1795442853" data-bgg-handle="when-prayer-feels-dead-angela-davis-edition" alt="When Prayer Feels Dead and How to Fix It study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Prayer</span><h3>When Prayer Feels Dead and How to Fix It</h3><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$2.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/when-prayer-feels-dead-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card">
+    <a href="https://cj52jm-ie.myshopify.com/products/how-to-pray-to-god-angela-davis-edition" aria-label="Shop How to Pray to God"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/how-to-pray-to-god_Angela-Davis-Edition_COVER_1024x1536_fa5836f2-5b0a-4db3-8585-3064d0b91919.png?v=1795453038" data-bgg-handle="how-to-pray-to-god-angela-davis-edition" alt="How to Pray to God by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith / Prayer</span><h3>How to Pray to God</h3><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/how-to-pray-to-god-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-god-called-mammon-angela-davis-edition" aria-label="Shop The god Called Mammon"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Mammon_Prostrate_Cover_APPROVED.png?v=1795458500" data-bgg-handle="the-god-called-mammon-angela-davis-edition" alt="The god Called Mammon by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>The god Called Mammon</h3><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-god-called-mammon-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-great-debate-angela-davis-edition" aria-label="Shop The Great Debate"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Great_Debate_Cover_APPROVED.png?v=1795460339" data-bgg-handle="the-great-debate-angela-davis-edition" alt="The Great Debate by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>The Great Debate</h3><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$5.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-great-debate-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card">
+    <a href="https://cj52jm-ie.myshopify.com/products/called-is-not-chosen-angela-davis-edition" aria-label="Shop Called Is Not Chosen"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Called_Is_Not_Chosen_Cover_APPROVED.png?v=1795463826" data-bgg-handle="called-is-not-chosen-angela-davis-edition" alt="Called Is Not Chosen by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Called Is Not Chosen</h3><p class="bgg-series">The Few, The Proud, The Chosen · Study 1 of 4</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/called-is-not-chosen-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card">
+    <a href="https://cj52jm-ie.myshopify.com/products/not-my-will-angela-davis-edition" aria-label="Shop Not My Will"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Not_My_Will_Cover_APPROVED.png?v=1795465284" data-bgg-handle="not-my-will-angela-davis-edition" alt="Not My Will by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Not My Will</h3><p class="bgg-series">The Few, The Proud, The Chosen · Study 2 of 4</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/not-my-will-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card">
+    <a href="https://cj52jm-ie.myshopify.com/products/be-ye-sanctified-angela-davis-edition" aria-label="Shop Be Ye Sanctified"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Be_Ye_Sanctified_Cover_APPROVED.png?v=1795467127" data-bgg-handle="be-ye-sanctified-angela-davis-edition" alt="Be Ye Sanctified by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Be Ye Sanctified</h3><p class="bgg-series">The Few, The Proud, The Chosen · Study 3 of 4</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/be-ye-sanctified-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card">
+    <a href="https://cj52jm-ie.myshopify.com/products/possess-your-vessel-angela-davis-edition" aria-label="Shop Possess Your Vessel"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Possess_Your_Vessel_Cover_APPROVED.png?v=1795468903" data-bgg-handle="possess-your-vessel-angela-davis-edition" alt="Possess Your Vessel by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Possess Your Vessel</h3><p class="bgg-series">The Few, The Proud, The Chosen · Study 4 of 4</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/possess-your-vessel-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-few-the-proud-the-chosen-complete-edition-angela-davis-edition" aria-label="Shop The Few, The Proud, The Chosen Complete Edition"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Complete_Edition_Cover.png?v=1795469717" data-bgg-handle="the-few-the-proud-the-chosen-complete-edition-angela-davis-edition" alt="The Few The Proud The Chosen Complete Edition by Apostle Angela Davis cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><span class="bgg-edition-badge">COMPLETE EDITION · ALL FOUR STUDIES</span><h3>The Few, The Proud, The Chosen: Complete Edition</h3><p class="bgg-series">All four studies · Three Laws chart · 24-exercise workbook · 30-day plan</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$9.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-few-the-proud-the-chosen-complete-edition-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/truth-on-trial-angela-davis-edition" aria-label="Shop Truth on Trial"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Truth_On_Trial_Cover_APPROVED.png?v=1795472141" data-bgg-handle="truth-on-trial-angela-davis-edition" alt="Truth on Trial: The Mind That Unlocks the Word by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Truth on Trial</h3><p class="bgg-series">The Mind That Unlocks the Word</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/truth-on-trial-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-power-of-proper-partnership-angela-davis-edition" aria-label="Shop The Power of Proper Partnership"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Proper_Partnership_Cover_APPROVED.png?v=1795476163" data-bgg-handle="the-power-of-proper-partnership-angela-davis-edition" alt="The Power of Proper Partnership: Sent, Mentored, and Multiplied by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>The Power of Proper Partnership</h3><p class="bgg-series">Sent, Mentored, and Multiplied · Discipleship &amp; Kingdom Advancement</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-power-of-proper-partnership-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/growth-has-a-cost-angela-davis-edition" aria-label="Shop Growth Has a Cost"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Growth_Has_a_Cost_Cover_APPROVED.png?v=1795479321" data-bgg-handle="growth-has-a-cost-angela-davis-edition" alt="Growth Has a Cost: First Things First by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Growth Has a Cost</h3><p class="bgg-series">First Things First</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/growth-has-a-cost-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/grow-hard-or-go-home-angela-davis-edition" aria-label="Shop Grow Hard or Go Home"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Grow_Hard_or_Go_Home_Cover_APPROVED.png?v=1795486610" data-bgg-handle="grow-hard-or-go-home-angela-davis-edition" alt="Grow Hard or Go Home: From Leaves to Fruit by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Grow Hard or Go Home</h3><p class="bgg-series">From Leaves to Fruit</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$6.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/grow-hard-or-go-home-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/build-my-church-angela-davis-edition" aria-label="Shop Build My Church"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Build_My_Church_Cover_APPROVED.png?v=1795486614" data-bgg-handle="build-my-church-angela-davis-edition" alt="Build My Church: From Members to Disciples by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>Build My Church</h3><p class="bgg-series">From Members to Disciples</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$5.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/build-my-church-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/get-committed-angela-davis-edition" aria-label="Shop Get Committed"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Get_Committed_Cover_APPROVED.png?v=1795487683" data-bgg-handle="get-committed-angela-davis-edition" alt="Get Committed: Serving God with a Perfect Heart and a Willing Mind by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>Get Committed</h3><p class="bgg-series">Serving God with a Perfect Heart and a Willing Mind</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/get-committed-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-kings-court-angela-davis-edition" aria-label="Shop The King&#39;s Court"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Kings_Court_Cover_APPROVED.png?v=1795487684" data-bgg-handle="the-kings-court-angela-davis-edition" alt="The King&#39;s Court: From Church to Kingdom: Entry Tests and the Judgment Seat by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>The King's Court</h3><p class="bgg-series">From Church to Kingdom: Entry Tests and the Judgment Seat</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$6.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-kings-court-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/purpose-of-protocol-angela-davis-edition" aria-label="Shop Purpose of Protocol"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Purpose_of_Protocol_Cover_APPROVED.png?v=1795487686" data-bgg-handle="purpose-of-protocol-angela-davis-edition" alt="Purpose of Protocol: Honor, Third-Person Edification, and Effective Witnessing by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>Purpose of Protocol</h3><p class="bgg-series">Honor, Third-Person Edification, and Effective Witnessing</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/purpose-of-protocol-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/understanding-first-fruit-angela-davis-edition" aria-label="Shop Understanding First Fruit"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Understanding_First_Fruit_Cover_APPROVED.png?v=1795532036" data-bgg-handle="understanding-first-fruit-angela-davis-edition" alt="Understanding First Fruit by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>Understanding First Fruit</h3><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/understanding-first-fruit-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/its-going-to-rain-angela-davis-edition" aria-label="Shop It&#39;s Going to Rain"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Its_Going_to_Rain_Cover_APPROVED.png?v=1795532038" data-bgg-handle="its-going-to-rain-angela-davis-edition" alt="It&#39;s Going to Rain by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>It's Going to Rain</h3><p class="bgg-series">A Study in Preparation, Obedience and Purpose</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/its-going-to-rain-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-last-laugh-angela-davis-edition" aria-label="Shop The Last Laugh"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Last_Laugh_Cover_APPROVED.png?v=1795532040" data-bgg-handle="the-last-laugh-angela-davis-edition" alt="The Last Laugh by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>The Last Laugh</h3><p class="bgg-series">When People Laugh, God Has the Final Word</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-last-laugh-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/and-god-said-angela-davis-edition" aria-label="Shop And God Said"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_And_God_Said_Cover_APPROVED.png?v=1795532041" data-bgg-handle="and-god-said-angela-davis-edition" alt="And God Said by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>And God Said</h3><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/and-god-said-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/i-cant-come-down-angela-davis-edition" aria-label="Shop I Can&#39;t Come Down"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_I_Cant_Come_Down_Cover_APPROVED.png?v=1795532043" data-bgg-handle="i-cant-come-down-angela-davis-edition" alt="I Can&#39;t Come Down by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>I Can't Come Down</h3><p class="bgg-series">Staying Focused on God&#39;s Assignment When Distractions Try to Pull You Away</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/i-cant-come-down-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-fear-factor-angela-davis-edition" aria-label="Shop The Fear Factor"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Fear_Factor_Cover_APPROVED.png?v=1795543705" data-bgg-handle="the-fear-factor-angela-davis-edition" alt="The Fear Factor by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>The Fear Factor</h3><p class="bgg-series">Confronting What Has Been Controlling You</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-fear-factor-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/keep-on-moving-angela-davis-edition" aria-label="Shop Keep On Moving"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Keep_On_Moving_Cover_APPROVED.png?v=1795543707" data-bgg-handle="keep-on-moving-angela-davis-edition" alt="Keep On Moving by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>Keep On Moving</h3><p class="bgg-series">Moving Forward When Life Gives You Every Reason to Stop</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/keep-on-moving-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/watch-what-you-say-angela-davis-edition" aria-label="Shop Watch What You Say"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Watch_What_You_Say_Cover_APPROVED.png?v=1795543709" data-bgg-handle="watch-what-you-say-angela-davis-edition" alt="Watch What You Say by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>Watch What You Say</h3><p class="bgg-series">The Power of Words, Wisdom, and Consequences</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$5.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/watch-what-you-say-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/connect-the-dots-angela-davis-edition" aria-label="Shop Connect the Dots"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Connect_the_Dots_Cover_APPROVED.png?v=1795543711" data-bgg-handle="connect-the-dots-angela-davis-edition" alt="Connect the Dots by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Connect the Dots</h3><p class="bgg-series">Seeing the Bigger Picture of Your Identity and Walk with God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/connect-the-dots-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/mirror-mirror-on-the-wall-angela-davis-edition" aria-label="Shop Mirror, Mirror on the Wall"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Mirror_Mirror_on_the_Wall_Cover_APPROVED.png?v=1795543713" data-bgg-handle="mirror-mirror-on-the-wall-angela-davis-edition" alt="Mirror, Mirror on the Wall by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Mirror, Mirror on the Wall</h3><p class="bgg-series">Seeing Yourself Through God&#39;s Truth</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/mirror-mirror-on-the-wall-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/quitters-never-win-angela-davis-edition" aria-label="Shop Quitters Never Win"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Quitters_Never_Win_Cover_APPROVED.png?v=1795557339" data-bgg-handle="quitters-never-win-angela-davis-edition" alt="Quitters Never Win by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Quitters Never Win</h3><p class="bgg-series">Finish What You Started</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/quitters-never-win-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/built-to-last-angela-davis-edition" aria-label="Shop Built to Last"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Built_to_Last_Cover_APPROVED.png?v=1795557342" data-bgg-handle="built-to-last-angela-davis-edition" alt="Built to Last by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Built to Last</h3><p class="bgg-series">How God Builds a Believer Who Stands</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$5.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/built-to-last-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-assassination-attempt-angela-davis-edition" aria-label="Shop The Assassination Attempt"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Assassination_Attempt_Cover_APPROVED.png?v=1795557343" data-bgg-handle="the-assassination-attempt-angela-davis-edition" alt="The Assassination Attempt by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>The Assassination Attempt</h3><p class="bgg-series">Wake Up: Your Destiny Is on the Line</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-assassination-attempt-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-minority-report-angela-davis-edition" aria-label="Shop The Minority Report"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Minority_Report_Cover_APPROVED.png?v=1795557345" data-bgg-handle="the-minority-report-angela-davis-edition" alt="The Minority Report by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>The Minority Report</h3><p class="bgg-series">Whose Report Will You Believe?</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-minority-report-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/as-for-me-and-my-house-angela-davis-edition" aria-label="Shop As for Me and My House"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_As_for_Me_and_My_House_Cover_APPROVED.png?v=1795557347" data-bgg-handle="as-for-me-and-my-house-angela-davis-edition" alt="As for Me and My House by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>As for Me and My House</h3><p class="bgg-series">I Shall Not Be Moved</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/as-for-me-and-my-house-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/gods-calling-you-angela-davis-edition" aria-label="Shop God&#39;s Calling You"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Gods_Calling_You_Cover_APPROVED.png?v=1795565804" data-bgg-handle="gods-calling-you-angela-davis-edition" alt="God&#39;s Calling You by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>God&#39;s Calling You</h3><p class="bgg-series">Answer the Call Without Putting God on Hold</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/gods-calling-you-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/god-of-order-angela-davis-edition" aria-label="Shop God of Order"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_God_of_Order_Cover_APPROVED.png?v=1795565806" data-bgg-handle="god-of-order-angela-davis-edition" alt="God of Order by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>God of Order</h3><p class="bgg-series">Rank, Order and Service in the House of God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/god-of-order-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/mountaintop-anointing-angela-davis-edition" aria-label="Shop Mountaintop Anointing"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Mountaintop_Anointing_Cover_APPROVED.png?v=1795565808" data-bgg-handle="mountaintop-anointing-angela-davis-edition" alt="Mountaintop Anointing by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Mountaintop Anointing</h3><p class="bgg-series">Give Me This Mountain</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/mountaintop-anointing-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/frustrated-grace-angela-davis-edition" aria-label="Shop Frustrated Grace"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Frustrated_Grace_Cover_APPROVED.png?v=1795565810" data-bgg-handle="frustrated-grace-angela-davis-edition" alt="Frustrated Grace by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>Frustrated Grace</h3><p class="bgg-series">Don&#39;t Force the Hand of God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/frustrated-grace-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/ichabod-angela-davis-edition" aria-label="Shop Ichabod"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Ichabod_Cover_APPROVED.png?v=1795565811" data-bgg-handle="ichabod-angela-davis-edition" alt="Ichabod by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Ichabod</h3><p class="bgg-series">The Curse of Neglect</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/ichabod-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-mishandled-god-angela-davis-edition" aria-label="Shop The Mishandled God"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Mishandled_God_Cover_APPROVED.png?v=1795580665" data-bgg-handle="the-mishandled-god-angela-davis-edition" alt="The Mishandled God by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>The Mishandled God</h3><p class="bgg-series">It Is Not Wise to Mishandle God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$5.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-mishandled-god-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-blessing-of-brokenness-angela-davis-edition" aria-label="Shop The Blessing of Brokenness"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Blessing_of_Brokenness_Cover_APPROVED.png?v=1795580667" data-bgg-handle="the-blessing-of-brokenness-angela-davis-edition" alt="The Blessing of Brokenness by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>The Blessing of Brokenness</h3><p class="bgg-series">Blessed, Broken and Given</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-blessing-of-brokenness-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/dont-waste-your-wilderness-angela-davis-edition" aria-label="Shop Don&#39;t Waste Your Wilderness"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Dont_Waste_Your_Wilderness_Cover_APPROVED.png?v=1795580669" data-bgg-handle="dont-waste-your-wilderness-angela-davis-edition" alt="Don&#39;t Waste Your Wilderness by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Don&#39;t Waste Your Wilderness</h3><p class="bgg-series">What You Learn Now Is What You&#39;ll Need Later</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/dont-waste-your-wilderness-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/church-gone-wild-angela-davis-edition" aria-label="Shop Church Gone Wild"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Church_Gone_Wild_Cover_APPROVED.png?v=1795580670" data-bgg-handle="church-gone-wild-angela-davis-edition" alt="Church Gone Wild by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Church Gone Wild</h3><p class="bgg-series">Called to Serve, Not to Live as We Please</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/church-gone-wild-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/99-and-a-half-wont-do-angela-davis-edition" aria-label="Shop 99 &amp; ½ Won&#39;t Do"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_99_and_a_Half_Wont_Do_Cover_APPROVED.png?v=1795580672" data-bgg-handle="99-and-a-half-wont-do-angela-davis-edition" alt="99 &amp; ½ Won&#39;t Do by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>99 &amp; ½ Won&#39;t Do</h3><p class="bgg-series">Don&#39;t Stop Short of Total Victory</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/99-and-a-half-wont-do-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/just-do-your-job-angela-davis-edition" aria-label="Shop Just Do Your Job"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Just_Do_Your_Job_Cover_APPROVED.png?v=1795618293" data-bgg-handle="just-do-your-job-angela-davis-edition" alt="Just Do Your Job by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Just Do Your Job</h3><p class="bgg-series">Your Assignment in the Body of Christ</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/just-do-your-job-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-law-you-cannot-pray-around-angela-davis-edition" aria-label="Shop The Law You Cannot Pray Around"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Law_You_Cannot_Pray_Around_Cover_APPROVED.png?v=1795618295" data-bgg-handle="the-law-you-cannot-pray-around-angela-davis-edition" alt="The Law You Cannot Pray Around by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>The Law You Cannot Pray Around</h3><p class="bgg-series">The Laws of the Harvest</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-law-you-cannot-pray-around-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/unbreakable-angela-davis-edition" aria-label="Shop Unbreakable"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_Unbreakable_Cover_APPROVED.png?v=1795618297" data-bgg-handle="unbreakable-angela-davis-edition" alt="Unbreakable by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>Unbreakable</h3><p class="bgg-series">I Won&#39;t Break, You Won&#39;t Break</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/unbreakable-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/you-shall-not-fail-angela-davis-edition" aria-label="Shop You Shall Not Fail"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_You_Shall_Not_Fail_Cover_APPROVED.png?v=1795618299" data-bgg-handle="you-shall-not-fail-angela-davis-edition" alt="You Shall Not Fail by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>You Shall Not Fail</h3><p class="bgg-series">You Might Fall, but You Won&#39;t Fail</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/you-shall-not-fail-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-rejected-god-angela-davis-edition" aria-label="Shop The Rejected God"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/Angela_The_Rejected_God_Cover_APPROVED.png?v=1795618300" data-bgg-handle="the-rejected-god-angela-davis-edition" alt="The Rejected God by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>The Rejected God</h3><p class="bgg-series">Whose Side Are You On?</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-rejected-god-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/character-test-angela-davis-edition" aria-label="Shop Character Test"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/character-test-angela-davis-edition-card-34.jpg" data-bgg-cover="character-test-angela-davis-edition" alt="Character Test by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>Character Test</h3><p class="bgg-series">Wealth Begins with a Character God Endorses</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/character-test-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/what-is-man-angela-davis-edition" aria-label="Shop What Is Man?"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/what-is-man-angela-davis-edition-card-34.jpg" data-bgg-cover="what-is-man-angela-davis-edition" alt="What Is Man? by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>What Is Man?</h3><p class="bgg-series">Body, Spirit and Soul: Knowing How God Made You</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/what-is-man-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/from-information-to-revelation-angela-davis-edition" aria-label="Shop From Information to Revelation"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/from-information-to-revelation-angela-davis-edition-card-34.jpg" data-bgg-cover="from-information-to-revelation-angela-davis-edition" alt="From Information to Revelation by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>From Information to Revelation</h3><p class="bgg-series">Moving Past What You Know About Jesus</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/from-information-to-revelation-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/friends-choose-wisely-angela-davis-edition" aria-label="Shop Friends Choose Wisely"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/friends-choose-wisely-angela-davis-edition-card-34.jpg" data-bgg-cover="friends-choose-wisely-angela-davis-edition" alt="Friends Choose Wisely by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Family &amp; Relationships</span><h3>Friends Choose Wisely</h3><p class="bgg-series">What It Takes to Become a Friend of God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/friends-choose-wisely-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-resurrection-angela-davis-edition" aria-label="Shop The Resurrection"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-resurrection-angela-davis-edition-card-34.jpg" data-bgg-cover="the-resurrection-angela-davis-edition" alt="The Resurrection by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>The Resurrection</h3><p class="bgg-series">Buried With Christ and Raised to Walk in Newness of Life</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-resurrection-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/pushed-out-on-purpose-angela-davis-edition" aria-label="Shop Pushed Out on Purpose"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/pushed-out-on-purpose-angela-davis-edition-card-34.jpg" data-bgg-cover="pushed-out-on-purpose-angela-davis-edition" alt="Pushed Out on Purpose by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Pushed Out on Purpose</h3><p class="bgg-series">Recognizing Your Defining Moment</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/pushed-out-on-purpose-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/a-word-of-focus-angela-davis-edition" aria-label="Shop A Word of Focus"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/a-word-of-focus-angela-davis-edition-card-34.jpg" data-bgg-cover="a-word-of-focus-angela-davis-edition" alt="A Word of Focus by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>A Word of Focus</h3><p class="bgg-series">Fixing Your Faith on God’s Word Above Circumstances</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/a-word-of-focus-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/top-priority-angela-davis-edition" aria-label="Shop Top Priority"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/top-priority-angela-davis-edition-card-34.jpg" data-bgg-cover="top-priority-angela-davis-edition" alt="Top Priority by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Top Priority</h3><p class="bgg-series">Seek First the Kingdom and the Treasure Hidden in You</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/top-priority-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/identity-shift-angela-davis-edition" aria-label="Shop Identity Shift"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/identity-shift-angela-davis-edition-card-34.jpg" data-bgg-cover="identity-shift-angela-davis-edition" alt="Identity Shift by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Identity Shift</h3><p class="bgg-series">Embracing the New Name, New Mind and New Mission</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/identity-shift-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-power-of-your-yes-angela-davis-edition" aria-label="Shop The Power of Your Yes"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-power-of-your-yes-angela-davis-edition-card-34.jpg" data-bgg-cover="the-power-of-your-yes-angela-davis-edition" alt="The Power of Your Yes by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>The Power of Your Yes</h3><p class="bgg-series">Partial Obedience Is Still Disobedience</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-power-of-your-yes-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/no-vision-certain-death-angela-davis-edition" aria-label="Shop No Vision, Certain Death"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/no-vision-certain-death-angela-davis-edition-card-34.jpg" data-bgg-cover="no-vision-certain-death-angela-davis-edition" alt="No Vision, Certain Death by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>No Vision, Certain Death</h3><p class="bgg-series">Seeking the Vision of God for Your Life</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/no-vision-certain-death-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/this-kind-angela-davis-edition" aria-label="Shop This Kind"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/this-kind-angela-davis-edition-card-34.jpg" data-bgg-cover="this-kind-angela-davis-edition" alt="This Kind by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>This Kind</h3><p class="bgg-series">Faith, Prayer and Fasting for Immovable Mountains</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/this-kind-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/activate-your-faith-angela-davis-edition" aria-label="Shop Activate Your Faith"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/activate-your-faith-angela-davis-edition-card-34.jpg" data-bgg-cover="activate-your-faith-angela-davis-edition" alt="Activate Your Faith by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>Activate Your Faith</h3><p class="bgg-series">Moving from Feelings to Revelation and the Law of Faith</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/activate-your-faith-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/secret-identities-angela-davis-edition" aria-label="Shop Secret Identities"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/secret-identities-angela-davis-edition-card-34.jpg" data-bgg-cover="secret-identities-angela-davis-edition" alt="Secret Identities by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Secret Identities</h3><p class="bgg-series">Discovering Who You Really Are in Christ</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/secret-identities-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/its-the-small-things-angela-davis-edition" aria-label="Shop It’s the Small Things"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/its-the-small-things-angela-davis-edition-card-34.jpg" data-bgg-cover="its-the-small-things-angela-davis-edition" alt="It’s the Small Things by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>It’s the Small Things</h3><p class="bgg-series">How Small Acts of Obedience Produce Significant Results</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$2.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/its-the-small-things-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/why-do-i-need-to-get-saved-angela-davis-edition" aria-label="Shop Why Do I Need to Get Saved?"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/why-do-i-need-to-get-saved-angela-davis-edition-card-34.jpg" data-bgg-cover="why-do-i-need-to-get-saved-angela-davis-edition" alt="Why Do I Need to Get Saved? by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Why Do I Need to Get Saved?</h3><p class="bgg-series">Understanding Sin, Salvation and Your Need for Christ</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/why-do-i-need-to-get-saved-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/im-about-business-angela-davis-edition" aria-label="Shop I’m About Business"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/im-about-business-angela-davis-edition-card-34.jpg" data-bgg-cover="im-about-business-angela-davis-edition" alt="I’m About Business by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>I’m About Business</h3><p class="bgg-series">Kingdom Profitability and the Father’s Work</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/im-about-business-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/one-voice-one-heart-one-vision-angela-davis-edition" aria-label="Shop One Voice, One Heart, One Vision"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/one-voice-one-heart-one-vision-angela-davis-edition-card-34.jpg" data-bgg-cover="one-voice-one-heart-one-vision-angela-davis-edition" alt="One Voice, One Heart, One Vision by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>One Voice, One Heart, One Vision</h3><p class="bgg-series">Corporate Vision, Kingdom Unity and the Trusted Voice</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/one-voice-one-heart-one-vision-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/feast-in-the-famine-angela-davis-edition" aria-label="Shop Feast in the Famine"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/feast-in-the-famine-angela-davis-edition-card-34.jpg" data-bgg-cover="feast-in-the-famine-angela-davis-edition" alt="Feast in the Famine by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>Feast in the Famine</h3><p class="bgg-series">God’s Provision and Increase in a Time of Lack</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$2.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/feast-in-the-famine-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/answered-prayers-angela-davis-edition" aria-label="Shop Answered Prayers"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/answered-prayers-angela-davis-edition-card-34.jpg" data-bgg-cover="answered-prayers-angela-davis-edition" alt="Answered Prayers by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>Answered Prayers</h3><p class="bgg-series">The Three Realms of Prayer and Divine Response</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/answered-prayers-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/in-trouble-with-god-angela-davis-edition" aria-label="Shop In Trouble with God"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/in-trouble-with-god-angela-davis-edition-card-34.jpg" data-bgg-cover="in-trouble-with-god-angela-davis-edition" alt="In Trouble with God by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>In Trouble with God</h3><p class="bgg-series">Obedience, Knowledge and the Test of True Discipleship</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/in-trouble-with-god-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/power-of-poverty-angela-davis-edition" aria-label="Shop Power of Poverty"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/power-of-poverty-angela-davis-edition-card-34.jpg" data-bgg-cover="power-of-poverty-angela-davis-edition" alt="Power of Poverty by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>Power of Poverty</h3><p class="bgg-series">Breaking the Mindset of Lack and Embracing Kingdom Stewardship</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/power-of-poverty-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/im-expecting-something-angela-davis-edition" aria-label="Shop I’m Expecting Something"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/im-expecting-something-angela-davis-edition-card-34.jpg" data-bgg-cover="im-expecting-something-angela-davis-edition" alt="I’m Expecting Something by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>I’m Expecting Something</h3><p class="bgg-series">Faith, Expectation and the Birth of Promise</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/im-expecting-something-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/qualified-for-a-miracle-angela-davis-edition" aria-label="Shop Qualified for a Miracle"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/qualified-for-a-miracle-angela-davis-edition-card-34.jpg" data-bgg-cover="qualified-for-a-miracle-angela-davis-edition" alt="Qualified for a Miracle by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>Qualified for a Miracle</h3><p class="bgg-series">Bringing What Is in Your Hand to God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/qualified-for-a-miracle-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/need-a-light-angela-davis-edition" aria-label="Shop Need a Light?"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/need-a-light-angela-davis-edition-card-34.jpg" data-bgg-cover="need-a-light-angela-davis-edition" alt="Need a Light? by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>Need a Light?</h3><p class="bgg-series">Walking in the True Light of God’s Word</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/need-a-light-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/eyes-that-can-see-angela-davis-edition" aria-label="Shop Eyes That Can See?"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/eyes-that-can-see-angela-davis-edition-card-34.jpg" data-bgg-cover="eyes-that-can-see-angela-davis-edition" alt="Eyes That Can See? by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>Eyes That Can See?</h3><p class="bgg-series">Learning to See the Way Jesus Sees</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/eyes-that-can-see-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/destroying-the-stronghold-angela-davis-edition" aria-label="Shop Destroying the Stronghold"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/destroying-the-stronghold-angela-davis-edition-card-34.jpg" data-bgg-cover="destroying-the-stronghold-angela-davis-edition" alt="Destroying the Stronghold by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Destroying the Stronghold</h3><p class="bgg-series">Taking Back Your Mind from the Lies of the Enemy</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/destroying-the-stronghold-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/problem-solver-angela-davis-edition" aria-label="Shop Problem Solver"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/problem-solver-angela-davis-edition-card-34.jpg" data-bgg-cover="problem-solver-angela-davis-edition" alt="Problem Solver by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Problem Solver</h3><p class="bgg-series">How God Turns Every Problem into a Divine Solution</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/problem-solver-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/never-bow-down-angela-davis-edition" aria-label="Shop Never Bow Down"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/never-bow-down-angela-davis-edition-card-34.jpg" data-bgg-cover="never-bow-down-angela-davis-edition" alt="Never Bow Down by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>Never Bow Down</h3><p class="bgg-series">Standing Firm When the World Demands Compromise</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/never-bow-down-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/storms-of-life-angela-davis-edition" aria-label="Shop Storms of Life"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/storms-of-life-angela-davis-edition-card-34.jpg" data-bgg-cover="storms-of-life-angela-davis-edition" alt="Storms of Life by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Storms of Life</h3><p class="bgg-series">Finding Faith and Stability in the Midst of Life’s Storms</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/storms-of-life-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/its-a-thin-line-angela-davis-edition" aria-label="Shop It’s a Thin Line"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/its-a-thin-line-angela-davis-edition-card-34.jpg" data-bgg-cover="its-a-thin-line-angela-davis-edition" alt="It’s a Thin Line by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>It’s a Thin Line</h3><p class="bgg-series">Recognizing the Fine Line Between Obedience and Compromise</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/its-a-thin-line-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/im-gifted-angela-davis-edition" aria-label="Shop I’m Gifted"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/im-gifted-angela-davis-edition-card-34.jpg" data-bgg-cover="im-gifted-angela-davis-edition" alt="I’m Gifted by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>I’m Gifted</h3><p class="bgg-series">Stewarding the Gift God Loaned You for His Purpose</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/im-gifted-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/till-death-do-us-part-angela-davis-edition" aria-label="Shop Till Death Do Us Part"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/till-death-do-us-part-angela-davis-edition-card-34.jpg" data-bgg-cover="till-death-do-us-part-angela-davis-edition" alt="Till Death Do Us Part by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Till Death Do Us Part</h3><p class="bgg-series">The Mystery of Marriage and Christ’s Love for the Church</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/till-death-do-us-part-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/purpose-over-everything-angela-davis-edition" aria-label="Shop Purpose Over Everything"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/purpose-over-everything-angela-davis-edition-card-34.jpg" data-bgg-cover="purpose-over-everything-angela-davis-edition" alt="Purpose Over Everything by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Purpose Over Everything</h3><p class="bgg-series">His Purpose or No Purpose at All</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/purpose-over-everything-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/pursuing-righteousness-angela-davis-edition" aria-label="Shop Pursuing Righteousness"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/pursuing-righteousness-angela-davis-edition-card-34.jpg" data-bgg-cover="pursuing-righteousness-angela-davis-edition" alt="Pursuing Righteousness by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>Pursuing Righteousness</h3><p class="bgg-series">Kingdom First, Submission and the Righteousness of God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/pursuing-righteousness-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/reinforcing-the-right-mind-angela-davis-edition" aria-label="Shop Reinforcing the Right Mind"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/reinforcing-the-right-mind-angela-davis-edition-card-34.jpg" data-bgg-cover="reinforcing-the-right-mind-angela-davis-edition" alt="Reinforcing the Right Mind by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Reinforcing the Right Mind</h3><p class="bgg-series">Taking Back Control of Your Mind Through the Mind of Christ</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/reinforcing-the-right-mind-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/its-my-time-angela-davis-edition" aria-label="Shop It’s My Time"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/its-my-time-angela-davis-edition-card-34.jpg" data-bgg-cover="its-my-time-angela-davis-edition" alt="It’s My Time by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>It’s My Time</h3><p class="bgg-series">Understanding God’s Seasons and the Principle of Time</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/its-my-time-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/what-if-angela-davis-edition" aria-label="Shop What If?"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/what-if-angela-davis-edition-card-34.jpg" data-bgg-cover="what-if-angela-davis-edition" alt="What If? by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>What If?</h3><p class="bgg-series">He’s the God of My If</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/what-if-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/ears-that-can-hear-angela-davis-edition" aria-label="Shop Ears That Can Hear"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/ears-that-can-hear-angela-davis-edition-card-34.jpg" data-bgg-cover="ears-that-can-hear-angela-davis-edition" alt="Ears That Can Hear by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>Ears That Can Hear</h3><p class="bgg-series">Training Your Spiritual Ears to Receive the Truth</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/ears-that-can-hear-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/choose-him-angela-davis-edition" aria-label="Shop Choose Him"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/choose-him-angela-davis-edition-card-34.jpg" data-bgg-cover="choose-him-angela-davis-edition" alt="Choose Him by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>Choose Him</h3><p class="bgg-series">What Does It Really Mean to Choose God?</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/choose-him-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/im-just-a-nobody-angela-davis-edition" aria-label="Shop I’m Just a Nobody"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/im-just-a-nobody-angela-davis-edition-card-34.jpg" data-bgg-cover="im-just-a-nobody-angela-davis-edition" alt="I’m Just a Nobody by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>I’m Just a Nobody</h3><p class="bgg-series">Who Are You?</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/im-just-a-nobody-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/in-spirit-and-in-truth-angela-davis-edition" aria-label="Shop In Spirit and In Truth"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/in-spirit-and-in-truth-angela-davis-edition-card-34-v2.jpg" data-bgg-cover="in-spirit-and-in-truth-angela-davis-edition" alt="In Spirit and In Truth by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>In Spirit and In Truth</h3><p class="bgg-series">The True Revelation of the Woman at the Well</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/in-spirit-and-in-truth-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/god-over-everything-angela-davis-edition" aria-label="Shop God Over Everything"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/god-over-everything-angela-davis-edition-card-34.jpg" data-bgg-cover="god-over-everything-angela-davis-edition" alt="God Over Everything by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>God Over Everything</h3><p class="bgg-series">Passing the Tests God Uses to Reveal Your Heart</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/god-over-everything-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/2-blind-2-see-angela-davis-edition" aria-label="Shop 2 Blind 2 See"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/2-blind-2-see-angela-davis-edition-card-34.jpg" data-bgg-cover="2-blind-2-see-angela-davis-edition" alt="2 Blind 2 See by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>2 Blind 2 See</h3><p class="bgg-series">Attitude Adjustment Behind the Scenes</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/2-blind-2-see-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/how-excellent-angela-davis-edition" aria-label="Shop How Excellent"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/how-excellent-angela-davis-edition-card-34.jpg" data-bgg-cover="how-excellent-angela-davis-edition" alt="How Excellent by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>How Excellent</h3><p class="bgg-series">Developing an Excellent Spirit by the Law of More</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$2.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/how-excellent-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/when-faith-comes-angela-davis-edition" aria-label="Shop When Faith Comes"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/when-faith-comes-angela-davis-edition-card-34.jpg" data-bgg-cover="when-faith-comes-angela-davis-edition" alt="When Faith Comes by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>When Faith Comes</h3><p class="bgg-series">Keys to the Faith That Walks on Water</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/when-faith-comes-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/to-obey-angela-davis-edition" aria-label="Shop To Obey"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/to-obey-angela-davis-edition-card-34.jpg" data-bgg-cover="to-obey-angela-davis-edition" alt="To Obey by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>To Obey</h3><p class="bgg-series">Passing the Obedience Test When Things Don’t Add Up</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$2.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/to-obey-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/fight-2-be-faithful-angela-davis-edition" aria-label="Shop Fight 2 Be Faithful"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/fight-2-be-faithful-angela-davis-edition-card-34.jpg" data-bgg-cover="fight-2-be-faithful-angela-davis-edition" alt="Fight 2 Be Faithful by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Fight 2 Be Faithful</h3><p class="bgg-series">Honor, Loyalty and Character God Can Trust</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/fight-2-be-faithful-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/fueled-by-faith-angela-davis-edition" aria-label="Shop Fueled By Faith"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/fueled-by-faith-angela-davis-edition-card-34.jpg" data-bgg-cover="fueled-by-faith-angela-davis-edition" alt="Fueled By Faith by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>Fueled By Faith</h3><p class="bgg-series">Principles of a Faith That Takes Action</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/fueled-by-faith-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/living-unoffended-angela-davis-edition" aria-label="Shop Living Unoffended"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/living-unoffended-angela-davis-edition-card-34.jpg" data-bgg-cover="living-unoffended-angela-davis-edition" alt="Living Unoffended by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Family &amp; Relationships</span><h3>Living Unoffended</h3><p class="bgg-series">Moving from Offense to Healthy Relationships</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/living-unoffended-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-key-to-your-keys-angela-davis-edition" aria-label="Shop The Key to Your Keys"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-key-to-your-keys-angela-davis-edition-card-34.jpg" data-bgg-cover="the-key-to-your-keys-angela-davis-edition" alt="The Key to Your Keys by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>The Key to Your Keys</h3><p class="bgg-series">Five Kingdom Keys to Elevation and Divine Authority</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-key-to-your-keys-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/spiritual-momentum-angela-davis-edition" aria-label="Shop Spiritual Momentum"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/spiritual-momentum-angela-davis-edition-card-34.jpg" data-bgg-cover="spiritual-momentum-angela-davis-edition" alt="Spiritual Momentum by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>Spiritual Momentum</h3><p class="bgg-series">Creating Movement Through the Power of God’s Word</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/spiritual-momentum-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-foolish-things-angela-davis-edition" aria-label="Shop The Foolish Things"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-foolish-things-angela-davis-edition-card-34.jpg" data-bgg-cover="the-foolish-things-angela-davis-edition" alt="The Foolish Things by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>The Foolish Things</h3><p class="bgg-series">Trading the Mind of an Intelligent Fool for the Wisdom of God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-foolish-things-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/pay-the-price-angela-davis-edition" aria-label="Shop Pay the Price"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/pay-the-price-angela-davis-edition-card-34.jpg" data-bgg-cover="pay-the-price-angela-davis-edition" alt="Pay the Price by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>Pay the Price</h3><p class="bgg-series">Counting the Cost of True Kingdom Greatness</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/pay-the-price-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/abiding-in-him-angela-davis-edition" aria-label="Shop Abiding in Him"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/abiding-in-him-angela-davis-edition-card-34.jpg" data-bgg-cover="abiding-in-him-angela-davis-edition" alt="Abiding in Him by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Abiding in Him</h3><p class="bgg-series">Moving from Visitation to Habitation</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/abiding-in-him-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/birthing-under-pressure-angela-davis-edition" aria-label="Shop Birthing Under Pressure"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/birthing-under-pressure-angela-davis-edition-card-34.jpg" data-bgg-cover="birthing-under-pressure-angela-davis-edition" alt="Birthing Under Pressure by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Birthing Under Pressure</h3><p class="bgg-series">How Pressure Births the Promise of God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/birthing-under-pressure-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/under-the-right-authority-angela-davis-edition" aria-label="Shop Under the Right Authority"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/under-the-right-authority-angela-davis-edition-card-34.jpg" data-bgg-cover="under-the-right-authority-angela-davis-edition" alt="Under the Right Authority by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Under the Right Authority</h3><p class="bgg-series">Honor, Submission and the Dominion of God’s Word</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/under-the-right-authority-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/for-whom-it-is-prepared-angela-davis-edition" aria-label="Shop For Whom It Is Prepared"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/for-whom-it-is-prepared-angela-davis-edition-card-34.jpg" data-bgg-cover="for-whom-it-is-prepared-angela-davis-edition" alt="For Whom It Is Prepared by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>For Whom It Is Prepared</h3><p class="bgg-series">The Power of Preparation and Spiritual Stability</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/for-whom-it-is-prepared-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/trusted-with-a-trial-angela-davis-edition" aria-label="Shop Trusted with a Trial"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/trusted-with-a-trial-angela-davis-edition-card-34.jpg" data-bgg-cover="trusted-with-a-trial-angela-davis-edition" alt="Trusted with a Trial by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>Trusted with a Trial</h3><p class="bgg-series">Why God Only Tries Those He Trusts</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/trusted-with-a-trial-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/baptized-by-god-angela-davis-edition" aria-label="Shop Baptized by God"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/baptized-by-god-angela-davis-edition-card-34.jpg" data-bgg-cover="baptized-by-god-angela-davis-edition" alt="Baptized by God by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Baptized by God</h3><p class="bgg-series">The One True Baptism of the Holy Ghost and the Word</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/baptized-by-god-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-laws-of-marriage-angela-davis-edition" aria-label="Shop The Laws of Marriage"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-laws-of-marriage-angela-davis-edition-card-34.jpg" data-bgg-cover="the-laws-of-marriage-angela-davis-edition" alt="The Laws of Marriage by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Family &amp; Relationships</span><h3>The Laws of Marriage</h3><p class="bgg-series">Why God’s Covenant of Marriage Cannot Be Rewritten</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-laws-of-marriage-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-power-of-a-trusted-voice-angela-davis-edition" aria-label="Shop The Power of a Trusted Voice"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-power-of-a-trusted-voice-angela-davis-edition-card-34.jpg" data-bgg-cover="the-power-of-a-trusted-voice-angela-davis-edition" alt="The Power of a Trusted Voice by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Family &amp; Relationships</span><h3>The Power of a Trusted Voice</h3><p class="bgg-series">Discerning the Voice God Has Assigned to Your Life and Your House</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-power-of-a-trusted-voice-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/adopted-for-the-king-angela-davis-edition" aria-label="Shop Adopted for the King"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/adopted-for-the-king-angela-davis-edition-card-34.jpg" data-bgg-cover="adopted-for-the-king-angela-davis-edition" alt="Adopted for the King by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Family &amp; Relationships</span><h3>Adopted for the King</h3><p class="bgg-series">Receiving the Spirit of Adoption and Growing into Sonship</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$2.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/adopted-for-the-king-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/whats-love-got-to-do-with-it-angela-davis-edition" aria-label="Shop What’s Love Got to Do with It?"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/whats-love-got-to-do-with-it-angela-davis-edition-card-34.jpg" data-bgg-cover="whats-love-got-to-do-with-it-angela-davis-edition" alt="What’s Love Got to Do with It? by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Family &amp; Relationships</span><h3>What’s Love Got to Do with It?</h3><p class="bgg-series">Loving God with All Your Heart, Soul and Mind</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/whats-love-got-to-do-with-it-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/members-of-the-body-angela-davis-edition" aria-label="Shop Members of the Body"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/members-of-the-body-angela-davis-edition-card-34.jpg" data-bgg-cover="members-of-the-body-angela-davis-edition" alt="Members of the Body by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Family &amp; Relationships</span><h3>Members of the Body</h3><p class="bgg-series">The Privileges and Responsibilities of Belonging to God’s Family</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/members-of-the-body-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/no-empty-hands-angela-davis-edition" aria-label="Shop No Empty Hands"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/no-empty-hands-angela-davis-edition-card-34.jpg" data-bgg-cover="no-empty-hands-angela-davis-edition" alt="No Empty Hands by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>No Empty Hands</h3><p class="bgg-series">God’s Laws of Work, Offering and Honoring the King</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/no-empty-hands-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-power-of-generosity-angela-davis-edition" aria-label="Shop The Power of Generosity"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-power-of-generosity-angela-davis-edition-card-34.jpg" data-bgg-cover="the-power-of-generosity-angela-davis-edition" alt="The Power of Generosity by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>The Power of Generosity</h3><p class="bgg-series">Be Fruitful, Multiply and Take People Up with You</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-power-of-generosity-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/one-for-all-and-all-for-one-angela-davis-edition" aria-label="Shop One for All and All for One"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/one-for-all-and-all-for-one-angela-davis-edition-card-34.jpg" data-bgg-cover="one-for-all-and-all-for-one-angela-davis-edition" alt="One for All and All for One by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>One for All and All for One</h3><p class="bgg-series">Unity, Freewill Giving and the Power of Community Wealth</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/one-for-all-and-all-for-one-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/its-in-the-book-angela-davis-edition" aria-label="Shop It’s in the Book"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/its-in-the-book-angela-davis-edition-card-34.jpg" data-bgg-cover="its-in-the-book-angela-davis-edition" alt="It’s in the Book by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>It’s in the Book</h3><p class="bgg-series">Biblical Literacy and the Honor Due to God’s Word</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$2.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/its-in-the-book-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/getting-to-understand-god-angela-davis-edition" aria-label="Shop Getting to Understand God"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/getting-to-understand-god-angela-davis-edition-card-34.jpg" data-bgg-cover="getting-to-understand-god-angela-davis-edition" alt="Getting to Understand God by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Getting to Understand God</h3><p class="bgg-series">How God Speaks Through Dreams and Visions</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/getting-to-understand-god-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/patty-cake-angela-davis-edition" aria-label="Shop Patty Cake"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/patty-cake-angela-davis-edition-card-34.jpg" data-bgg-cover="patty-cake-angela-davis-edition" alt="Patty Cake by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Family &amp; Relationships</span><h3>Patty Cake</h3><p class="bgg-series">Trusting God’s Timing Instead of Making It Happen</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$2.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/patty-cake-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/fully-committed-angela-davis-edition" aria-label="Shop Fully Committed"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/fully-committed-angela-davis-edition-card-34.jpg" data-bgg-cover="fully-committed-angela-davis-edition" alt="Fully Committed by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>Fully Committed</h3><p class="bgg-series">Proving Your Love for God Beyond Words</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/fully-committed-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-year-of-the-fathers-business-angela-davis-edition" aria-label="Shop The Year of the Father’s Business"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-year-of-the-fathers-business-angela-davis-edition-card-34.jpg" data-bgg-cover="the-year-of-the-fathers-business-angela-davis-edition" alt="The Year of the Father’s Business by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>The Year of the Father’s Business</h3><p class="bgg-series">Restoring God’s House and Understanding His Business</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$2.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-year-of-the-fathers-business-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/thy-word-angela-davis-edition" aria-label="Shop Thy Word"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/thy-word-angela-davis-edition-card-34.jpg" data-bgg-cover="thy-word-angela-davis-edition" alt="Thy Word by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Thy Word</h3><p class="bgg-series">The Creative Power of Words and the Obedient Soul</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$2.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/thy-word-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/why-god-created-the-church-angela-davis-edition" aria-label="Shop Why God Created the Church"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/why-god-created-the-church-angela-davis-edition-card-34.jpg" data-bgg-cover="why-god-created-the-church-angela-davis-edition" alt="Why God Created the Church by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Why God Created the Church</h3><p class="bgg-series">God’s School for Turning Children into Sons</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/why-god-created-the-church-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/spiritual-balance-angela-davis-edition" aria-label="Shop Spiritual Balance"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/spiritual-balance-angela-davis-edition-card-34.jpg" data-bgg-cover="spiritual-balance-angela-davis-edition" alt="Spiritual Balance by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Spiritual Balance</h3><p class="bgg-series">Rhema, Logos and the Thirty, Sixty and Hundredfold Believer</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/spiritual-balance-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/fit-4-the-kingdom-angela-davis-edition" aria-label="Shop Fit 4 the Kingdom"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/fit-4-the-kingdom-angela-davis-edition-card-34.jpg" data-bgg-cover="fit-4-the-kingdom-angela-davis-edition" alt="Fit 4 the Kingdom by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>Fit 4 the Kingdom</h3><p class="bgg-series">From Church Mentality to Kingdom Rank</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/fit-4-the-kingdom-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/youre-not-deep-enough-angela-davis-edition" aria-label="Shop You’re Not Deep Enough"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/youre-not-deep-enough-angela-davis-edition-card-34.jpg" data-bgg-cover="youre-not-deep-enough-angela-davis-edition" alt="You’re Not Deep Enough by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>You’re Not Deep Enough</h3><p class="bgg-series">Faith, Favor and Force for True Transformation</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/youre-not-deep-enough-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/representation-by-the-sons-angela-davis-edition" aria-label="Shop Representation by the Sons"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/representation-by-the-sons-angela-davis-edition-card-34.jpg" data-bgg-cover="representation-by-the-sons-angela-davis-edition" alt="Representation by the Sons by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Representation by the Sons</h3><p class="bgg-series">Transformation, Obedience and the Authority to Represent the Kingdom</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$5.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/representation-by-the-sons-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/life-in-the-spirit-angela-davis-edition" aria-label="Shop Life in the Spirit"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/life-in-the-spirit-angela-davis-edition-card-34.jpg" data-bgg-cover="life-in-the-spirit-angela-davis-edition" alt="Life in the Spirit by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Discipleship &amp; Kingdom Advancement</span><h3>Life in the Spirit</h3><p class="bgg-series">Good Success and the Spiritual Senses of Sight, Hearing and Understanding</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/life-in-the-spirit-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/grown-folk-stuff-angela-davis-edition" aria-label="Shop Grown Folk Stuff"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/grown-folk-stuff-angela-davis-edition-card-34.jpg" data-bgg-cover="grown-folk-stuff-angela-davis-edition" alt="Grown Folk Stuff by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Grown Folk Stuff</h3><p class="bgg-series">Growing Up into the Stature God Requires</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/grown-folk-stuff-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/grown-folk-business-angela-davis-edition" aria-label="Shop Grown Folk Business"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/grown-folk-business-angela-davis-edition-card-34.jpg" data-bgg-cover="grown-folk-business-angela-davis-edition" alt="Grown Folk Business by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>Grown Folk Business</h3><p class="bgg-series">Hearers, Doers and the Maturity to Prosper</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/grown-folk-business-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-right-diet-angela-davis-edition" aria-label="Shop The Right Diet"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-right-diet-angela-davis-edition-card-34.jpg" data-bgg-cover="the-right-diet-angela-davis-edition" alt="The Right Diet by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>The Right Diet</h3><p class="bgg-series">Strong Meat for the Believer Ready for Destiny</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-right-diet-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/im-coming-out-angela-davis-edition" aria-label="Shop I’m Coming Out"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/im-coming-out-angela-davis-edition-card-34.jpg" data-bgg-cover="im-coming-out-angela-davis-edition" alt="I’m Coming Out by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Purpose &amp; Transformation</span><h3>I’m Coming Out</h3><p class="bgg-series">Leaving the Pit of Comfort for the Call of God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/im-coming-out-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-assignment-of-the-kingdom-angela-davis-edition" aria-label="Shop The Assignment of the Kingdom"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-assignment-of-the-kingdom-angela-davis-edition-card-34.jpg" data-bgg-cover="the-assignment-of-the-kingdom-angela-davis-edition" alt="The Assignment of the Kingdom by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Kingdom &amp; Leadership</span><h3>The Assignment of the Kingdom</h3><p class="bgg-series">What the Kingdom of God Was Sent to Do in Your Life</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-assignment-of-the-kingdom-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/revealing-the-kingdom-angela-davis-edition" aria-label="Shop Revealing the Kingdom"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/revealing-the-kingdom-angela-davis-edition-card-34.jpg" data-bgg-cover="revealing-the-kingdom-angela-davis-edition" alt="Revealing the Kingdom by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Finances &amp; Stewardship</span><h3>Revealing the Kingdom</h3><p class="bgg-series">Serving the World and Unlocking Kingdom Wealth</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/revealing-the-kingdom-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-wrong-love-angela-davis-edition" aria-label="Shop The Wrong Love"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-wrong-love-angela-davis-edition-card-34.jpg" data-bgg-cover="the-wrong-love-angela-davis-edition" alt="The Wrong Love by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Faith &amp; Spiritual Life</span><h3>The Wrong Love</h3><p class="bgg-series">Vain Worship and the Heart God Is Seeking</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-wrong-love-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/laws-to-uncover-the-truth-angela-davis-edition" aria-label="Shop Laws to Uncover the Truth"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/laws-to-uncover-the-truth-angela-davis-edition-card-34.jpg" data-bgg-cover="laws-to-uncover-the-truth-angela-davis-edition" alt="Laws to Uncover the Truth by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>Laws to Uncover the Truth</h3><p class="bgg-series">Rightly Dividing the Word of God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$3.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/laws-to-uncover-the-truth-angela-davis-edition">Get It Now</a></div>
+   </article>
+   <article class="bgg-card bgg-complete">
+    <a href="https://cj52jm-ie.myshopify.com/products/the-kingdom-experience-angela-davis-edition" aria-label="Shop The Kingdom Experience"><img src="https://cdn.shopify.com/s/files/1/1021/1760/5687/files/the-kingdom-experience-angela-davis-edition-card-34.jpg" data-bgg-cover="the-kingdom-experience-angela-davis-edition" alt="The Kingdom Experience by Apostle Angela Davis study cover" loading="lazy"></a>
+    <div class="bgg-info"><span class="eyebrow">Biblical Foundations</span><h3>The Kingdom Experience</h3><p class="bgg-series">You Must Be Born Again into the Government of God</p><p class="bgg-author">By Apostle Angela Davis</p><p class="bgg-price">$4.99</p><a class="btn btn-glow btn-sm" href="https://cj52jm-ie.myshopify.com/products/the-kingdom-experience-angela-davis-edition">Get It Now</a></div>
+   </article>
+  </div></noscript>
+  <p class="bgg-store"><a class="btn btn-plum" href="https://cj52jm-ie.myshopify.com/collections/books">Visit IronPen Publishing Bookstore — Books</a></p>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="grid">
+   <div><div class="brand">Angela <em>Davis</em></div><p>Apostle, author, speaker and founder of InfluencHer. Scripture-based teaching for women who want to grow with purpose, depth and clarity.</p></div>
+   <div><h4>Explore</h4><a href="/author/#books">Books</a><a href="/author/study-vault/" aria-current="page">Study Vault</a><a href="/author/#about">About Angela</a><a href="/author/#influencher">InfluencHer</a><a href="/author/#speaking">Speaking</a><a href="/author/#watch">Watch</a></div>
+   <div><h4>Connect</h4><a href="https://angeladavislive.com">Angela Davis Live</a><a href="https://angeladavislive.com/influencHer">InfluencHer Conference</a><a href="https://www.youtube.com/@angeladavislive" target="_blank" rel="noopener">YouTube</a><a href="mailto:AngelaDavisLive@gmail.com">AngelaDavisLive@gmail.com</a></div>
+  </div>
+  <div class="legal"><span>© 2026 Angela Davis</span><span class="imprint"><picture><source type="image/webp" srcset="/author/assets/ironpen-mark-64.webp 1x, /author/assets/ironpen-mark-128.webp 2x"><img src="/author/assets/ironpen-mark-64.png" width="31" height="32" alt="" loading="lazy" decoding="async"></picture><span>Published by Iron Pen Publishing</span></span></div>
+ </div>
+</footer>
+<script>VaultCatalogStart();</script>
+</body>
+</html>
