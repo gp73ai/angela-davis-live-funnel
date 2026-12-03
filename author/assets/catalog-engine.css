@@ -208,8 +208,8 @@
 /* Loading: artwork appears only when every layer is ready; no transitions until then (no flash, no replayed animation) */
 .ve:not(.ve-ready) .ve-stage>*,.ve:not(.ve-ready) .ve-reveal,.ve:not(.ve-ready) .ve-ui{visibility:hidden}
 .ve.ve-instant *,.ve.ve-instant{transition:none!important;animation-delay:0s}
-/* One centered axis: in-image call to action, headline, text, counter and controls share the page center */
-.ve-cta{left:50%}
+/* Two alignment references: the in-image call to action sits on the library opening's axis (the Bible, desk and doorway
+   are all at 56.46% of the canvas width); the headline, text, counter and controls below are centered in the container. */
 
 /* Angela palette (plum, gold, blush Featured) */
 .adl-catalog.vc,.adl-catalog .vc{--vc-gold:#b88a3e;--vc-gold-deep:#8a6420;--vc-navy:#2b1d3a;--vc-feat-bg:#FAE8EF;--vc-feat-border:#EFC7D6}
