@@ -216,3 +216,27 @@
 .adl-catalog{margin-top:8px}
 .adl-vault{max-width:1180px;margin:0 auto 26px}
 #adlCatalogTop{scroll-margin-top:96px}
+/* The page-wide rule section{padding:120px 0} (80px on small screens) was also padding every category row: rows are <section>. */
+.adl-catalog section{padding:0}
+/* Catalog base text metrics 16px / 1.6 (the shared engine benchmark), so cards, rows and featured panel keep the benchmark dimensions. */
+.adl-catalog.vc{font-size:16px;line-height:1.6}
+/* Women's empowerment introduction above the Vault */
+.adl-empower{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:72px;align-items:center;max-width:1180px;margin:0 auto 64px}
+.adl-empower__photo{position:relative;margin:0 0 0 14px}
+.adl-empower__photo::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1.5px solid var(--pink-light);border-radius:50% 50% 16px 16px/37.5% 37.5% 16px 16px;opacity:.7}
+.adl-empower__photo img{position:relative;width:100%;height:auto;aspect-ratio:952/1270;object-fit:cover;border-radius:50% 50% 16px 16px/37.5% 37.5% 16px 16px;box-shadow:0 30px 60px rgba(42,10,30,.16);background:var(--blush-2)}
+.adl-empower__eyebrow{font-family:var(--sans);font-size:.82rem;letter-spacing:.32em;color:var(--pink-deep);font-weight:700}
+.adl-empower__title{font-family:var(--serif);font-weight:600;font-size:clamp(2.4rem,4.4vw,3.9rem);line-height:1.08;margin:18px 0 26px;color:var(--plum);letter-spacing:-.01em}
+.adl-empower__title em{font-style:italic;color:var(--pink-deep)}
+.adl-empower__body{font-size:1.14rem;line-height:1.75;color:var(--plum-soft);max-width:580px}
+.adl-empower__key{margin-top:20px;font-family:var(--serif);font-style:italic;font-size:1.32rem;line-height:1.5;color:var(--plum);padding-left:18px;border-left:3px solid var(--pink)}
+.adl-empower__sig{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);display:grid;gap:6px;max-width:580px}
+.adl-empower__name{font-family:var(--serif);font-size:1.7rem;font-weight:600;line-height:1.2;white-space:nowrap;color:var(--plum)}
+.adl-empower__roles{font-family:var(--sans);font-size:.76rem;letter-spacing:.24em;color:var(--pink-deep);font-weight:700}
+@media (max-width:900px){
+  .adl-empower{grid-template-columns:1fr;gap:30px;margin-bottom:44px;text-align:center}
+  .adl-empower__photo{width:min(62vw,290px);margin:14px auto 0}
+  .adl-empower__body,.adl-empower__sig{margin-left:auto;margin-right:auto}
+  .adl-empower__key{border-left:0;padding-left:0}
+  .adl-empower__title{margin:14px 0 20px}
+}
