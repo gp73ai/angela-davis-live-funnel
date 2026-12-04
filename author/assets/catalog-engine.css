@@ -220,12 +220,12 @@
 .adl-catalog section{padding:0}
 /* Catalog base text metrics 16px / 1.6 (the shared engine benchmark), so cards, rows and featured panel keep the benchmark dimensions. */
 .adl-catalog.vc{font-size:16px;line-height:1.6}
-/* Women's empowerment introduction above the Vault: a full-width pink-gray band. The portrait's background is the band
+/* Women's empowerment introduction above the Vault: a full-width champagne-gray band. The portrait's background is the band
    colour, so she stands in the section instead of sitting in a framed box. */
-.adl-empower-band{background:#E4CDD5;padding:0;overflow:hidden}
-.adl-empower{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:80px;align-items:end;max-width:1240px;margin:0 auto;padding:0 32px}
+.adl-empower-band{background:#D6CCC3;padding:0;overflow:hidden}
+.adl-empower{display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr);gap:56px;align-items:end;max-width:1240px;margin:0 auto;padding:0 32px}
 .adl-empower__photo{margin:0;align-self:end;line-height:0}
-.adl-empower__photo img{width:100%;height:auto;aspect-ratio:952/1930;display:block}
+.adl-empower__photo img{width:100%;height:auto;aspect-ratio:1092/980;display:block}
 .adl-empower__copy{align-self:center;padding:72px 0}
 .adl-empower__eyebrow{font-family:var(--sans);font-size:.84rem;letter-spacing:.32em;color:#a3134f;font-weight:700}
 .adl-empower__title{font-family:var(--serif);font-weight:600;font-size:clamp(2.5rem,4.2vw,3.8rem);line-height:1.06;margin:18px 0 28px;color:var(--plum);letter-spacing:-.01em}
@@ -238,7 +238,7 @@
 @media (max-width:900px){
   .adl-empower{grid-template-columns:1fr;gap:0;padding:0 22px;text-align:center}
   .adl-empower__copy{order:1;padding:48px 0 26px}
-  .adl-empower__photo{order:2;width:min(70vw,300px);margin:0 auto}
+  .adl-empower__photo{order:2;width:min(92vw,460px);margin:0 auto}
   .adl-empower__body,.adl-empower__sig{margin-left:auto;margin-right:auto}
   .adl-empower__key{border-left:0;padding-left:0}
   .adl-empower__title{margin:14px 0 20px}
