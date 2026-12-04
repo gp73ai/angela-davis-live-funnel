@@ -133,6 +133,30 @@ blockquote cite{display:block;margin-top:10px;font-family:var(--sans);font-style
 .watch .player .frame{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:var(--plum)}
 .watch .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .watch .ctas{display:flex;gap:14px;flex-wrap:wrap}
+/* featured teachings (YouTube cards; click to play) */
+.ft{margin-top:70px}
+.ft-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.ft-head h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.15;margin-top:10px}
+.ft-head h3 em{font-style:italic;color:var(--pink-deep)}
+.ft-head p.body{margin-top:8px;font-size:1rem}
+.ft-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.ft-card{background:#fff;border-radius:20px;padding:10px 10px 18px;box-shadow:0 0 0 1px var(--line),0 18px 40px rgba(255,45,141,.10)}
+.ft-frame{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--plum)}
+.ft-frame iframe,.ft-play{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ft-play{padding:0;margin:0;cursor:pointer;background:none;display:block}
+.ft-play img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.ft-play:hover img,.ft-play:focus-visible img{transform:scale(1.03)}
+.ft-play:focus-visible{outline:3px solid var(--pink);outline-offset:-3px}
+.ft-shade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(42,10,30,.55))}
+.ft-icon{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:var(--pink);box-shadow:0 10px 28px rgba(255,45,141,.5);display:grid;place-items:center;transition:transform .2s}
+.ft-play:hover .ft-icon{transform:scale(1.08)}
+.ft-icon svg{width:26px;height:26px;fill:#fff;margin-left:4px}
+.ft-len{position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:700;color:#fff;background:rgba(42,10,30,.82);padding:4px 8px;border-radius:6px}
+.ft-src{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pink-deep);font-weight:700;margin:14px 8px 0}
+.ft-name{font-family:var(--serif);font-weight:600;font-size:1.3rem;line-height:1.2;margin:6px 8px 0;color:var(--plum)}
+.ft-cta{display:flex;justify-content:center;margin-top:38px}
+@media(max-width:1000px){.ft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.ft{margin-top:50px}.ft-grid{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 14px;margin:0 -20px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.ft-grid::-webkit-scrollbar{display:none}.ft-card{flex:0 0 82%;scroll-snap-align:center}.ft-name{font-size:1.15rem}.ft-cta .btn{width:100%;text-align:center}}
 /* shared calling */
 .shared .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
 .shared .photo{border-radius:28px;overflow:hidden;background:#111;box-shadow:0 30px 60px rgba(42,10,30,.18)}
@@ -235,8 +259,13 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
 .angela-cover-stack-title{font-family:var(--serif);font-size:clamp(1.5rem,2.5vw,2rem);font-weight:600;line-height:1.2}
 .angela-cover-stack-action{color:var(--pink-deep);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:560px){.angela-cover-stack{grid-template-columns:1fr;gap:4px;padding:20px 16px;text-align:center}.angela-cover-stack-art{width:100%;height:190px}.angela-cover-stack-art img{top:5px;width:100px;height:141px}.angela-cover-stack-badge{align-self:center}}
+.links a.nav-vault{color:var(--pink-deep);font-weight:700;padding:6px 16px;border:1.5px solid var(--pink-light);border-radius:999px;background:var(--blush)}
+.links a.nav-vault::after{display:none}
+.links a.nav-vault:hover{background:var(--blush-2)}
+.mobile-menu a.nav-vault{color:var(--pink-deep);font-weight:700}
+.mobile-menu a.nav-vault::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--pink);margin-right:10px;vertical-align:middle}
 </style>
-<link rel="stylesheet" href="/author/assets/catalog-engine.css?v=20261203g">
+<link rel="stylesheet" href="/author/assets/catalog-engine.css?v=20261204a">
 <link rel="preload" as="image" href="/author/assets/vault/door-800.webp"><link rel="preload" as="image" href="/author/assets/vault/frame-1672.webp">
 </head>
 <body>
@@ -244,26 +273,30 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
  <div class="wrap nav">
   <a class="brand" href="/author/">Angela <em>Davis</em></a>
   <nav class="links">
-   <a href="/author/#books">Books</a><a href="/author/study-vault/" aria-current="page">Study Vault</a><a href="/author/#about">About Angela</a><a href="/author/#influencher">InfluencHer</a><a href="/author/#speaking">Speaking</a><a href="/author/#live">Angela Davis Live</a>
+   <a href="/author/#books">Books</a><a class="nav-vault" href="/author/study-vault/" aria-current="page">Study Vault</a><a href="/author/#about">About Angela</a><a href="/author/#influencher">InfluencHer</a><a href="/author/#speaking">Speaking</a><a href="/author/#live">Angela Davis Live</a>
   </nav>
   <a class="btn btn-glow" href="/author/#books">Shop Books</a>
   <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('mm').classList.toggle('open')">&#9776;</button>
  </div>
  <nav class="mobile-menu" id="mm" onclick="this.classList.remove('open')">
-  <a href="/author/#books">Books</a><a href="/author/study-vault/" aria-current="page">Study Vault</a><a href="/author/#about">About Angela</a><a href="/author/#influencher">InfluencHer</a><a href="/author/#speaking">Speaking</a><a href="/author/#live">Angela Davis Live</a>
+  <a href="/author/#books">Books</a><a class="nav-vault" href="/author/study-vault/" aria-current="page">Study Vault</a><a href="/author/#about">About Angela</a><a href="/author/#influencher">InfluencHer</a><a href="/author/#speaking">Speaking</a><a href="/author/#live">Angela Davis Live</a>
  </nav>
 </header>
 <main>
-<section class="bg-ivory" id="studies" style="padding-top:48px" aria-labelledby="bgg-title">
+<section class="bg-ivory" id="studies" aria-labelledby="bgg-title" style="padding-top:56px">
  <div class="wrap">
-  <div style="text-align:center;max-width:800px;margin:0 auto 42px">
-   <div class="eyebrow">The Study Vault</div>
-   <h2 class="title" id="bgg-title">Bible Growth <em>Guides.</em></h2>
-   <p class="body" style="margin:0 auto">Short, practical Scripture-based Bible Growth Guides by <span style="white-space:nowrap">Apostle Angela Davis</span>. Each digital guide is delivered after purchase.</p>
+  <div class="adl-empower">
+   <figure class="adl-empower__photo"><img src="/author/assets/portrait/angela-portrait-760.webp" srcset="/author/assets/portrait/angela-portrait-480.webp 480w, /author/assets/portrait/angela-portrait-760.webp 760w, /author/assets/portrait/angela-portrait-952.webp 952w" sizes="(max-width: 900px) 62vw, 430px" width="952" height="1270" alt="Apostle Angela Davis" fetchpriority="high"></figure>
+   <div class="adl-empower__copy">
+    <div class="adl-empower__eyebrow">FAITH &middot; IDENTITY &middot; PURPOSE</div>
+    <h1 class="adl-empower__title" id="bgg-title">Empowered by Truth.<br><em>Equipped for Purpose.</em></h1>
+    <p class="adl-empower__body">My purpose is to empower women through the Word of God, helping them overcome limitations, discover their identity and become who God called them to be.</p>
+    <p class="adl-empower__key">Knowledge brings clarity. Application produces transformation.</p>
+    <div class="adl-empower__sig"><span class="adl-empower__name">Apostle Angela Davis</span><span class="adl-empower__roles">APOSTLE &middot; AUTHOR &middot; WOMEN&rsquo;S EMPOWERMENT</span></div>
+   </div>
   </div>
-
-  <div class="adl-vault" id="adlVault"></div>
-  <script src="/author/assets/catalog-engine.js?v=20261203g"></script>
+<div class="adl-vault" id="adlVault"></div>
+  <script src="/author/assets/catalog-engine.js?v=20261204a"></script>
   <div id="adlCatalogTop"></div>
   <div class="adl-catalog" id="angela-study-list" aria-live="polite"></div>
   <noscript><a class="angela-cover-stack" href="#studies" aria-label="View all Bible Growth Guides by Apostle Angela Davis">
@@ -1053,7 +1086,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
  <div class="wrap">
   <div class="grid">
    <div><div class="brand">Angela <em>Davis</em></div><p>Apostle, author, speaker and founder of InfluencHer. Scripture-based teaching for women who want to grow with purpose, depth and clarity.</p></div>
-   <div><h4>Explore</h4><a href="/author/#books">Books</a><a href="/author/study-vault/" aria-current="page">Study Vault</a><a href="/author/#about">About Angela</a><a href="/author/#influencher">InfluencHer</a><a href="/author/#speaking">Speaking</a><a href="/author/#watch">Watch</a></div>
+   <div><h4>Explore</h4><a href="/author/#books">Books</a><a class="nav-vault" href="/author/study-vault/" aria-current="page">Study Vault</a><a href="/author/#about">About Angela</a><a href="/author/#influencher">InfluencHer</a><a href="/author/#speaking">Speaking</a><a href="/author/#watch">Watch</a></div>
    <div><h4>Connect</h4><a href="https://angeladavislive.com">Angela Davis Live</a><a href="https://angeladavislive.com/influencHer">InfluencHer Conference</a><a href="https://www.youtube.com/@angeladavislive" target="_blank" rel="noopener">YouTube</a><a href="mailto:AngelaDavisLive@gmail.com">AngelaDavisLive@gmail.com</a></div>
   </div>
   <div class="legal"><span>© 2026 Angela Davis</span><span class="imprint"><picture><source type="image/webp" srcset="/author/assets/ironpen-mark-64.webp 1x, /author/assets/ironpen-mark-128.webp 2x"><img src="/author/assets/ironpen-mark-64.png" width="31" height="32" alt="" loading="lazy" decoding="async"></picture><span>Published by Iron Pen Publishing</span></span></div>
