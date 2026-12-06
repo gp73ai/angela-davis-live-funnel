@@ -13,6 +13,10 @@
     {
       "source": "/dashboard",
       "destination": "/dashboard.html"
+    },
+    {
+      "source": "/study-club",
+      "destination": "/choose-your-path.html"
     }
   ]
 }

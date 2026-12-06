@@ -738,7 +738,7 @@
   <div class="nav-links">
     <a href="/author">Books &amp; Author</a>
     <a href="#resources">Resources</a>
-    <a href="#">Discipleship (Coming Soon)</a>
+    <a href="#study-club">Iron Pen Study Club</a>
     <a href="/choose-your-path">Choose Your Path</a>
     <a href="#" target="_blank" class="nav-cta">Get Access →</a>
   </div>
@@ -817,7 +817,7 @@
   <div style="font-size:12px;color:#555;margin-bottom:6px">&#128274; <span style="color:#aaa">3 more topics available with membership &mdash;</span> <span style="color:#ff2d8d;text-decoration:underline;cursor:pointer" onclick="showPaywall('test')">unlock them &rarr;</span></div>
 
   <div id="topicLockNudge" style="display:none;background:#0f0f00;border:1px solid rgba(255,45,141,0.2);border-radius:8px;padding:10px 14px;font-size:13px;color:#aaa;margin-bottom:8px;align-items:center;justify-content:space-between;gap:10px">
-    <span>This topic unlocks with Core access.</span>
+    <span>This topic is included with Iron Pen Study Club membership.</span>
     <a href="#" onclick="showPaywall('test');return false" style="background:#ff2d8d;color:#000;font-weight:700;font-size:12px;padding:5px 12px;border-radius:6px;text-decoration:none;white-space:nowrap">Unlock &rarr;</a>
   </div>
 
@@ -922,8 +922,18 @@
   </div>
 
 <!-- ─── GO DEEPER SECTION (full width, outside bot-section) ─── -->
+<section class="go-deeper-section" id="study-club">
+  <div class="go-deeper-inner">
+    <div class="conversion-label">Go deeper with this topic</div>
+    <h2 class="go-deeper-title">Iron Pen Study Club</h2>
+    <hr class="go-deeper-rule">
+    <div data-ironpen-membership></div>
+  </div>
+</section>
+<!-- RETIRED 2026-12-05 (legacy Starter/Builder/Discipleship/Framework offers). Kept hidden, not deleted. -->
+<div hidden aria-hidden="true">
 <section class="go-deeper-section">
-  <div id="conversion-cards">
+  <div id="conversion-cards-retired">
     <div class="go-deeper-inner">
     <div class="conversion-label">Go deeper with this topic</div>
     <h2 class="go-deeper-title">Choose How Deep You Want to Go</h2>
@@ -978,6 +988,7 @@
     </div>
   </div>
 </section>
+</div>
 
 
 
@@ -1032,7 +1043,8 @@
       <a class="product-btn" href="https://cj52jm-ie.myshopify.com/products/when-prayer-feels-dead" target="_blank">Get It Now</a>
     </div>
 
-    <div class="product-card featured">
+    <!-- RETIRED 2026-12-05: unapproved offer with placeholder checkout. Hidden, not deleted. -->
+    <div hidden class="product-card featured">
       <div class="product-badge">Monthly</div>
       <div class="product-price">$7/mo</div>
       <div class="product-name">The Discipleship Circle</div>
@@ -1040,7 +1052,8 @@
       <a class="product-btn" href="#" target="_blank">Shared discipleship access coming soon</a>
     </div>
 
-    <div class="product-card">
+    <!-- RETIRED 2026-12-05: unapproved offer with placeholder checkout. Hidden, not deleted. -->
+    <div hidden class="product-card">
       <div class="product-badge coming">Coming Soon</div>
       <div class="product-price">$29</div>
       <div class="product-name">Framework Training — Under Review</div>
@@ -1119,7 +1132,7 @@
     // TODO: Replace with real Stripe checkout session creation
     console.log('[ADL] Stripe checkout placeholder — tier:', tier);
     const msgs = {
-      core:    'Core access is coming soon. You\'re early — full system unlocking is being finalized.\n\nYou\'ll get full chat, all tests, and growth tracking.',
+      core:    'Iron Pen Study Club membership opens soon. You\'re early — full system unlocking is being finalized.\n\nYou\'ll get full chat, all tests, and growth tracking.',
       premium: 'Premium access (with voice) is coming soon.\n\nYou\'ll get everything + voice interaction + priority access.'
     };
     alert(msgs[tier] || 'Coming soon.');
@@ -1626,7 +1639,7 @@
         <button class="gp73-sel-pill locked" onclick="showTestUnlock(this)">&#128274; Transformation</button>
       </div>
       <div class="gp73-unlock-nudge" id="testUnlockNudge">
-        <span>Unlocks with Core access &mdash; $19/month</span>
+        <span>Included with Iron Pen Study Club membership</span>
         <a href="#" onclick="showPaywall('test');return false">Unlock &rarr;</a>
       </div>
       <button class="gp73-submit" id="testStartBtn" onclick="startQuiz()" disabled>Start Test &rarr;</button>
@@ -1645,7 +1658,8 @@
       <div class="gp73-paywall">
         <h2>You've started measuring your understanding.</h2>
         <p>Unlock full test access, all topics, growth tracking, and your discipleship dashboard to go deeper.</p>
-        <div class="gp73-tier-cards">
+        <div data-ironpen-membership></div>
+<div hidden aria-hidden="true"><div class="gp73-tier-cards">
           <a href="#" class="gp73-tier-card">
             <div class="gp73-tier-price">$7<span style="font-size:14px;font-weight:400;color:#888">/mo</span></div>
             <div class="gp73-tier-name">Starter &mdash; See Where You Stand</div>
@@ -1661,7 +1675,7 @@
             <div class="gp73-tier-name">Discipleship &mdash; Commit to Real Growth</div>
             <div class="gp73-tier-desc">Full test access, complete dashboard insights, pattern tracking, and a structured path for ongoing development in truth.</div>
           </a>
-        </div>
+        </div></div>
         <button class="gp73-close" onclick="closeModal('testModal')">Maybe later</button>
       </div>
     </div>
@@ -1675,7 +1689,8 @@
       <p style="font-size:12px;color:#555;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px">You've already started seeing where you stand.</p>
       <h2 id="paywallHeadline">Now track your growth and unlock full access.</h2>
       <p id="paywallBody">Continue your discipleship journey with full system access.</p>
-      <div class="gp73-tier-cards">
+      <div data-ironpen-membership></div>
+<div hidden aria-hidden="true"><div class="gp73-tier-cards">
         <a href="#" class="gp73-tier-card">
           <div class="gp73-tier-price">$7<span style="font-size:14px;font-weight:400;color:#888">/mo</span></div>
           <div class="gp73-tier-name">Starter &mdash; See Where You Stand</div>
@@ -1691,7 +1706,7 @@
           <div class="gp73-tier-name">Discipleship &mdash; Commit to Real Growth</div>
           <div class="gp73-tier-desc">Full access to all tests, complete dashboard with insights, pattern tracking, and a structured development path.</div>
         </a>
-      </div>
+      </div></div>
       <button class="gp73-close" onclick="closeModal('paywallModal')">Maybe later</button>
     </div>
   </div>
@@ -1705,5 +1720,6 @@
   </div>
 </template>
 
+<script src="/assets/ironpen-membership.js" defer></script>
 </body>
 </html>
