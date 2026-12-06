@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Free Booklet</title>
+<!-- REUSABLE FREE BOOKLET LANDING PAGE (staging, not released)
+     One file serves both author sites. Each copy only changes BOOKLET below.
+     Routes: godsprisoner.com/free-booklet/<slug>/  and  angeladavislive.com/free-booklet/<slug>/
+     Delivery: the PDF link is never on this page. The form posts to the existing n8n instance, which
+     records consent for THIS author only (separate Kit tag per author), applies the edition tag, and
+     emails the correct edition through Kit. Tracking (Pixel / UTM) is added by Muse in TRACKING below. -->
+<style>
+  :root{--ink:#14110d;--paper:#faf7f1;--accent:#b8862b;--muted:#6b6257}
+  *{box-sizing:border-box}body{margin:0;font-family:Georgia,"Times New Roman",serif;background:var(--paper);color:var(--ink)}
+  .wrap{max-width:1000px;margin:0 auto;padding:48px 22px;display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  @media(max-width:760px){.wrap{grid-template-columns:1fr;padding:28px 18px}}
+  .cover{width:100%;max-width:380px;justify-self:center;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.25);background:#ddd;aspect-ratio:2/3;object-fit:cover}
+  .eyebrow{font:700 12px/1 Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+  h1{font-size:38px;line-height:1.12;margin:12px 0}
+  .by{font:15px Arial,sans-serif;color:var(--muted);margin-bottom:16px}
+  ul{padding-left:20px;line-height:1.6}
+  form{margin-top:20px;display:grid;gap:10px;font-family:Arial,sans-serif}
+  input[type=text],input[type=email]{padding:13px 14px;border:1px solid #cfc6b8;border-radius:8px;font-size:16px;background:#fff}
+  label.consent{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:flex-start}
+  button{padding:14px;border:0;border-radius:8px;background:var(--ink);color:#fff;font-size:16px;font-weight:700;cursor:pointer}
+  button[disabled]{opacity:.55;cursor:default}
+  .msg{font:15px Arial,sans-serif;margin-top:6px}
+  .hp{position:absolute;left:-9999px}
+  .privacy{font:12px/1.5 Arial,sans-serif;color:var(--muted);margin:6px 0 0}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <img class="cover" id="cover" alt="">
+  <section>
+    <div class="eyebrow">Free booklet</div>
+    <h1 id="title"></h1>
+    <div class="by" id="by"></div>
+    <p id="promise"></p>
+    <ul id="points"></ul>
+    <form id="f" novalidate>
+      <input type="text" name="first_name" placeholder="First name (optional)" autocomplete="given-name">
+      <input type="email" name="email" placeholder="Email address" autocomplete="email" required>
+      <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="consent"><input type="checkbox" name="consent_delivery" required> <span id="consent-delivery"></span></label>
+      <label class="consent"><input type="checkbox" name="consent_marketing"> <span id="consent-marketing"></span></label>
+      <button type="submit" id="btn">Send me the booklet</button>
+      <div class="msg" id="msg" role="status"></div>
+      <p class="privacy" id="privacy"></p>
+    </form>
+  </section>
+</main>
+<script>
+var BOOKLET = {
+  released: false,                       // stays false until Chief releases the booklet
+  slug: 'foundation',
+  author: 'angela',                // 'godsprisoner' or 'angela': decides edition and marketing permission
+  authorName: 'Apostle Angela Davis',
+  edition: 'Angela Davis Edition',               // or 'Angela Davis Edition'
+  title: 'Understanding Salvation: The Foundation',
+  promise: 'A free foundational booklet on what salvation is, why you need it and what comes next.',
+  points: ['What God says about who you are', 'Why salvation is necessary', 'What happens when you are saved, and what comes next'],
+  cover: '/free-booklet/foundation/cover.jpg',
+  endpoint: 'https://n8n.srv1325780.hstgr.cloud/webhook/ironpen-booklet-optin', // existing n8n; workflow built after Muse's platform decision
+  kitTag: 'booklet-foundation-angela',                                  // one tag per author and booklet
+};
+// Fires only after the server confirms registration. Receives booklet and author only: never name or email.
+var TRACKING = { onSubmit: function (e) { if (window.fbq) fbq('track', 'Lead', { content_name: e.booklet, content_category: e.author }); } };
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  $('title').textContent = BOOKLET.title; document.title = BOOKLET.title + ' | Free Booklet';
+  $('by').textContent = 'By ' + BOOKLET.authorName + (BOOKLET.edition !== 'GODSPRISONER' ? ' · ' + BOOKLET.edition : '');
+  $('promise').textContent = BOOKLET.promise; $('cover').src = BOOKLET.cover; $('cover').alt = BOOKLET.title + ' cover';
+  BOOKLET.points.forEach(function (p) { var li = document.createElement('li'); li.textContent = p; $('points').appendChild(li); });
+  $('consent-delivery').textContent = 'Email me this free booklet (required to receive it).';
+  $('consent-marketing').textContent = 'Also send me future teaching and updates from ' + BOOKLET.authorName + '. Optional. Unsubscribe anytime.';
+  $('privacy').innerHTML = 'Privacy: your email is used to deliver this booklet' + ' and, only if you tick the second box, for updates from ' + BOOKLET.authorName + '. Each author keeps a separate list. We never sell or share your information. To be removed, use the unsubscribe link or reply to any email from us.';
+  if (!BOOKLET.released) { $('btn').disabled = true; $('btn').textContent = 'Available soon'; }
+  var utm = {}; new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_/.test(k)) utm[k] = v.slice(0, 100); });
+  $('f').addEventListener('submit', function (e) {
+    e.preventDefault(); var f = e.target, m = $('msg');
+    if (!BOOKLET.released) return;
+    if (f.company.value) return;
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value) || !f.consent_delivery.checked) { m.textContent = 'Please add your email and tick the first box.'; return; }
+    var d = { first_name: f.first_name.value.trim().slice(0, 60), email: f.email.value.trim(), consent_delivery: true, consent_marketing: !!f.consent_marketing.checked, author: BOOKLET.author,
+              edition: BOOKLET.edition, booklet: BOOKLET.slug, kit_tag: BOOKLET.kitTag, source_url: location.href.split('?')[0], utm: utm };
+    $('btn').disabled = true; m.textContent = 'Sending...';
+    fetch(BOOKLET.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw 0; TRACKING.onSubmit({ booklet: d.booklet, author: d.author }); }); }).then(function () { m.textContent = 'Check your inbox. Your booklet is on its way.'; f.reset(); })
+      .catch(function () { $('btn').disabled = false; m.textContent = 'Something went wrong. Please try again.'; });
+  });
+})();
+</script>
+</body>
+</html>
