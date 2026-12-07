@@ -264,6 +264,12 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
 .links a.nav-vault:hover{background:var(--blush-2)}
 .mobile-menu a.nav-vault{color:var(--pink-deep);font-weight:700}
 .mobile-menu a.nav-vault::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--pink);margin-right:10px;vertical-align:middle}
+
+/* My Iron Pen Study Club button (matches GODSPRISONER, 2026-12-06) */
+.links a.nav-club{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 7px;border-radius:999px;background:linear-gradient(135deg,#b8892b,#e6c06a 55%,#a87a22);color:#14213d!important;border:1.5px solid #14213d;font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;white-space:nowrap;line-height:1;box-shadow:0 6px 18px -8px rgba(184,137,43,.9)}
+.links a.nav-club:hover{filter:brightness(1.06)}
+.links a.nav-club img,.mobile-menu a.mm-club img{width:22px;height:22px;border-radius:50%;background:#14213d;padding:2px;flex:none}
+.mobile-menu a.mm-club{display:flex;align-items:center;gap:10px;margin:6px 0;padding:10px 14px 10px 10px;border-radius:999px;border:1.5px solid #14213d;background:linear-gradient(135deg,#b8892b,#e6c06a 55%,#a87a22);color:#14213d;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.95rem}
 </style>
 <script>if(/[?&]code=/.test(location.search)&&/[?&]state=/.test(location.search))location.replace("/author/study-vault/"+location.search);</script>
 </head>
@@ -272,13 +278,13 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
  <div class="wrap nav">
   <a class="brand" href="#top">Angela <em>Davis</em></a>
   <nav class="links">
-   <a href="#books">Books</a><a class="nav-vault" href="/author/study-vault/">Study Vault</a><a href="/study-club">Study Club</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#live">Angela Davis Live</a>
+   <a href="#books">Books</a><a class="nav-vault" href="/author/study-vault/">Study Vault</a><a class="nav-club" href="/study-club"><img src="https://godsprisoner.com/study-club/assets/ironpen-mark.png" alt="" width="22" height="22">My Iron Pen Study Club</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#live">Angela Davis Live</a>
   </nav>
   <a class="btn btn-glow" href="#books">Shop Books</a>
   <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('mm').classList.toggle('open')">&#9776;</button>
  </div>
  <nav class="mobile-menu" id="mm" onclick="this.classList.remove('open')">
-  <a href="#books">Books</a><a class="nav-vault" href="/author/study-vault/">Study Vault</a><a href="/study-club">Study Club</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#live">Angela Davis Live</a>
+  <a href="#books">Books</a><a class="nav-vault" href="/author/study-vault/">Study Vault</a><a class="mm-club" href="/study-club"><img src="https://godsprisoner.com/study-club/assets/ironpen-mark.png" alt="" width="22" height="22">My Iron Pen Study Club</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#live">Angela Davis Live</a>
  </nav>
 </header>
 
