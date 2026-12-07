@@ -89,7 +89,7 @@ var TRACKING = { onSubmit: function (e) { if (window.fbq) fbq('track', 'Lead', {
               edition: BOOKLET.edition, booklet: BOOKLET.slug, kit_tag: BOOKLET.kitTag, source_url: location.href.split('?')[0], utm: utm };
     $('btn').disabled = true; m.textContent = 'Sending...';
     fetch(BOOKLET.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
-      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw 0; TRACKING.onSubmit({ booklet: d.booklet, author: d.author }); }); }).then(function () { m.textContent = 'Check your inbox. Your booklet is on its way.'; f.reset(); })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw 0; TRACKING.onSubmit({ booklet: d.booklet, author: d.author }); }); }).then(function () { m.textContent = "Your free e-book is on its way! Check your inbox. If you don't see it, check your Promotions, Spam or Junk folder. It comes from members@angeladavislive.com."; f.reset(); })
       .catch(function () { $('btn').disabled = false; m.textContent = 'Something went wrong. Please try again.'; });
   });
 })();
