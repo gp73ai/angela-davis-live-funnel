@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Interactive E-Book</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="fonts" rel="stylesheet" href="">
+<style>
+/* VOICE: reverent, confident, editorial; a premium book launch, not a lead-gen form.
+   IDEA: a bound book on a reading table; the page opens like its own front matter.
+   PICTURE: the real cover, standing on a soft halo, with a real interior page fanned behind it.
+   COLOUR and TYPE: every value comes from the offer's tokens (per author); serif display + clean sans.
+   LAYOUT: hero, proof strip, how it works, look inside, contents, Scripture band, author, final CTA. */
+:root{color-scheme:light;--bg:#fbf7ee;--paper:#f3ebda;--band:#22201c;--bandInk:#f6efe0;--accent:#b8862b;--accentInk:#fff;--ink:#22201c;--muted:#5d564b;--line:#e2d6bd;--halo:#e9d6a8;--fT:Georgia,serif;--fB:system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--fB);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--fT);line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px}
+[hidden]{display:none!important}
+p{margin:0}.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,6vw,92px) max(5vw,18px)}
+.lede{color:var(--muted);font-size:18px;max-width:62ch}
+.kicker{font-weight:600;color:var(--accent);font-size:15px;margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;background:var(--accent);color:var(--accentInk);font:600 17px var(--fB);border:0;text-decoration:none;cursor:pointer;box-shadow:0 10px 24px -12px var(--accent)}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent);box-shadow:none;margin-left:6px}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(5vw,18px);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{font-family:var(--fT);font-size:20px;font-weight:700}
+.pill{font-size:13px;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--muted)}
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(40px,4.5vw,60px);line-height:1.04}
+@media(min-width:421px){.hero h1 .keep{white-space:nowrap}}
+.sub{text-wrap:balance;font-family:var(--fT);font-style:italic;font-size:clamp(20px,2vw,25px);color:var(--muted);margin:14px 0 22px}
+.hook{font-size:18px;max-width:58ch;margin-bottom:22px}
+.ticks{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:10px}
+.ticks li{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start}
+.ticks svg{margin-top:4px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;color:var(--muted);font-size:14px}
+.byline{display:flex;align-items:center;gap:12px;margin:0 0 22px}.byline img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--accent);background:var(--paper)}.byline span{font-size:15px;color:var(--muted)}.byline b{display:block;color:var(--ink);font-size:16px}
+.meta b{color:var(--ink)}
+.art{position:relative;aspect-ratio:4/4.3;display:grid;place-items:center}
+.art::before{content:"";position:absolute;width:88%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,var(--halo),transparent 72%);}
+.art .inner{position:absolute;width:52%;right:2%;top:12%;transform:rotate(7deg);border-radius:6px;box-shadow:0 24px 50px -22px rgba(0,0,0,.45);opacity:.96}
+.art .cover{position:relative;width:62%;border-radius:6px;box-shadow:0 2px 0 rgba(255,255,255,.4) inset,0 40px 70px -28px rgba(0,0,0,.6),0 8px 18px -8px rgba(0,0,0,.35);transform:rotate(-3deg)}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.art{order:-1;max-width:440px;margin:0 auto;width:100%}}
+</style>
+<header class="top"><span class="brand" id="brand"></span><span class="pill" id="status"></span></header>
+<section class="band"><div class="wrap hero">
+  <div>
+    <p class="kicker" id="kicker"></p>
+    <h1 id="title"></h1>
+    <p class="sub" id="subtitle"></p>
+    <div class="byline" id="byline" hidden><img id="bylineImg" alt=""><span><b id="bylineName"></b><span id="bylineEd"></span></span></div>
+    <p class="hook" id="hook"></p>
+    <ul class="ticks" id="benefits"></ul>
+    <a class="btn" href="#get" id="cta1"></a><a class="btn ghost" href="#get" id="cta2" hidden></a>
+    <div class="meta" id="meta"></div>
+  </div>
+  <div class="art"><img class="inner" id="heroInner" alt=""><img class="cover" id="cover" alt=""></div>
+</div></section>
+
+<style>
+.stats{background:var(--band);color:var(--bandInk)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stat b{display:block;font-family:var(--fT);font-size:clamp(32px,3.6vw,46px);line-height:1;color:var(--accentOnBand,var(--accent))}
+.stat span{font-size:15px;opacity:.85}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band stats" style="padding-block:34px"><div class="wrap" id="stats"></div></section>
+<style>
+/* Optional sections: each renders only when the offer config provides it (Foundation provides none). */
+.msg{background:var(--paper);text-align:center}
+.msg h2{max-width:900px;margin:0 auto;font-size:clamp(28px,3.4vw,42px)}
+.msg p{max-width:720px;margin:16px auto 0;color:var(--muted);font-size:18px}
+.test{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+.test img{width:100%;border-radius:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.55);display:block}
+.chips2{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}.chips2 span{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.vols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+.vol{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:10px;align-content:start;text-align:center}
+.vol img{width:72%;margin:0 auto;border-radius:6px;box-shadow:0 20px 40px -22px rgba(0,0,0,.55)}
+.vol small{color:var(--accent);font-weight:700;font-size:13px}.vol h3{font-size:20px}.vol p{color:var(--muted);font-size:15px}
+.club{background:var(--band);color:var(--bandInk)}
+.clubg{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:28px;align-items:center;max-width:1080px;margin:0 auto}
+.clubg img{width:120px;height:auto}.clubg h2{color:var(--bandInk)}.clubg p{opacity:.9;margin-top:10px;max-width:60ch}
+.clubg cite{display:block;margin-top:10px;font-style:italic;color:var(--accentOnBand,var(--accent));font-size:15px}
+.mission{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}.mission b{display:block;font-family:var(--fT);font-size:19px;margin-bottom:6px}
+@media(max-width:820px){.test,.clubg{grid-template-columns:1fr}.vols{grid-template-columns:1fr}.clubg{text-align:center}.clubg img{margin:0 auto}.vol img{width:55%}}
+</style>
+<section class="band cab" id="cab" hidden><div class="wrap"><p class="kicker">The Poison Cabinet</p><h2 id="cabTitle"></h2>
+  <div class="cabshelf"><div class="cabrow" id="cabRow"></div></div>
+  <p class="cabnote">Seven bottles. Seven promises. Each one fills to your score in the free, private Poison Inventory.</p>
+  <a class="btn" id="cabCta" target="_blank" rel="noopener"></a></div></section>
+<style>
+.cab{background:radial-gradient(ellipse at 50% 0%,#14463a 0%,#0b2a22 55%,#071a15 100%);color:#f3ead2;text-align:center}
+.cab h2{color:#f3ead2}.cab .kicker{color:var(--accentOnBand)}
+.cabshelf{margin:28px auto 10px;max-width:980px;padding:22px 18px 0;border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(0,0,0,.25));box-shadow:inset 0 0 0 1px rgba(216,181,91,.35)}
+.cabrow{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;align-items:end;padding-bottom:14px;border-bottom:10px solid #6b4f1d;box-shadow:0 12px 0 -4px #3d2c0f}
+.cabrow figure{margin:0;opacity:0;transform:translateY(14px);animation:cabIn .9s ease forwards;animation-delay:var(--d)}
+.cabrow img{width:100%;max-height:200px;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.55))}
+.cabrow figcaption{font-size:13px;margin-top:8px;color:#e9dcb8;letter-spacing:.02em}
+.cabnote{margin:18px auto 22px;max-width:620px;color:#d9ccaa}
+@keyframes cabIn{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.cabrow figure{animation:none;opacity:1;transform:none}}
+@media(max-width:700px){.cabrow{grid-template-columns:repeat(4,1fr);gap:8px}.cabrow img{max-height:130px}.cabrow figcaption{font-size:11px}}
+</style>
+<section class="band msg" id="cmsg" hidden><h2 id="cmsgTitle"></h2><p id="cmsgText"></p></section>
+<section class="band" id="test" hidden><div class="wrap test">
+  <img id="testImg" alt="">
+  <div><p class="kicker" id="testKicker"></p><h2 id="testTitle"></h2><p class="lede" style="margin-top:14px" id="testLede"></p>
+  <div class="chips2" id="testChips"></div><a class="btn" id="testCta" target="_blank" rel="noopener"></a><p style="margin-top:12px;font-size:14px;color:var(--muted)" id="testNote"></p></div>
+</div></section>
+
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;gap:12px;align-content:start}
+.step .n{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--accentInk);font:700 18px var(--fT)}
+.step p{color:var(--muted)}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap">
+  <p class="kicker" id="howKicker">How the interactive e-book works</p>
+  <h2 id="howTitle"></h2>
+  <div class="steps" id="steps"></div>
+  <p style="margin-top:18px;font-size:14px;color:var(--muted)" id="readerNote"></p>
+</div></section>
+
+<style>
+.look{background:var(--paper)}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 2px 18px;scrollbar-width:thin}
+.card{flex:0 0 clamp(230px,26vw,300px);scroll-snap-align:start;margin:0}
+.card button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;box-shadow:0 18px 40px -22px rgba(0,0,0,.5);background:#fff}
+.card figcaption{margin-top:12px;font-size:15px}.card figcaption small{display:block;color:var(--muted)}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,640px)}
+dialog::backdrop{background:rgba(10,8,6,.82)}
+dialog img{width:100%;max-height:86vh;object-fit:contain;border-radius:6px;display:block}
+dialog button{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
+</style>
+<section class="band look" id="look"><div class="wrap">
+  <div class="lhead"><div><p class="kicker">Look inside</p><h2>Real pages from the book</h2></div>
+  <div class="nav"><button type="button" id="prev" aria-label="Previous page">‹</button> <button type="button" id="next" aria-label="Next page">›</button></div></div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Preview pages"></div>
+  <p style="font-size:14px;color:var(--muted)" id="previewNote"></p>
+</div></section>
+<dialog id="zoom"><img id="zoomImg" alt=""><button type="button" id="zoomClose" aria-label="Close">×</button></dialog>
+
+<style>
+.toc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
+.toc ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.toc li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+.toc li span{color:var(--accent);font-weight:600;font-size:14px;padding-top:3px}
+.toc li b{font-family:var(--fT);font-size:20px;font-weight:600;line-height:1.25}
+@media(max-width:820px){.toc{grid-template-columns:1fr}.toc li{grid-template-columns:80px 1fr}}
+</style>
+<section class="band"><div class="wrap toc">
+  <div><p class="kicker">What is inside</p><h2 id="tocTitle"></h2><p class="lede" style="margin-top:16px" id="tocLede"></p></div>
+  <ol id="toc"></ol>
+</div></section>
+
+<style>
+.verse{background:var(--band);color:var(--bandInk);text-align:center}
+.verse blockquote{margin:0 auto;max-width:860px;font-family:var(--fT);font-style:italic;font-size:clamp(22px,2.6vw,32px);line-height:1.4}
+.verse cite{display:block;margin-top:18px;font-style:normal;font-size:15px;color:var(--accentOnBand,var(--accent));font-weight:600}
+</style>
+<section class="band look" id="series" hidden><div class="wrap"><p class="kicker" id="seriesKicker"></p><h2 id="seriesTitle"></h2><p class="lede" style="margin-top:12px" id="seriesLede"></p><div class="vols" id="vols"></div></div></section>
+<section class="band club" id="club" hidden><div class="clubg"><img id="clubLogo" alt="My Iron Pen Study Club"><div><p class="kicker" style="color:var(--accentOnBand,var(--accent))" id="clubKicker"></p><h2 id="clubTitle"></h2><p id="clubText"></p><cite id="clubVerse"></cite></div><a class="btn" id="clubCta"></a></div></section>
+<section class="band verse"><blockquote id="verse"></blockquote><cite id="verseRef"></cite></section>
+
+<style>
+.author{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;max-width:980px;margin:0 auto}
+.photo{width:200px;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:16px;box-shadow:0 24px 50px -24px rgba(0,0,0,.5);background:var(--paper)}
+.mono{width:200px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--paper);border:1px solid var(--line);font:700 64px var(--fT);color:var(--accent)}
+.pending{display:inline-block;margin-top:14px;font-size:13px;padding:6px 12px;border-radius:8px;background:var(--paper);border:1px dashed var(--accent);color:var(--muted)}
+@media(max-width:700px){.author{grid-template-columns:1fr;text-align:center}.mono,.photo{width:170px;margin:0 auto}}
+</style>
+<section class="band"><div class="author">
+  <div class="mono" id="mono" aria-hidden="true"></div><img class="photo" id="photo" alt="" hidden>
+  <div><p class="kicker">About the author</p><h2 id="authorName"></h2><p class="lede" style="margin-top:14px" id="bio"></p><div class="mission" id="mission" hidden><b id="missionTitle"></b><p class="lede" id="missionText"></p></div><span class="pending" id="bioFlag" hidden>Approved biography to be inserted before release</span></div>
+</div></section>
+
+<style>
+.final{background:var(--paper)}
+.fgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.fgrid img{width:min(320px,80%);margin:0 auto;display:block;border-radius:6px;box-shadow:0 30px 60px -28px rgba(0,0,0,.55)}
+form{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,34px);display:grid;gap:14px}
+label.f{display:grid;gap:6px;font-weight:600;font-size:15px}
+input[type=text],input[type=email]{min-height:50px;border-radius:12px;border:1px solid var(--line);padding:0 14px;font:16px var(--fB);background:#fff;color:#222}
+.chk{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:15px;align-items:start}.chk input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent)}
+.hp{position:absolute;left:-9999px}
+.privacy{font-size:13px;color:var(--muted)}
+.btn[disabled]{opacity:.55;cursor:not-allowed;box-shadow:none}
+@media(max-width:820px){.fgrid{grid-template-columns:1fr}}
+</style>
+<section class="band final" id="get"><div class="wrap fgrid">
+  <img id="cover2" alt="">
+  <div>
+    <h2 id="finalTitle"></h2><p class="lede" style="margin:12px 0 22px" id="finalLede"></p>
+    <form id="f" novalidate>
+      <label class="f">First name<input type="text" name="first_name" autocomplete="given-name" maxlength="60"></label>
+      <label class="f">Email address<input type="email" name="email" autocomplete="email" required></label>
+      <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="chk"><input type="checkbox" name="consent_delivery"><span id="c1"></span></label>
+      <label class="chk"><input type="checkbox" name="consent_marketing"><span id="c2"></span></label>
+      <button class="btn" id="btn" type="submit"></button>
+      <p id="msg" role="status" style="min-height:1.4em;font-size:15px"></p>
+      <p class="privacy" id="privacy"></p>
+    </form>
+  </div>
+</div></section>
+<footer style="padding:26px max(5vw,18px);font-size:13px;color:var(--muted);text-align:center;border-top:1px solid var(--line)" id="foot"></footer>
+
+<script>
+/* ===== OFFER REGISTRY ENTRY (generated from offers.json; edit content there, not here) ===== */
+var OFFER = {"slug": "abcs", "title": "The ABCs of Christianity", "subtitle": "7 Must-Know Truths for a Strong Christian Foundation", "titleKeep": "The ABCs of Christianity", "kicker": "Free interactive book", "hook": "Hebrews 6:1-2 names the foundation every believer needs: repentance from dead works, faith toward God, the doctrine of baptisms, laying on of hands, resurrection of the dead, eternal judgment, and going on unto perfection. This free 64-page interactive book teaches all seven building blocks, lets you prove each truth with the Word, and ends with a 21-question examination.", "benefits": ["Seven building blocks from Hebrews 6:1-2, each taught with Scripture from the King James Version", "PROVE IT WITH THE WORD: 44 Scripture discoveries with the evidence highlighted", "Build Your Foundation: a free 21-question online examination with your results shown instantly, scored privately on your device"], "cta": "Get My Free Copy of The ABCs", "cta1Href": "#test", "cta1Text": "Build Your Foundation", "cta2": {"text": "Get the Free Book", "href": "#get"}, "pages": 64, "meta": [["64", "pages"], ["7", "building blocks"], ["21", "questions"], ["KJV", "Scripture"]], "stats": [["7", "building blocks"], ["44", "Scripture discoveries"], ["21", "examination questions"], ["Free", "interactive PDF"]], "message": {"title": "Building Strong Christians, Not Just Strong Churches.", "text": "Every building depends on what is underneath it. Hebrews 6:1-2 calls these truths the principles of the doctrine of Christ. Learn your ABCs, prove each one with the Word, then examine your understanding and see which blocks of your foundation are strong and which need attention."}, "assessment": {"img": "assets/viz.png", "imgAlt": "The seven wooden building blocks of The ABCs of Christianity", "kicker": "Build Your Foundation", "title": "Do You Know Your ABCs?", "lede": "Answer 21 questions, three for each building block. Your first-attempt score is kept, each block shows completed or mastered, and you see your results right away, free. Register to unlock your personalized study recommendations, the Foundational Understanding Checklist and the free PDF.", "chips": ["Repentance", "Faith", "Baptisms", "Laying on of Hands", "Resurrection", "Eternal Judgment", "Perfection"], "cta": "Build Your Foundation", "url": "https://myironpen.com/tools/abcs-of-christianity/", "note": "Private by design: your answers and scores stay on your device. Only your name, email and consent choices are sent when you register.", "authorParam": {"godsprisoner": "sedrick", "angela": "angela"}}, "howKicker": "How it works", "howTitle": "Learn it. Prove it. Build on it.", "steps": [["Learn the seven blocks", "Each building block from Hebrews 6:1-2 is taught with Scripture and an assignment."], ["Prove it with the Word", "Open 44 Scripture discoveries with the KJV evidence highlighted, including KNOW, RECKON, YIELD."], ["Build your foundation", "Take the 21-question examination. See your results instantly, then register for your recommendations and the free PDF."]], "readerNote": "The book works on any phone or computer, and the free Build Your Foundation examination scores everything privately on your device.", "previewNote": "Actual pages from the book, shown as images. The complete book is delivered privately by email after registration.", "previewPages": [[3, "Introduction: Building Strong Christians"], [5, "Building Block 1: Repentance from Dead Works"], [12, "Building Block 2: Faith Toward God"], [24, "Building Block 4: Laying on of Hands"], [44, "The examination: 21 questions"], [59, "Your First-Attempt Scorecard"], [61, "Personalized study recommendations"]], "heroInnerPage": 5, "tocTitle": "Inside the book", "tocLede": "64 pages. Seven building blocks. One examination.", "contents": [["Introduction", "Building strong Christians, not just strong churches"], ["Building Blocks 1 to 7", "Repentance, faith, baptisms, laying on of hands, resurrection, eternal judgment and perfection"], ["PROVE IT WITH THE WORD", "44 Scripture discoveries with highlighted KJV evidence"], ["The Examination", "21 questions with answer and Scripture cards"], ["Your Results", "First-attempt scorecard, checklist and study recommendations"]], "verse": {"text": "Therefore leaving the principles of the doctrine of Christ, let us go on unto perfection; not laying again the foundation of repentance from dead works, and of faith toward God,", "ref": "Hebrews 6:1 · KJV"}, "club": {"logo": "assets/ironpen-mark.png", "kicker": "My Iron Pen Study Club", "title": "You do not have to study alone", "text": "Study, write, develop and sharpen one another. Join a community of believers committed to authentic transformation through the Word of God.", "verse": "“Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.” Proverbs 27:17 (KJV)", "cta": "Join My Iron Pen Study Club", "url": "https://angeladavislive.com/study-club"}, "mission": {"title": "Our shared mission", "text": "Together, Apostles Sedrick and Angela Davis founded their ministry in 2012 with a passion for developing spiritually disciplined believers. Their mission extends beyond traditional church attendance. They are committed to equipping soldiers of God with the biblical knowledge, understanding and practical disciplines necessary to navigate and master life through His Word."}, "finalTitle": "Know Your ABCs. Build Your Foundation.", "finalLede": "Take the free examination, then get the full 64-page interactive book by email and keep building with My Iron Pen Study Club.", "shared": ["ironpen-mark.png", "nfc-vol1.jpg"], "extraAssets": ["viz.png"], "publisher": "Iron Pen Publishing", "endpoint": "https://n8n.srv1325780.hstgr.cloud/webhook/ironpen-abc-optin", "released": false, "bioApproved": true, "book": "abcs", "theme": "chk-angela", "assetDir": "abc-ad", "author": "angela", "authorName": "Apostle Angela Davis", "monogram": "AD", "edition": "Angela Davis Edition", "brand": "Apostle Angela Davis", "bio": "Apostle Angela Davis is a devoted wife, mother, author and passionate student of God’s Word. With a fervent prayer life and a deep commitment to intimacy with God, she desires to inspire believers to pursue Him beyond traditional Christianity. Through her writings and teachings, she equips others to develop authentic faith, spiritual discipline and a meaningful relationship with the Lord.", "kitTag": "abc-angela", "sender": "members@angeladavislive.com", "series": {"kicker": "Keep growing", "title": "Go deeper after The ABCs", "lede": "My Iron Pen Study Club is the best place to keep growing. You can also choose individual Bible studies and paperbacks.", "cta": "Explore", "items": [{"img": "assets/p61.jpg", "label": "Digital · Instant access", "title": "Individual Bible Studies", "subtitle": "Interactive studies you can start today", "url": "https://cj52jm-ie.myshopify.com/collections/digital-studies?ref=angela-davis"}, {"img": "assets/nfc-vol1.jpg", "label": "Paperback", "title": "Books by Sedrick and Angela Davis", "subtitle": "Paperbacks from Iron Pen Publishing", "url": "https://cj52jm-ie.myshopify.com/collections/books?ref=angela-davis"}]}, "id": "abc-angela", "tokens": {"fontsUrl": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;600&display=swap", "fontTitle": "'Cormorant Garamond', Georgia, serif", "fontBody": "Inter, system-ui, sans-serif", "colors": {"bg": "#fbf3f5", "paper": "#f3e1e7", "band": "#4a0f24", "bandInk": "#fbecef", "accent": "#b0175f", "accentOnBand": "#e8b4a0", "accentInk": "#ffffff", "ink": "#2a0c17", "muted": "#6d4a56", "line": "#e2c3c9", "halo": "#c98f7a"}}, "cover": "assets/cover.jpg", "portrait": "assets/portrait.jpg", "heroInner": "assets/p5.jpg", "previews": [{"src": "assets/p3.jpg", "page": 3, "caption": "Introduction: Building Strong Christians"}, {"src": "assets/p5.jpg", "page": 5, "caption": "Building Block 1: Repentance from Dead Works"}, {"src": "assets/p12.jpg", "page": 12, "caption": "Building Block 2: Faith Toward God"}, {"src": "assets/p24.jpg", "page": 24, "caption": "Building Block 4: Laying on of Hands"}, {"src": "assets/p44.jpg", "page": 44, "caption": "The examination: 21 questions"}, {"src": "assets/p59.jpg", "page": 59, "caption": "Your First-Attempt Scorecard"}, {"src": "assets/p61.jpg", "page": 61, "caption": "Personalized study recommendations"}]};
+var TRACKING = { onSubmit: function (e) { if (window.fbq) fbq('track', 'Lead', { content_name: e.booklet, content_category: e.author }); } };
+{
+  const O = OFFER, $ = id => document.getElementById(id), T = O.tokens, root = document.documentElement.style;
+  Object.keys(T.colors).forEach(k => root.setProperty('--' + k, T.colors[k]));
+  root.setProperty('--fT', T.fontTitle); root.setProperty('--fB', T.fontBody); $('fonts').href = T.fontsUrl;
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const tick = '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--accent)"/><path d="M5.5 10.5l3 3 6-6.5" stroke="var(--accentInk)" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  document.title = O.title + ' | Free Interactive E-Book';
+  $('brand').textContent = O.brand; $('status').textContent = O.released ? 'Free interactive e-book' : 'Private preview · registration closed';
+  $('kicker').textContent = O.kicker; if (O.portrait) { $('bylineImg').src = O.portrait; $('bylineImg').alt = O.authorName; $('bylineName').textContent = O.authorName; $('bylineEd').textContent = O.edition === 'GODSPRISONER' ? 'GODSPRISONER edition' : O.edition; $('byline').hidden = false; } $('title').textContent = O.title; if (O.titleKeep && O.title.indexOf(O.titleKeep) > 0) { var t = $('title'); t.textContent = O.title.slice(0, O.title.indexOf(O.titleKeep)); var k = document.createElement('span'); k.className = 'keep'; k.textContent = O.titleKeep; t.appendChild(k); } $('subtitle').textContent = O.subtitle; $('hook').textContent = O.hook;
+  $('benefits').innerHTML = O.benefits.map(b => '<li>' + tick + '<span>' + esc(b) + '</span></li>').join('');
+  $('cta1').textContent = O.cta;
+  $('meta').innerHTML = O.meta.map(m => '<span><b>' + esc(m[0]) + '</b> ' + esc(m[1]) + '</span>').join('');
+  $('cover').src = O.cover; $('cover').alt = O.title + ' cover, ' + O.edition; $('cover2').src = O.cover; $('cover2').alt = $('cover').alt;
+  $('heroInner').src = O.heroInner;
+  $('stats').innerHTML = O.stats.map(s => '<div class="stat"><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></div>').join('');
+  $('howTitle').textContent = O.howTitle;
+  $('steps').innerHTML = O.steps.map((s, i) => '<div class="step"><span class="n">' + (i + 1) + '</span><h3>' + esc(s[0]) + '</h3><p>' + esc(s[1]) + '</p></div>').join('');
+  $('readerNote').textContent = O.readerNote;
+  $('rail').innerHTML = O.previews.map((p, i) => '<figure class="card"><button type="button" data-i="' + i + '" aria-label="Enlarge page ' + p.page + '"><img loading="lazy" src="' + esc(p.src) + '" alt="' + esc(p.caption) + ', page ' + p.page + '"></button><figcaption>' + esc(p.caption) + '<small>Page ' + p.page + ' of ' + O.pages + '</small></figcaption></figure>').join('');
+  $('previewNote').textContent = O.previewNote;
+  $('tocTitle').textContent = O.tocTitle; $('tocLede').textContent = O.tocLede;
+  $('toc').innerHTML = O.contents.map(c => '<li><span>' + esc(c[0]) + '</span><b>' + esc(c[1]) + '</b></li>').join('');
+  $('verse').textContent = '“' + O.verse.text + '”'; $('verseRef').textContent = O.verse.ref;
+  $('mono').textContent = O.monogram; if (O.portrait) { $('photo').src = O.portrait; $('photo').alt = O.authorName; $('photo').hidden = false; $('mono').hidden = true; } $('authorName').textContent = O.authorName; $('bio').textContent = O.bio; $('bioFlag').hidden = O.bioApproved;
+  $('finalTitle').textContent = O.finalTitle; $('finalLede').textContent = O.finalLede;
+  $('c1').textContent = O.c1Text || 'Email me this free e-book (required to receive it).';
+  $('c2').textContent = 'Also send me future teaching and updates from ' + O.authorName + '. Optional. Unsubscribe anytime.';
+  $('privacy').textContent = 'Privacy: your email is used to deliver this e-book and, only if you tick the second box, for updates from ' + O.authorName + '. Each author keeps a separate list. We never sell or share your information. To be removed, use the unsubscribe link in any email from us.';
+  $('foot').textContent = '© ' + new Date().getFullYear() + ' ' + O.publisher + ' · ' + O.title + ', ' + O.edition;
+
+  // Optional sections (render only when configured)
+  if (O.cta2) { $('cta2').textContent = O.cta2.text; $('cta2').href = O.cta2.href; $('cta2').hidden = false; }
+  if (O.cta1Href) $('cta1').href = O.cta1Href;
+  if (O.cta1Text) $('cta1').textContent = O.cta1Text;
+  if (O.howKicker) $('howKicker').textContent = O.howKicker;
+  if (O.message) { $('cmsgTitle').textContent = O.message.title; $('cmsgText').textContent = O.message.text; $('cmsg').hidden = false; }
+  if (O.assessment) { const A = O.assessment; $('testImg').src = A.img; $('testImg').alt = A.imgAlt; $('testKicker').textContent = A.kicker; $('testTitle').textContent = A.title;
+    $('testLede').textContent = A.lede; $('testChips').innerHTML = A.chips.map(c => '<span>' + esc(c) + '</span>').join('');
+    $('testCta').textContent = A.cta; $('testCta').href = A.url + (A.authorParam ? '?author=' + A.authorParam[O.author] : ''); 
+    if (A.bottles) { $('testChips').hidden = true; $('cabRow').innerHTML = A.bottles.map((b, i) => '<figure style="--d:' + (i * 0.14) + 's"><img src="' + esc(b.img) + '" alt="' + esc(b.name) + ' bottle" loading="lazy"><figcaption>' + esc(b.name) + '</figcaption></figure>').join(''); $('cab').hidden = false; $('cabCta').href = $('testCta').href; $('cabCta').textContent = A.cta; $('cabTitle').textContent = A.title; }
+    $('testNote').textContent = A.note; $('test').hidden = false;
+    if (A.live === false) { const c = $('testCta'); c.removeAttribute('href'); c.setAttribute('aria-disabled', 'true'); c.style.opacity = '.55'; c.style.cursor = 'default'; c.textContent = A.ctaPending || 'Available soon'; } }
+  if (O.series) { const S = O.series; $('seriesKicker').textContent = S.kicker; $('seriesTitle').textContent = S.title; $('seriesLede').textContent = S.lede;
+    $('vols').innerHTML = S.items.map(v => '<div class="vol"><img src="' + esc(v.img) + '" alt="' + esc(v.title) + ' cover"><small>' + esc(v.label) + '</small><h3>' + esc(v.title) + '</h3><p>' + esc(v.subtitle) + '</p><a class="btn" href="' + esc(v.url) + '">' + esc(S.cta) + '</a></div>').join('');
+    $('series').hidden = false; }
+  if (O.club) { const C = O.club; $('clubLogo').src = C.logo; $('clubKicker').textContent = C.kicker; $('clubTitle').textContent = C.title; $('clubText').textContent = C.text;
+    $('clubVerse').textContent = C.verse; $('clubCta').textContent = C.cta; $('clubCta').href = C.url; $('club').hidden = false; }
+  if (O.mission) { $('missionTitle').textContent = O.mission.title; $('missionText').textContent = O.mission.text; $('mission').hidden = false; }
+  const btn = $('btn'); btn.textContent = O.released ? O.cta : 'Registration opens soon'; btn.disabled = !O.released;
+  if (!O.released) $('msg').textContent = 'Preview only. Registration is closed until release is authorized.';
+  // Look-inside rail: buttons, arrow keys, zoom
+  const rail = $('rail'), step = d => rail.scrollBy({ left: d * (rail.querySelector('.card').offsetWidth + 22), behavior: 'smooth' });
+  $('prev').onclick = () => step(-1); $('next').onclick = () => step(1);
+  rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+  const dlg = $('zoom');
+  rail.addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (!b) return; const p = O.previews[b.dataset.i]; $('zoomImg').src = p.src; $('zoomImg').alt = p.caption; if (dlg.showModal) dlg.showModal(); });
+  $('zoomClose').onclick = () => dlg.close(); dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  // Registration: same payload and endpoint as the live booklet page (n8n -> Kit -> tokenized delivery). No new CRM.
+  const utm = {}; new URLSearchParams(location.search).forEach((v, k) => { if (/^utm_/.test(k)) utm[k] = v.slice(0, 100); });
+  $('f').addEventListener('submit', e => {
+    e.preventDefault(); const f = e.target, m = $('msg');
+    if (!O.released) return; if (f.company.value) return;
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value) || !f.consent_delivery.checked) { m.textContent = 'Please add your email and tick the first box.'; return; }
+    const d = { first_name: f.first_name.value.trim().slice(0, 60), email: f.email.value.trim(), consent_delivery: true, consent_marketing: !!f.consent_marketing.checked,
+      author: O.author, edition: O.edition, booklet: O.slug, kit_tag: O.kitTag, source_url: location.href.split('?')[0], utm: utm };
+    btn.disabled = true; m.textContent = 'Sending...';
+    fetch(O.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+      .then(r => r.json().then(j => { if (!r.ok || !j.ok) throw 0; TRACKING.onSubmit({ booklet: d.booklet, author: d.author }); }))
+      .then(() => { m.textContent = (O.successLead || "Your free e-book is on its way!") + " Check your inbox. If you don't see it, check your Promotions, Spam or Junk folder." + (O.sender ? ' It comes from ' + O.sender + '.' : ''); f.reset(); })
+      .catch(() => { btn.disabled = false; m.textContent = 'Something went wrong. Please try again.'; });
+  });
+}
+</script>
+</body>
+</html>
