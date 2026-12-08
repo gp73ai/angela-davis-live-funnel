@@ -8,265 +8,269 @@
 <meta name="description" content="Destiny Before Diamonds: Don't Sacrifice Your Destiny Just to Say “I Do”. A bold, honest conversation with women from Apostle Angela Davis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cinzel:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/angela-hero.webp">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cinzel:wght@500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/angela-emerald.webp">
 <style>
 :root{
-  --wine:#3b0716;--wine-2:#560c22;--wine-3:#7a1430;--plum:#24040e;
-  --gold:#c9a24a;--gold-2:#e6c97a;--gold-3:#a37d2c;--champ:#f5ead8;--champ-2:#fbf5ec;--ivory:#fffaf3;
-  --ink:#2a1218;--muted:#6f5560;--line:rgba(201,162,74,.35);
+  --ivory:#fffaf4;--cream:#fbf4ea;--champ:#f3e6d4;--champ-2:#ead8bf;--blush:#f8ebe8;
+  --wine:#6e1832;--wine-d:#4a0d20;--rose:#a34a62;
+  --gold:#c4a052;--gold-d:#9c7a30;--gold-l:#e8d39d;
+  --ink:#2b1a1e;--muted:#6e5b60;--line:rgba(196,160,82,.38);
   --fH:"Cormorant Garamond",Georgia,serif;--fC:"Cinzel",Georgia,serif;--fB:"Jost",system-ui,sans-serif;
-  --goldgrad:linear-gradient(135deg,#f6e3a6 0%,#d9b25a 38%,#a9802e 62%,#f0d68e 100%);
+  --goldgrad:linear-gradient(120deg,#f4e3ad 0%,#d6b062 35%,#ad8634 62%,#efd590 100%);
+  --shadow:0 40px 80px -40px rgba(74,13,32,.35);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font:400 18px/1.7 var(--fB);color:var(--ink);background:var(--ivory);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{font:400 18px/1.75 var(--fB);color:var(--ink);background:var(--ivory);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-.wrap{width:min(1200px,100% - 2*max(5vw,20px));margin-inline:auto}
-h1,h2,h3{font-family:var(--fH);font-weight:600;line-height:1.08;letter-spacing:-.005em}
-.kick{font:600 13px/1.4 var(--fC);letter-spacing:.28em;text-transform:uppercase;color:var(--gold-3)}
-.on-dark .kick{color:var(--gold-2)}
-.gold-text{background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border-radius:999px;font:600 14px var(--fB);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s}
-.btn-gold{background:var(--goldgrad);color:var(--plum);box-shadow:0 14px 34px -14px rgba(201,162,74,.85)}
-.btn-gold:hover{transform:translateY(-2px);box-shadow:0 20px 40px -14px rgba(201,162,74,.95)}
-.btn-ghost{border:1.5px solid rgba(230,201,122,.7);color:var(--champ)}
-.btn-ghost:hover{background:rgba(230,201,122,.12)}
-.btn-wine{background:var(--wine-2);color:var(--champ)}
-.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed;transform:none;box-shadow:none}
-section{position:relative}
-.pad{padding:clamp(72px,10vw,128px) 0}
+.wrap{width:min(1240px,100% - 2*max(5vw,20px));margin-inline:auto}
+h1,h2,h3{font-family:var(--fH);font-weight:600;line-height:1.05;color:var(--wine-d)}
+.kick{font:600 12.5px/1.4 var(--fC);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-d)}
+.gold{background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+em.w{font-style:italic;color:var(--wine)}
+.pad{padding:clamp(80px,11vw,140px) 0}
 .center{text-align:center}
-.lede{font-size:clamp(18px,1.6vw,21px);color:var(--muted);max-width:62ch}
+.lede{font-size:clamp(18px,1.55vw,21px);color:var(--muted);max-width:60ch;font-weight:300}
 .center .lede{margin-inline:auto}
-.diamond{display:inline-block;width:14px;height:14px;transform:rotate(45deg);background:linear-gradient(135deg,#fff,#dfe6ee 40%,#aab6c4 60%,#fff);box-shadow:0 0 14px rgba(255,255,255,.8)}
-.rule{display:flex;align-items:center;justify-content:center;gap:16px;margin:22px auto}
-.rule::before,.rule::after{content:"";height:1px;width:min(120px,22vw);background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 34px;border-radius:999px;font:500 13.5px var(--fB);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-gold{background:var(--goldgrad);color:var(--wine-d);box-shadow:0 16px 34px -16px rgba(156,122,48,.9)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-line{border:1.5px solid var(--wine);color:var(--wine)}
+.btn-line:hover{background:var(--wine);color:#fff}
+.btn-wine{background:var(--wine);color:#fff}
+.btn[aria-disabled=true]{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+.dia{display:inline-block;width:12px;height:12px;transform:rotate(45deg);background:linear-gradient(135deg,#fff,#e3e9f0 45%,#b9c3cf 60%,#fff);box-shadow:0 0 12px rgba(196,160,82,.55)}
+.rule{display:flex;align-items:center;justify-content:center;gap:16px;margin:24px auto}
+.rule::before,.rule::after{content:"";height:1px;width:min(130px,24vw);background:linear-gradient(90deg,transparent,var(--gold),transparent)}
 
-/* Review bar: shown only on this private review build */
-.review{background:#1c0309;color:#f1dfc0;font:500 13px/1.5 var(--fB);padding:10px max(5vw,20px);text-align:center;border-bottom:1px solid rgba(230,201,122,.3)}
-.review b{color:var(--gold-2);letter-spacing:.08em}
-.review-only{outline:2px dashed rgba(201,162,74,.8);outline-offset:6px;position:relative}
-.review-tag{display:inline-block;font:600 11px var(--fB);letter-spacing:.14em;text-transform:uppercase;background:#fff3d6;color:#7a4b00;border:1px solid #e6c97a;padding:4px 10px;border-radius:4px;margin-bottom:14px}
+/* review markers */
+.review{background:#2b1a1e;color:#f3e6d4;font:400 13px/1.5 var(--fB);padding:9px max(5vw,20px);text-align:center}
+.review b{color:var(--gold-l);letter-spacing:.1em;font-weight:600}
+.review-only{outline:2px dashed rgba(196,160,82,.85);outline-offset:6px}
+.rtag{display:inline-block;font:600 11px var(--fB);letter-spacing:.14em;text-transform:uppercase;background:#fff4d8;color:#7a4b00;border:1px solid var(--gold-l);padding:4px 10px;border-radius:4px;margin-bottom:14px}
 
-/* Top bar */
-.top{position:absolute;inset:0 0 auto;z-index:5}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;color:var(--champ);text-decoration:none}
-.brand b{font:600 15px var(--fC);letter-spacing:.2em}
-.brand small{display:block;font:500 11px var(--fB);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-2);opacity:.9}
-.top .btn{min-height:44px;padding:0 22px;font-size:12px}
+/* top bar */
+.top{position:relative;z-index:5;background:transparent}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;padding:24px 0;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand b{display:block;font:600 15px var(--fC);letter-spacing:.22em;color:var(--wine-d)}
+.brand small{display:block;font:500 10.5px var(--fB);letter-spacing:.28em;text-transform:uppercase;color:var(--gold-d)}
+.nav{display:flex;gap:30px;align-items:center;font-size:14px;letter-spacing:.08em}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--wine)}
+.nav .btn{min-height:46px;padding:0 24px;font-size:12px}
 
 /* 01 HERO */
-.hero{background:radial-gradient(1200px 700px at 78% 30%,#7a1430 0%,rgba(86,12,34,.6) 40%,transparent 70%),radial-gradient(900px 600px at 10% 100%,#4a0a1c 0%,transparent 60%),linear-gradient(160deg,#2a0510 0%,#3b0716 45%,#24040e 100%);color:var(--champ);overflow:hidden}
-.hero::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
-.hero>.wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;min-height:min(100vh,940px);padding-top:110px}
-.hero-copy{position:relative;z-index:2;padding-bottom:56px}
-.hero h1{font-size:clamp(42px,5vw,72px);font-weight:600;margin:20px 0 24px;color:#fff6e8}
-.hero h1 em{font-style:italic;font-weight:500}
-.hero .say{font:italic 500 clamp(22px,2.1vw,28px)/1.35 var(--fH);color:var(--gold-2);margin-bottom:16px}
-.hero .lead{color:rgba(245,234,216,.86);max-width:54ch;margin-bottom:34px}
+.hero{background:radial-gradient(900px 620px at 76% 38%,#f6e7cf 0%,rgba(246,231,207,0) 70%),linear-gradient(180deg,#fffaf4 0%,#fbf1e4 100%);overflow:hidden;position:relative}
+.hero .grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(30px,5vw,80px);align-items:center;padding:clamp(20px,3vw,40px) 0 clamp(70px,8vw,110px)}
+.hero h1{font-size:clamp(46px,5.4vw,82px);margin:22px 0 26px;font-weight:600;letter-spacing:-.01em}
+.hero .say{font:italic 500 clamp(22px,2vw,28px)/1.4 var(--fH);color:var(--wine);margin-bottom:18px}
+.hero .lead{color:var(--muted);font-weight:300;max-width:54ch;margin-bottom:36px}
 .ctas{display:flex;flex-wrap:wrap;gap:14px}
-.formats{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:28px;font-size:14px;letter-spacing:.06em;color:rgba(245,234,216,.75)}
+.formats{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:30px;font-size:14px;letter-spacing:.08em;color:var(--muted)}
 .formats span{display:inline-flex;align-items:center;gap:10px}
-.formats .diamond{width:8px;height:8px}
-.hero-art{position:relative;align-self:end;height:min(740px,calc(100vh - 150px));min-height:560px}
-.halo{position:absolute;left:50%;top:44%;width:88%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(230,201,122,.30),rgba(201,162,74,.10) 60%,transparent 72%)}
-.ring-line{position:absolute;left:50%;top:44%;width:78%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px solid rgba(230,201,122,.45)}
-.ring-line.r2{width:96%;border-color:rgba(230,201,122,.18)}
-.angela{position:absolute;right:0;bottom:0;height:96%;width:auto;max-width:none;filter:drop-shadow(0 30px 50px rgba(0,0,0,.45))}
-.book3d{position:absolute;left:0;bottom:6%;width:min(44%,270px);z-index:3;filter:drop-shadow(0 26px 30px rgba(0,0,0,.55));transform:rotate(-4deg)}
-.spark{position:absolute;z-index:4}
-.spark i{display:block;width:16px;height:16px;transform:rotate(45deg);background:linear-gradient(135deg,#fff,#e9eef4 45%,#b4c0cc 60%,#fff);box-shadow:0 0 18px 4px rgba(255,255,255,.55)}
-.sp1{top:16%;left:22%}.sp2{top:9%;right:18%}.sp2 i{width:10px;height:10px}.sp3{bottom:42%;left:6%}.sp3 i{width:8px;height:8px}.sp4{top:34%;right:4%}.sp4 i{width:11px;height:11px}
-.byline{display:flex;align-items:center;gap:14px;margin-top:34px;padding-top:24px;border-top:1px solid rgba(230,201,122,.22);max-width:520px}
-.byline b{font:600 15px var(--fC);letter-spacing:.14em;color:var(--gold-2)}
-.byline span{font-size:14px;color:rgba(245,234,216,.7)}
+.formats .dia{width:8px;height:8px}
+.byline{margin-top:36px;padding-top:24px;border-top:1px solid var(--line);display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
+.byline b{font:600 15px var(--fC);letter-spacing:.16em;color:var(--wine)}
+.byline span{font-size:14px;color:var(--muted)}
+.hero-art{position:relative;padding:0 0 40px 40px}
+.photo{position:relative;border-radius:280px 280px 10px 10px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1100/1290;background:#efe2cf}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.hero-art::before{content:"";position:absolute;inset:-18px -18px 22px 22px;border-radius:298px 298px 16px 16px;border:1px solid var(--line);pointer-events:none}
+.hero .book{position:absolute;left:-4%;bottom:0;width:min(42%,270px);filter:drop-shadow(0 30px 34px rgba(74,13,32,.45));transform:rotate(-5deg)}
+.spark{position:absolute;z-index:3}
+.spark i{display:block;width:16px;height:16px;transform:rotate(45deg);background:linear-gradient(135deg,#fff,#e9eef4 45%,#b4c0cc 60%,#fff);box-shadow:0 0 18px 4px rgba(196,160,82,.45)}
+.s1{top:6%;left:6%}.s2{top:14%;right:-2%}.s2 i{width:10px;height:10px}.s3{bottom:30%;right:-3%}.s3 i{width:12px;height:12px}
 
 /* 02 BEFORE YOU SAY I DO */
-.tension{background:var(--champ-2)}
-.tension .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);align-items:start}
-.tension h2{font-size:clamp(40px,4.6vw,64px);color:var(--wine);margin:16px 0 24px}
-.tension h2 em{font-style:italic;color:var(--wine-3)}
+.tension{background:var(--ivory)}
+.tension .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(40px,7vw,110px);align-items:start}
+.tension h2{font-size:clamp(42px,4.6vw,66px);margin:18px 0 26px}
+.tension p{color:var(--muted);font-weight:300}
 .tension p+p{margin-top:16px}
-.ask{list-style:none;display:grid;gap:14px;margin-top:10px}
-.ask li{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);padding:18px 22px;border-radius:4px;font:500 clamp(20px,1.7vw,23px)/1.35 var(--fH);color:var(--wine)}
-.pull{margin-top:34px;padding:28px 30px;background:var(--wine);color:var(--champ);border-radius:4px;font:italic 500 clamp(24px,2.3vw,31px)/1.3 var(--fH)}
-.pull small{display:block;margin-top:12px;font:600 12px var(--fC);letter-spacing:.22em;font-style:normal;color:var(--gold-2)}
+.ask{list-style:none;display:grid;gap:14px}
+.ask li{background:#fff;border:1px solid var(--line);padding:22px 26px 22px 58px;border-radius:6px;font:500 clamp(21px,1.7vw,24px)/1.35 var(--fH);color:var(--wine-d);position:relative;box-shadow:0 18px 40px -30px rgba(74,13,32,.35)}
+.ask li::before{content:"";position:absolute;left:24px;top:30px;width:11px;height:11px;transform:rotate(45deg);background:var(--goldgrad)}
+.pull{margin-top:26px;padding:30px 32px;border-radius:6px;background:var(--blush);font:italic 500 clamp(25px,2.3vw,32px)/1.3 var(--fH);color:var(--wine)}
+.pull small{display:block;margin-top:12px;font:600 11.5px var(--fC);letter-spacing:.24em;font-style:normal;color:var(--gold-d)}
 
-/* 03 IS THE DIAMOND WORTH THE PRICE */
-.price{background:linear-gradient(180deg,#2a0510,#3b0716);color:var(--champ);overflow:hidden}
-.price h2{font-size:clamp(42px,5vw,72px);margin-top:14px;color:#fff6e8}
-.price .lede{color:rgba(245,234,216,.78)}
-.truths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:rgba(230,201,122,.25);border:1px solid rgba(230,201,122,.25);margin-top:56px}
-.truth{background:#320612;padding:clamp(28px,4vw,48px)}
-.truth small{font:600 12px var(--fC);letter-spacing:.24em;color:var(--gold-2)}
-.truth h3{font-size:clamp(28px,2.8vw,40px);margin:12px 0 12px;color:#fff6e8}
-.truth p{color:rgba(245,234,216,.75);font-size:16px}
-.ringimg{width:120px;height:120px;object-fit:cover;border-radius:50%;margin:0 auto 18px;border:1px solid rgba(230,201,122,.5);box-shadow:0 0 40px rgba(230,201,122,.25)}
+/* 03 TRUTHS (champagne, not dark) */
+.price{background:linear-gradient(180deg,#f6ead9 0%,#f3e4cf 100%)}
+.price h2{font-size:clamp(44px,5vw,74px);margin-top:16px}
+.ringimg{width:128px;height:128px;object-fit:cover;border-radius:50%;margin:0 auto 20px;border:2px solid #fff;box-shadow:0 0 0 1px var(--gold),0 20px 40px -18px rgba(74,13,32,.5)}
+.truths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:60px}
+.truth{background:#fffdf9;padding:clamp(30px,4vw,50px);border-radius:8px;border:1px solid rgba(196,160,82,.3)}
+.truth small{font:600 11.5px var(--fC);letter-spacing:.26em;color:var(--gold-d)}
+.truth h3{font-size:clamp(28px,2.7vw,40px);margin:14px 0 12px}
+.truth p{color:var(--muted);font-size:16px;font-weight:300}
 
-/* 04 WHAT'S INSIDE */
+/* 04 PERSONAL MESSAGE (pink desk) */
+.letter{background:var(--blush);overflow:hidden}
+.letter .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
+.letter .ph{position:relative}
+.letter .ph img{border-radius:10px;box-shadow:var(--shadow);aspect-ratio:1/1;object-fit:cover;width:100%}
+.letter .ph::after{content:"";position:absolute;inset:22px -22px -22px 22px;border:1px solid var(--line);border-radius:12px;z-index:-1}
+.letter h2{font-size:clamp(40px,4.4vw,62px);margin:16px 0 24px}
+.letter p{color:#5c4a50;font-weight:300}
+.letter p+p{margin-top:16px}
+.letter .big{font:italic 500 clamp(24px,2.2vw,30px)/1.35 var(--fH);color:var(--wine)}
+.sig{margin-top:28px;font:italic 600 clamp(30px,3vw,40px) var(--fH);color:var(--wine)}
+.sig small{display:block;font:600 11.5px var(--fC);font-style:normal;letter-spacing:.24em;color:var(--gold-d);margin-top:4px}
+
+/* 05 INSIDE */
 .inside{background:var(--ivory)}
-.inside h2{font-size:clamp(42px,5vw,68px);color:var(--wine);margin-top:14px}
-.toc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:60px;border-top:1px solid var(--line)}
-.ch{padding:30px 26px 32px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);position:relative;transition:background .25s}
-.ch:nth-child(3n){border-right:0}
-.ch:hover{background:var(--champ-2)}
-.ch .n{font:600 46px/1 var(--fH);background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.ch h3{font-size:25px;color:var(--wine);margin:10px 0 10px}
-.ch p{font:italic 500 18px/1.4 var(--fH);color:var(--muted)}
+.inside h2{font-size:clamp(44px,5vw,70px);margin-top:16px}
+.toc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:60px}
+.ch{background:#fff;border:1px solid rgba(196,160,82,.28);border-radius:8px;padding:30px 28px 32px;transition:transform .25s,box-shadow .25s}
+.ch:hover{transform:translateY(-3px);box-shadow:0 26px 50px -36px rgba(74,13,32,.5)}
+.ch .n{font:600 44px/1 var(--fH);background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ch h3{font-size:25px;margin:12px 0 10px}
+.ch p{font:italic 500 18.5px/1.4 var(--fH);color:var(--rose)}
 .bookends{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;margin-top:30px;font-size:15px;color:var(--muted)}
-.bookends b{color:var(--wine);font-weight:600}
-.excerpts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:64px}
-.ex{background:#fff;border:1px solid var(--line);padding:34px 34px 30px;border-radius:4px;position:relative}
-.ex::before{content:"\201C";position:absolute;top:-8px;left:24px;font:700 90px/1 var(--fH);color:var(--gold);opacity:.55}
-.ex blockquote{font:500 clamp(21px,1.8vw,24px)/1.45 var(--fH);color:var(--ink)}
-.ex cite{display:block;margin-top:16px;font:600 12px var(--fC);letter-spacing:.2em;color:var(--gold-3);font-style:normal}
+.bookends b{color:var(--wine);font-weight:500}
+.excerpts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:60px}
+.ex{background:var(--cream);padding:38px 38px 32px;border-radius:8px;position:relative;border:1px solid rgba(196,160,82,.25)}
+.ex::before{content:"\201C";position:absolute;top:-6px;left:26px;font:700 96px/1 var(--fH);color:var(--gold);opacity:.55}
+.ex blockquote{font:500 clamp(22px,1.9vw,25px)/1.45 var(--fH);color:var(--ink)}
+.ex cite{display:block;margin-top:16px;font:600 11.5px var(--fC);letter-spacing:.22em;color:var(--gold-d);font-style:normal}
 
-/* 05 MORE THAN A BOOK */
-.more{background:var(--champ-2)}
-.more h2{font-size:clamp(40px,4.6vw,64px);color:var(--wine);margin-top:14px}
-.feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:54px}
-.f{background:#fff;border:1px solid var(--line);border-radius:4px;padding:26px 22px}
-.f .diamond{width:10px;height:10px;margin-bottom:16px;background:var(--goldgrad);box-shadow:none}
-.f h3{font-size:23px;color:var(--wine);margin-bottom:8px}
-.f p{font-size:15px;color:var(--muted);line-height:1.6}
-.pages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:56px}
-.pages figure{background:#fff;padding:12px;border-radius:4px;box-shadow:0 30px 60px -30px rgba(59,7,22,.45)}
-.pages figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:10px;letter-spacing:.04em}
+/* 06 TEASER */
+.teaser{background:linear-gradient(180deg,#fbf3e8,#f6ead9)}
+.teaser .box{background:#fffdf9;border:1px solid var(--line);border-radius:14px;padding:clamp(36px,5vw,64px);box-shadow:var(--shadow);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,70px);align-items:center}
+.teaser h2{font-size:clamp(40px,4.2vw,60px);margin:16px 0 18px}
+.teaser p{color:var(--muted);font-weight:300}
+.journey{list-style:none;counter-reset:j;display:grid;gap:12px}
+.journey li{counter-increment:j;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:center;padding:14px 18px;border-radius:8px;background:var(--cream);font-size:16px}
+.journey li::before{content:counter(j);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--goldgrad);color:var(--wine-d);font:600 18px var(--fH)}
+.journey li b{display:block;font:600 20px/1.2 var(--fH);color:var(--wine-d)}
+.journey li span{color:var(--muted);font-size:14px}
+.signup{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.signup input{flex:1 1 220px;min-height:56px;border-radius:999px;border:1px solid var(--line);padding:0 22px;font:400 16px var(--fB);background:#fff}
 
-/* 06 MEET ANGELA */
-.author{background:linear-gradient(180deg,#3b0716,#2a0510);color:var(--champ);overflow:hidden}
-.author .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,90px);align-items:center}
-.frame{position:relative}
-.frame img{border-radius:240px 240px 6px 6px;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border:1px solid rgba(230,201,122,.5)}
-.frame::before{content:"";position:absolute;inset:-16px;border-radius:256px 256px 10px 10px;border:1px solid rgba(230,201,122,.28);pointer-events:none}
-.author h2{font-size:clamp(42px,4.8vw,66px);color:#fff6e8;margin:14px 0 22px}
-.author p{color:rgba(245,234,216,.82)}
+/* 07 MORE THAN A BOOK */
+.more{background:var(--ivory)}
+.more h2{font-size:clamp(42px,4.6vw,64px);margin-top:16px}
+.feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:56px}
+.f{background:#fff;border:1px solid rgba(196,160,82,.28);border-radius:8px;padding:26px 22px}
+.f .dia{width:10px;height:10px;margin-bottom:16px;background:var(--goldgrad);box-shadow:none}
+.f h3{font-size:23px;margin-bottom:8px}
+.f p{font-size:15px;color:var(--muted);line-height:1.6;font-weight:300}
+.pages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:56px}
+.pages figure{background:#fff;padding:12px;border-radius:6px;box-shadow:var(--shadow)}
+.pages figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+
+/* 08 AUTHOR (cream portrait) */
+.author{background:linear-gradient(180deg,#fbf4ea,#f5e9d8);overflow:hidden}
+.author .grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(40px,7vw,110px);align-items:center}
+.author .frame{position:relative}
+.author .frame img{border-radius:8px;width:100%;aspect-ratio:1000/1180;object-fit:cover;object-position:50% 20%;box-shadow:var(--shadow)}
+.author .frame::before{content:"";position:absolute;inset:-20px 22px 22px -20px;border:1px solid var(--line);border-radius:10px;z-index:0}
+.author .frame img{position:relative;z-index:1}
+.author h2{font-size:clamp(46px,5vw,72px);margin:16px 0 24px}
+.author p{color:#5c4a50;font-weight:300}
 .author p+p{margin-top:16px}
-.roles{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
-.roles span{border:1px solid rgba(230,201,122,.45);border-radius:999px;padding:7px 16px;font-size:13px;letter-spacing:.08em;color:var(--gold-2)}
-.heart{margin-top:28px;padding-left:22px;border-left:2px solid var(--gold);font:italic 500 clamp(22px,2vw,27px)/1.4 var(--fH);color:#fff3df}
-.heart cite{display:block;margin-top:10px;font:600 12px var(--fC);font-style:normal;letter-spacing:.2em;color:var(--gold-2)}
-.video{margin-top:34px;aspect-ratio:16/9;border-radius:6px;display:grid;place-items:center;text-align:center;background:rgba(0,0,0,.25);border:1px dashed rgba(230,201,122,.5);color:rgba(245,234,216,.75);font-size:15px;padding:20px}
+.roles{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 4px}
+.roles span{border:1px solid var(--gold);border-radius:999px;padding:8px 18px;font-size:13px;letter-spacing:.08em;color:var(--wine);background:#fffdf9}
+.video{margin-top:30px;aspect-ratio:16/9;border-radius:8px;display:grid;place-items:center;text-align:center;background:#fffdf9;color:var(--muted);font-size:15px;padding:20px}
 
-/* 07 CHOOSE */
+/* 09 CHOOSE */
 .choose{background:var(--ivory)}
-.choose h2{font-size:clamp(42px,5vw,68px);color:var(--wine);margin-top:14px}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:58px;align-items:stretch}
-.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:38px 36px 36px;display:flex;flex-direction:column;position:relative;box-shadow:0 40px 80px -50px rgba(59,7,22,.4)}
-.card.dig{background:linear-gradient(170deg,#3b0716,#24040e);color:var(--champ);border-color:rgba(230,201,122,.5)}
-.card .tag{font:600 12px var(--fC);letter-spacing:.24em;color:var(--gold-3)}
-.card.dig .tag{color:var(--gold-2)}
-.card h3{font-size:clamp(32px,3vw,40px);margin:10px 0 6px;color:var(--wine)}
-.card.dig h3{color:#fff6e8}
-.card .sub{color:var(--muted);font-size:16px}
-.card.dig .sub{color:rgba(245,234,216,.75)}
-.card .vis{display:grid;place-items:center;height:240px;margin:26px 0}
-.card .vis img{max-height:240px;width:auto;filter:drop-shadow(0 20px 24px rgba(0,0,0,.35))}
+.choose h2{font-size:clamp(44px,5vw,70px);margin-top:16px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin-top:60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:42px 38px 38px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.card.dig{background:linear-gradient(170deg,#fffaf2,#f6e8d3)}
+.card .tag{font:600 11.5px var(--fC);letter-spacing:.26em;color:var(--gold-d)}
+.card h3{font-size:clamp(34px,3vw,42px);margin:10px 0 6px}
+.card .sub{color:var(--muted);font-size:16px;font-weight:300}
+.card .vis{display:grid;place-items:center;height:250px;margin:26px 0}
+.card .vis img{max-height:250px;width:auto;filter:drop-shadow(0 22px 26px rgba(74,13,32,.35))}
 .card ul{list-style:none;display:grid;gap:12px;margin-bottom:28px;flex:1}
 .card li{display:grid;grid-template-columns:20px 1fr;gap:12px;font-size:16px;line-height:1.5}
 .card li::before{content:"";width:9px;height:9px;margin-top:8px;transform:rotate(45deg);background:var(--goldgrad)}
-.price-tbd{font:500 15px var(--fB);letter-spacing:.06em;margin-bottom:16px;color:var(--muted)}
-.card.dig .price-tbd{color:rgba(245,234,216,.7)}
+.tbd{font-size:14.5px;letter-spacing:.04em;margin-bottom:16px;color:var(--muted)}
 .card .btn{width:100%}
-.diff{margin-top:44px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
+.diff{margin-top:44px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
 .diff table{width:100%;border-collapse:collapse;font-size:16px}
-.diff th,.diff td{padding:14px 20px;text-align:left;border-bottom:1px solid var(--line)}
-.diff th{font:600 12px var(--fC);letter-spacing:.2em;color:var(--gold-3);background:var(--champ-2)}
+.diff th,.diff td{padding:15px 22px;text-align:left;border-bottom:1px solid rgba(196,160,82,.25)}
+.diff th{font:600 11.5px var(--fC);letter-spacing:.22em;color:var(--gold-d);background:var(--cream)}
 .diff tr:last-child td{border-bottom:0}
 .diff td:first-child{color:var(--wine);font-weight:500}
-.bundle{margin-top:28px;background:var(--champ-2);border-radius:6px;padding:26px 30px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
-.bundle h3{font-size:28px;color:var(--wine)}
+.bundle{margin-top:28px;background:var(--blush);border-radius:10px;padding:28px 32px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.bundle h3{font-size:30px}
 .bundle p{color:var(--muted);font-size:15px}
 
-/* 08 FAQ */
-.faq{background:var(--champ-2)}
-.faq h2{font-size:clamp(40px,4.6vw,60px);color:var(--wine);margin-top:14px}
+/* 10 FAQ */
+.faq{background:var(--cream)}
+.faq h2{font-size:clamp(42px,4.6vw,62px);margin-top:16px}
 .qs{max-width:860px;margin:50px auto 0}
 details{border-bottom:1px solid var(--line);padding:6px 0}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0;font:600 clamp(21px,1.8vw,24px)/1.3 var(--fH);color:var(--wine)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0;font:600 clamp(21px,1.8vw,25px)/1.3 var(--fH);color:var(--wine-d)}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:400 28px var(--fB);color:var(--gold-3);transition:transform .2s}
+summary::after{content:"+";font:300 30px var(--fB);color:var(--gold-d);transition:transform .2s}
 details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 20px;color:var(--muted);max-width:70ch}
+details p{padding:0 0 20px;color:var(--muted);max-width:70ch;font-weight:300}
 
-/* 09 FINAL */
-.final{background:radial-gradient(900px 600px at 70% 40%,#7a1430,transparent 65%),linear-gradient(160deg,#2a0510,#24040e);color:var(--champ);overflow:hidden}
-.final .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
-.final .pic{position:relative}
-.final .pic img.p{border-radius:6px;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%;border:1px solid rgba(230,201,122,.45)}
-.final .pic img.b{position:absolute;right:-6%;bottom:-6%;width:44%;filter:drop-shadow(0 24px 30px rgba(0,0,0,.6));transform:rotate(3deg)}
-.final h2{font:600 clamp(46px,5.6vw,84px)/1 var(--fH);color:#fff6e8;margin:14px 0 8px}
-.final .every{font:600 clamp(20px,2.2vw,28px) var(--fC);letter-spacing:.24em;margin-bottom:28px}
-.final p{color:rgba(245,234,216,.82);max-width:52ch;margin-bottom:32px}
-footer{background:#1c0309;color:rgba(245,234,216,.65);font-size:14px;padding:34px 0}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;align-items:center}
-footer a{color:var(--gold-2);text-decoration:none}
+/* 11 FINAL */
+.final{background:radial-gradient(800px 560px at 30% 50%,#f6e3c8,transparent 70%),linear-gradient(180deg,#fbf3e7,#f3e4cf);overflow:hidden}
+.final .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,90px);align-items:center}
+.final .pic{position:relative;padding-bottom:30px}
+.final .pic img.p{border-radius:300px 300px 10px 10px;width:100%;aspect-ratio:1100/1250;object-fit:cover;object-position:50% 10%;box-shadow:var(--shadow)}
+.final .pic img.b{position:absolute;right:-6%;bottom:0;width:42%;filter:drop-shadow(0 26px 30px rgba(74,13,32,.45));transform:rotate(4deg)}
+.final h2{font-size:clamp(52px,6vw,92px);margin:16px 0 10px}
+.final .every{font:600 clamp(20px,2.2vw,28px) var(--fC);letter-spacing:.26em;margin-bottom:28px}
+.final p{color:var(--muted);max-width:50ch;margin-bottom:34px;font-weight:300}
+footer{background:#2b1a1e;color:rgba(243,230,212,.7);font-size:14px;padding:34px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
+footer a{color:var(--gold-l);text-decoration:none}
 
-/* Responsive */
-@media (max-width:1080px){
-  .feat{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .toc{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .ch:nth-child(3n){border-right:1px solid var(--line)}
-  .ch:nth-child(2n){border-right:0}
-}
+@media (max-width:1080px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}.toc{grid-template-columns:repeat(2,minmax(0,1fr))}.nav a.l{display:none}}
 @media (max-width:900px){
   body{font-size:17px}
-  .hero>.wrap{grid-template-columns:1fr;min-height:0;padding-top:92px;gap:0}
-  .hero-art{order:-1;min-height:0;height:clamp(420px,112vw,560px);margin:0 auto;width:min(100%,520px)}
-  .angela{height:100%;right:50%;transform:translateX(62%)}
-  .book3d{width:36%;left:2%;bottom:5%}
-  .hero-copy{padding:28px 0 64px;text-align:left}
-  .tension .grid,.author .grid,.final .grid,.cards,.excerpts,.truths{grid-template-columns:1fr}
+  .hero .grid,.tension .grid,.letter .grid,.author .grid,.final .grid,.cards,.excerpts,.truths,.teaser .box{grid-template-columns:1fr}
+  .hero-art{order:-1;max-width:500px;margin:0 auto;padding:0 0 30px 26px;width:100%}
+  .hero .book{width:38%}
   .pages{grid-template-columns:1fr;max-width:420px;margin-inline:auto}
-  .frame{max-width:440px;margin:0 auto}
-  .final .pic{max-width:480px;margin:0 auto 30px}
-  .diff th:nth-child(1),.diff td:nth-child(1){width:34%}
+  .letter .ph,.author .frame,.final .pic{max-width:520px;margin:0 auto}
 }
 @media (max-width:600px){
-  .toc{grid-template-columns:1fr}
-  .ch{border-right:0!important}
-  .feat{grid-template-columns:1fr}
-  .top .btn{display:none}
+  .toc,.feat{grid-template-columns:1fr}
+  .nav .btn{display:none}
   .ctas .btn{width:100%}
-  .diff th,.diff td{padding:12px 12px;font-size:14px}
-  .card{padding:30px 22px}
+  .diff th,.diff td{padding:12px;font-size:14px}
+  .card{padding:32px 22px}
+  .hero-art::before{inset:-12px -8px 16px 14px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<div class="review" role="note"><b>PRIVATE REVIEW BUILD</b> · Not public, not indexed, checkout not connected. Dashed outlines mark items that stay hidden until Chief approves or Iron Pen Opus verifies them.</div>
 
-<div class="review" role="note"><b>PRIVATE REVIEW BUILD</b> &nbsp;·&nbsp; Not public, not indexed, checkout not connected. Dashed outlines mark items that stay hidden until Chief approves or Iron Pen Opus verifies them.</div>
-
-<!-- 01 FLAGSHIP HERO -->
-<section class="hero on-dark" id="top">
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="#top" aria-label="Destiny Before Diamonds, top of page"><span class="diamond" aria-hidden="true"></span><span><b>ANGELA DAVIS LIVE</b><small>Iron Pen Publishing</small></span></a>
-      <a class="btn btn-gold" href="#choose">Get your copy</a>
-    </div>
-  </header>
+<header class="top">
   <div class="wrap">
-    <div class="hero-copy">
+    <a class="brand" href="#top"><span class="dia" aria-hidden="true"></span><span><b>ANGELA DAVIS LIVE</b><small>Iron Pen Publishing</small></span></a>
+    <nav class="nav" aria-label="Page"><a class="l" href="#inside">Inside the book</a><a class="l" href="#author">About Angela</a><a class="btn btn-gold" href="#choose">Get your copy</a></nav>
+  </div>
+</header>
+
+<!-- 01 HERO -->
+<section class="hero" id="top">
+  <div class="wrap grid">
+    <div>
       <p class="kick">The new book from Apostle Angela Davis</p>
-      <h1>You are somebody <em class="gold-text">before</em> you become somebody's wife.</h1>
+      <h1>You are somebody <em class="w">before</em> you become somebody's wife.</h1>
       <p class="say">Before you say “I do,” make sure you understand what you're agreeing to.</p>
       <p class="lead"><i>Destiny Before Diamonds</i> is Apostle Angela Davis's bold, honest conversation with women about love, loneliness, relationships, discernment and protecting their God-given purpose.</p>
-      <div class="ctas">
-        <a class="btn btn-gold" href="#choose">Get your copy</a>
-        <a class="btn btn-ghost" href="#inside">Explore what's inside</a>
-      </div>
-      <div class="formats"><span><i class="diamond" aria-hidden="true"></i>Premium paperback</span><span><i class="diamond" aria-hidden="true"></i>Interactive digital edition</span></div>
+      <div class="ctas"><a class="btn btn-gold" href="#choose">Get your copy</a><a class="btn btn-line" href="#inside">Explore what's inside</a></div>
+      <div class="formats"><span><i class="dia"></i>Premium paperback</span><span><i class="dia"></i>Interactive digital edition</span></div>
       <div class="byline"><b>APOSTLE ANGELA DAVIS</b><span>Author · Speaker · Founder of InfluencHer Women's Conference</span></div>
     </div>
-    <div class="hero-art" aria-label="Apostle Angela Davis with her book, Destiny Before Diamonds">
-      <div class="halo"></div><div class="ring-line"></div><div class="ring-line r2"></div>
-      <img class="angela" src="assets/angela-hero.webp" width="820" height="1387" alt="Apostle Angela Davis in a red blazer, smiling">
-      <img class="book3d" src="assets/dbd-paperback-3d-sm.webp" width="420" height="556" alt="Destiny Before Diamonds paperback">
-      <span class="spark sp1"><i></i></span><span class="spark sp2"><i></i></span><span class="spark sp3"><i></i></span><span class="spark sp4"><i></i></span>
+    <div class="hero-art">
+      <div class="photo"><img src="assets/angela-emerald.webp" width="1100" height="1366" alt="Apostle Angela Davis in an emerald executive suit with gold accessories"></div>
+      <img class="book" src="assets/dbd-paperback-3d-sm.webp" width="420" height="556" alt="Destiny Before Diamonds paperback">
+      <span class="spark s1"><i></i></span><span class="spark s2"><i></i></span><span class="spark s3"><i></i></span>
     </div>
   </div>
 </section>
@@ -276,13 +280,13 @@ footer a{color:var(--gold-2);text-decoration:none}
   <div class="wrap grid">
     <div>
       <p class="kick">Before you say I do</p>
-      <h2>Wanting marriage is not the problem. <em>Losing yourself</em> to get it is.</h2>
+      <h2>Wanting marriage is not the problem. <em class="w">Losing yourself</em> to get it is.</h2>
       <p>Maybe you know there is a calling on your life, and still you find yourself lonely, longing for companionship or looking for love in all the wrong places.</p>
       <p>Maybe you have lowered your standards to meet a man where he is, hoping you could bring him up to where you are. But what happens when, instead of bringing him up, you find yourself coming down?</p>
       <p>This book is not here to talk you out of wanting a husband. It is here to help you become a woman who understands her worth, recognizes her purpose and refuses to negotiate her destiny.</p>
     </div>
     <div>
-      <ul class="ask" aria-label="Questions this book helps you answer">
+      <ul class="ask">
         <li>Is he part of my destiny, or a distraction dressed up as a “yes”?</li>
         <li>Am I choosing from wisdom, or from desperation?</li>
         <li>Am I ignoring signs I would never ignore for a friend?</li>
@@ -294,30 +298,45 @@ footer a{color:var(--gold-2);text-decoration:none}
 </section>
 
 <!-- 03 IS THE DIAMOND WORTH THE PRICE? -->
-<section class="price pad on-dark">
+<section class="price pad">
   <div class="wrap">
     <div class="center">
       <img class="ringimg" src="assets/dbd-ring.webp" width="250" height="230" alt="" loading="lazy">
       <p class="kick">The question at the heart of the book</p>
-      <h2>Is the diamond <span class="gold-text">worth the price?</span></h2>
-      <p class="lede">A ring can be bought in an afternoon. A destiny is not something you get to buy back. Apostle Angela walks women through the difference.</p>
+      <h2>Is the diamond <span class="gold">worth the price?</span></h2>
+      <p class="lede" style="margin-top:18px">A ring can be bought in an afternoon. A destiny is not something you get to buy back.</p>
     </div>
     <div class="truths">
       <div class="truth"><small>DESIRE OR DESPERATION</small><h3>Desiring marriage is not the same as being desperate for it.</h3><p>Singleness is not rejection, and being alone does not make you incomplete.</p></div>
-      <div class="truth"><small>DISCERNMENT</small><h3>A red flag is a warning, not a decorating opportunity.</h3><p>Learn to see what is in front of you before it becomes what is behind you.</p></div>
+      <div class="truth"><small>DISCERNMENT</small><h3>A red flag is a warning, not a decorating opportunity.</h3><p>See what is in front of you before it becomes what is behind you.</p></div>
       <div class="truth"><small>COVENANT</small><h3>Covenant before carats.</h3><p>What are you really agreeing to when you say “I do”? Ask before the altar, not after.</p></div>
       <div class="truth"><small>DESTINY</small><h3>Your destiny doesn't expire because somebody decided they didn't want you.</h3><p>Your assignment did not begin when a man noticed you.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 04 WHAT'S INSIDE -->
+<!-- 04 A PERSONAL MESSAGE (pink desk) -->
+<section class="letter pad">
+  <div class="wrap grid">
+    <div class="ph"><img src="assets/angela-pink-desk.webp" width="1000" height="1000" alt="Apostle Angela Davis at her desk in a pink satin blouse" loading="lazy"></div>
+    <div>
+      <p class="kick">A personal word from Angela</p>
+      <h2>Why I wrote this book</h2>
+      <p class="big">“I wrote this book because I wanted to share some of my experiences and the wisdom the Lord began developing in me as a young woman.”</p>
+      <p>I met my husband in 1996, while I was a senior in high school. Looking back, I realize that God was teaching me how to approach marriage long before I understood the significance of the decisions I was making.</p>
+      <p>I'm not here to discourage you from wanting a husband. I'm here to encourage you to become a woman who understands her worth, recognizes her purpose and refuses to negotiate her destiny.</p>
+      <p class="sig">Apostle Angela Davis<small>FROM THE INTRODUCTION</small></p>
+    </div>
+  </div>
+</section>
+
+<!-- 05 WHAT'S INSIDE -->
 <section class="inside pad" id="inside">
   <div class="wrap">
     <div class="center">
       <p class="kick">What's inside the book</p>
       <h2>Twelve honest conversations</h2>
-      <div class="rule"><span class="diamond" aria-hidden="true"></span></div>
+      <div class="rule"><span class="dia"></span></div>
       <p class="lede">Each chapter reads like a conversation with a woman who has lived it, studied it and is willing to tell you the truth about it.</p>
     </div>
     <div class="toc">
@@ -342,50 +361,74 @@ footer a{color:var(--gold-2);text-decoration:none}
   </div>
 </section>
 
-<!-- 05 MORE THAN A BOOK (hidden at release until Iron Pen Opus verifies the interactive edition) -->
+<!-- 06 FREE INTERACTIVE TEASER (reserved; content from Iron Pen Opus and Muse) -->
+<section class="teaser pad review-only" id="teaser" data-release="teaser">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <span class="rtag">Reserved · Content from Iron Pen Opus and Muse</span>
+        <p class="kick">Start here, free</p>
+        <h2>Before you say “I do,” ask: <em class="w">Do I?</em></h2>
+        <p>A free three-page interactive preview and an online discernment experience, drawn from the book. Take a few quiet minutes with your own answers and receive a personal reflection to keep.</p>
+        <form class="signup" onsubmit="return false" aria-label="Teaser sign-up (inactive in review)">
+          <input type="email" placeholder="Your email address" aria-label="Email address" disabled>
+          <button class="btn btn-gold" type="button" aria-disabled="true" disabled>Send my free preview</button>
+        </form>
+        <p style="font-size:13px;margin-top:12px">Inactive in review. Your reflection answers stay private and are never used for marketing.</p>
+      </div>
+      <ol class="journey" aria-label="Customer journey">
+        <li><div><b>Free interactive preview</b><span>Three pages from the book, ready to fill in</span></div></li>
+        <li><div><b>Your personal reflection</b><span>Educational, based on your own answers</span></div></li>
+        <li><div><b>Keep it by email</b><span>Your preview and reflection, sent to you</span></div></li>
+        <li><div><b>Choose your edition</b><span>Paperback, interactive edition or both</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 07 MORE THAN A BOOK (hidden at release until verified) -->
 <section class="more pad review-only" data-release="verify">
   <div class="wrap">
     <div class="center">
-      <span class="review-tag">Review only · Pending verification of the interactive edition</span>
+      <span class="rtag">Review only · Pending verification of the interactive edition</span>
       <p class="kick">More than a book</p>
       <h2>Read it. Reflect on it. Test it. Apply it.</h2>
       <p class="lede">Every chapter closes with a Destiny Check, and the book ends with a personal declaration you can make your own.</p>
     </div>
     <div class="feat">
-      <div class="f"><span class="diamond"></span><h3>Chapter Destiny Checks</h3><p>Two quick questions on what you just read and one to answer honestly for yourself.</p></div>
-      <div class="f"><span class="diamond"></span><h3>Personal reflection</h3><p>Space to write what God is showing you, chapter by chapter.</p></div>
-      <div class="f"><span class="diamond"></span><h3>Which D Is Deciding?</h3><p>Rate yourself and find out which D is speaking loudest right now.</p></div>
-      <div class="f"><span class="diamond"></span><h3>Red Flag or Pink Paint?</h3><p>Sort real situations the way Chapter 3 teaches. Girl, put the pink paint down.</p></div>
-      <div class="f"><span class="diamond"></span><h3>What Currency Are You Using?</h3><p>Count the true cost of the ring before you agree to pay it.</p></div>
-      <div class="f"><span class="diamond"></span><h3>Do I? Conversation Checklist</h3><p>The conversations to have before you say I do, not after.</p></div>
-      <div class="f"><span class="diamond"></span><h3>Twenty-question final assessment</h3><p>A check on what you read, not a verdict on you. Answer key included.</p></div>
-      <div class="f"><span class="diamond"></span><h3>Closing declaration</h3><p>Finish the book by declaring who you are and whose you are.</p></div>
+      <div class="f"><span class="dia"></span><h3>Chapter Destiny Checks</h3><p>Two quick questions on what you just read and one to answer honestly for yourself.</p></div>
+      <div class="f"><span class="dia"></span><h3>Personal reflection</h3><p>Space to write what God is showing you, chapter by chapter.</p></div>
+      <div class="f"><span class="dia"></span><h3>Which D Is Deciding?</h3><p>Rate yourself and see which D is speaking loudest right now.</p></div>
+      <div class="f"><span class="dia"></span><h3>Red Flag or Pink Paint?</h3><p>Sort real situations the way Chapter 3 teaches.</p></div>
+      <div class="f"><span class="dia"></span><h3>What Currency Are You Using?</h3><p>Count the true cost of the ring before you agree to pay it.</p></div>
+      <div class="f"><span class="dia"></span><h3>Do I? Conversation Checklist</h3><p>The conversations to have before you say I do, not after.</p></div>
+      <div class="f"><span class="dia"></span><h3>Twenty-question final assessment</h3><p>A check on what you read, not a verdict on you. Answer key included.</p></div>
+      <div class="f"><span class="dia"></span><h3>Closing declaration</h3><p>Finish the book by declaring who you are and whose you are.</p></div>
     </div>
     <div class="pages">
-      <figure><img src="assets/preview-which-d.webp" width="560" height="840" alt="Sample page: Which D Is Deciding? self-rating" loading="lazy"><figcaption>Which D Is Deciding? (review copy v001)</figcaption></figure>
-      <figure><img src="assets/preview-do-i.webp" width="560" height="840" alt="Sample page: Do I? Conversation Checklist" loading="lazy"><figcaption>Do I? Conversation Checklist (review copy v001)</figcaption></figure>
-      <figure><img src="assets/preview-final-assessment.webp" width="560" height="840" alt="Sample page: Final Assessment" loading="lazy"><figcaption>Final Assessment (review copy v001)</figcaption></figure>
+      <figure><img src="assets/preview-red-flag.webp" width="560" height="840" alt="Sample page: Red Flag or Pink Paint?" loading="lazy"><figcaption>Red Flag or Pink Paint?</figcaption></figure>
+      <figure><img src="assets/preview-do-i.webp" width="560" height="840" alt="Sample page: Do I? Conversation Checklist" loading="lazy"><figcaption>Do I? Conversation Checklist</figcaption></figure>
+      <figure><img src="assets/preview-final-assessment.webp" width="560" height="840" alt="Sample page: Final Assessment" loading="lazy"><figcaption>Final Assessment</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- 06 MEET APOSTLE ANGELA DAVIS -->
-<section class="author pad on-dark" id="author">
+<!-- 08 MEET APOSTLE ANGELA (cream portrait) -->
+<section class="author pad" id="author">
   <div class="wrap grid">
-    <div class="frame"><img src="assets/angela-portrait.webp" width="760" height="1541" alt="Apostle Angela Davis" loading="lazy"></div>
+    <div class="frame"><img src="assets/angela-cream.webp" width="1000" height="1241" alt="Apostle Angela Davis in a cream executive blazer" loading="lazy"></div>
     <div>
       <p class="kick">Meet the author</p>
       <h2>Apostle Angela Davis</h2>
       <p>Apostle Angela Davis is an author, speaker and the founder and host of the InfluencHer Women's Conference. Through Angela Davis Live she helps women understand the Word for themselves and grow with purpose, depth and clarity.</p>
       <p>She teaches with real-life insight, biblical truth and practical wisdom, equipping women to make wiser decisions, strengthen their relationships and walk boldly in the destiny God has for their lives.</p>
       <div class="roles"><span>Author, Iron Pen Publishing</span><span>Founder, InfluencHer Women's Conference</span><span>Host, Angela Davis Live</span></div>
-      <blockquote class="heart">“I met my husband in 1996, while I was a senior in high school. Looking back, I realize that God was teaching me how to approach marriage long before I understood the significance of the decisions I was making. I wrote this book to share that wisdom.”<cite>APOSTLE ANGELA, ON WHY SHE WROTE THIS BOOK</cite></blockquote>
-      <div class="video review-only" data-release="optional"><div><span class="review-tag">Review only · Reserved</span><br>Optional author introduction video. Shown only if Chief supplies a recording.</div></div>
+      <div class="video review-only" data-release="optional"><div><span class="rtag">Review only · Reserved</span><br>Optional author introduction video. Shown only if Chief supplies a recording.</div></div>
     </div>
   </div>
 </section>
 
-<!-- 07 CHOOSE YOUR READING EXPERIENCE -->
+<!-- 09 CHOOSE -->
 <section class="choose pad" id="choose">
   <div class="wrap">
     <div class="center">
@@ -404,21 +447,21 @@ footer a{color:var(--gold-2);text-decoration:none}
           <li>Destiny Checks and the final assessment in print, with an answer key</li>
           <li>Printed on demand and shipped to your door. Shipping is calculated at checkout</li>
         </ul>
-        <p class="price-tbd review-only">Price, print specification and release date pending Chief's approval</p>
+        <p class="tbd review-only">Price, print specification and release date pending Chief's approval</p>
         <a class="btn btn-wine" href="#choose" aria-disabled="true" role="button">Order paperback</a>
       </article>
-      <article class="card dig on-dark">
+      <article class="card dig">
         <p class="tag">INTERACTIVE DIGITAL EDITION</p>
         <h3>The Interactive Edition</h3>
         <p class="sub">The complete book as a premium PDF, ready the moment your payment is confirmed.</p>
-        <div class="vis"><img src="assets/dbd-cover.webp" width="700" height="990" alt="Destiny Before Diamonds cover" loading="lazy" style="max-height:230px;border-radius:3px"></div>
+        <div class="vis"><img src="assets/dbd-cover.webp" width="700" height="990" alt="Destiny Before Diamonds cover" loading="lazy" style="max-height:240px;border-radius:3px"></div>
         <ul>
           <li>Download immediately after successful payment</li>
           <li class="review-only">Type your answers into the questions and activities (pending verification)</li>
           <li class="review-only">Personal reflection fields (pending verification)</li>
           <li class="review-only">Clickable navigation and Scripture index (pending verification)</li>
         </ul>
-        <p class="price-tbd review-only">Price pending Chief's approval</p>
+        <p class="tbd review-only">Price pending Chief's approval</p>
         <a class="btn btn-gold" href="#choose" aria-disabled="true" role="button">Purchase &amp; download</a>
       </article>
     </div>
@@ -433,18 +476,18 @@ footer a{color:var(--gold-2);text-decoration:none}
         </tbody>
       </table>
     </div>
-    <div class="bundle review-only" data-release="bundle"><div><span class="review-tag">Inactive option for Chief</span><h3>Paperback + Interactive Edition</h3><p>Read the printed book and keep the digital edition on your phone. Off until Chief approves it and sets a price.</p></div><a class="btn btn-wine" aria-disabled="true" role="button" href="#choose">Get both</a></div>
+    <div class="bundle review-only"><div><span class="rtag">Inactive option for Chief</span><h3>Paperback + Interactive Edition</h3><p>Read the printed book and keep the digital edition on your phone. Off until Chief approves it and sets a price.</p></div><a class="btn btn-wine" aria-disabled="true" role="button" href="#choose">Get both</a></div>
   </div>
 </section>
 
-<!-- 08 FAQ -->
+<!-- 10 FAQ -->
 <section class="faq pad">
   <div class="wrap">
     <div class="center"><p class="kick">Questions</p><h2>Frequently asked questions</h2></div>
     <div class="qs">
       <details><summary>Who is this book for?</summary><p>Women ages 20 and older: single women, mothers, women who are dating and women considering marriage. You do not have to be a churchgoer to read it. The book is rooted in Scripture and written for any woman who wants clarity before she commits.</p></details>
       <details><summary>What is the difference between the paperback and the interactive edition?</summary><p>They contain the same book. The paperback is printed and shipped, and you answer the Destiny Checks with a pen. The interactive edition is a PDF you download right after payment and read on your phone, tablet or computer.</p></details>
-      <details><summary>When do I receive the interactive edition?</summary><p>Right after your payment is confirmed. Your download link appears on the confirmation page and arrives by email, and you can request a fresh link from the same email address if you lose it.</p></details>
+      <details><summary>When do I receive the interactive edition?</summary><p>Right after your payment is confirmed. Your download link appears on the confirmation page and arrives by email, and it can be sent to you again if you lose it.</p></details>
       <details><summary>Will the PDF work on my phone?</summary><p>Yes. It opens in any PDF reader on iPhone, Android, tablet, Mac or PC. To type into the questions, use a reader that supports fillable forms, such as the free Adobe Acrobat Reader, or the Files app on iPhone and iPad.</p></details>
       <details><summary>How long does the paperback take to arrive?</summary><p>Each copy is printed when you order it and then shipped. Your printing and shipping estimate is shown at checkout before you pay, and you receive tracking by email once it ships.</p></details>
       <details><summary>Are my answers shared with anyone?</summary><p>No. Your answers stay in your copy of the book. They are not collected or used for marketing.</p></details>
@@ -453,25 +496,20 @@ footer a{color:var(--gold-2);text-decoration:none}
   </div>
 </section>
 
-<!-- 09 FINAL SALES INVITATION -->
-<section class="final pad on-dark">
+<!-- 11 FINAL -->
+<section class="final pad">
   <div class="wrap grid">
-    <div class="pic"><img class="p" src="assets/angela-final.webp" width="760" height="950" alt="Apostle Angela Davis" loading="lazy"><img class="b" src="assets/dbd-paperback-3d-sm.webp" width="420" height="556" alt="Destiny Before Diamonds paperback" loading="lazy"></div>
+    <div class="pic"><img class="p" src="assets/angela-emerald.webp" width="1100" height="1366" alt="Apostle Angela Davis" loading="lazy"><img class="b" src="assets/dbd-paperback-3d-sm.webp" width="420" height="556" alt="Destiny Before Diamonds paperback" loading="lazy"></div>
     <div>
       <p class="kick">Your destiny is worth more than a diamond</p>
       <h2>Destiny before diamonds.</h2>
-      <p class="every gold-text">EVERY SINGLE TIME.</p>
+      <p class="every gold">EVERY SINGLE TIME.</p>
       <p>Before you become consumed with someone putting a diamond on your finger, make sure you understand the destiny God has placed on your life.</p>
-      <div class="ctas"><a class="btn btn-gold" href="#choose">Get your copy</a><a class="btn btn-ghost" href="#author">Meet Apostle Angela</a></div>
+      <div class="ctas"><a class="btn btn-gold" href="#choose">Get your copy</a><a class="btn btn-line" href="#author">Meet Apostle Angela</a></div>
     </div>
   </div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 Iron Pen Publishing, a Summit Ridge Media LLC company</span>
-    <span><a href="https://angeladavislive.com/author">Angela Davis Live</a> &nbsp;·&nbsp; <a href="https://angeladavislive.com/author/study-vault/">Study Vault</a></span>
-  </div>
-</footer>
+<footer><div class="wrap"><span>© 2026 Iron Pen Publishing, a Summit Ridge Media LLC company</span><span><a href="https://angeladavislive.com/author">Angela Davis Live</a> · <a href="https://angeladavislive.com/author/study-vault/">Study Vault</a></span></div></footer>
 </body>
 </html>
