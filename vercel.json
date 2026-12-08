@@ -17,6 +17,10 @@
     {
       "source": "/study-club",
       "destination": "/iron-pen-study-club/index.html"
+    },
+    {
+      "source": "/ask",
+      "destination": "/index.html"
     }
   ]
 }

@@ -742,7 +742,7 @@
     <a href="#resources">Resources</a>
     <a href="/study-club" class="nav-club"><img src="https://godsprisoner.com/study-club/assets/ironpen-mark.png" alt="" width="22" height="22">My Iron Pen Study Club</a>
     <a href="/choose-your-path">Choose Your Path</a>
-    <a href="#" target="_blank" class="nav-cta">Get Access →</a>
+    <a href="/study-club" class="nav-cta">Get Access →</a>
   </div>
 </nav>
 
@@ -1723,5 +1723,9 @@
 </template>
 
 <script src="/assets/ironpen-membership.js" defer></script>
+<script>
+/* Owner review 01: /ask?q=... opens this page and asks that question */
+document.addEventListener('DOMContentLoaded',function(){try{var q=new URLSearchParams(location.search).get('q');if(q&&typeof fillAndAsk==='function'){setTimeout(function(){fillAndAsk(q.slice(0,300))},400)}}catch(e){}});
+</script>
 </body>
 </html>
