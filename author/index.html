@@ -270,6 +270,16 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
 .links a.nav-club:hover{filter:brightness(1.06)}
 .links a.nav-club img,.mobile-menu a.mm-club img{width:22px;height:22px;border-radius:50%;background:#14213d;padding:2px;flex:none}
 .mobile-menu a.mm-club{display:flex;align-items:center;gap:10px;margin:6px 0;padding:10px 14px 10px 10px;border-radius:999px;border:1.5px solid #14213d;background:linear-gradient(135deg,#b8892b,#e6c06a 55%,#a87a22);color:#14213d;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.95rem}
+/* Owner review 01: single-line nav labels, centred pill text, no wrapping */
+.brand,.links a,.nav .btn{white-space:nowrap}
+.links{gap:18px;align-items:center;font-size:.9rem;margin:0 22px}
+.links a.nav-vault{display:inline-flex;align-items:center;justify-content:center;line-height:1;padding:9px 15px}
+.nav .btn{display:inline-flex;align-items:center;justify-content:center;line-height:1;padding:14px 24px;flex:none}
+@media (max-width:1240px){
+ .links,.nav .btn{display:none}.menu-btn{display:block}
+ .mobile-menu.open{display:grid;gap:4px;padding:10px 32px 24px;background:var(--ivory);border-bottom:1px solid var(--line)}
+ .mobile-menu a{padding:12px 0;font-size:1.1rem;font-weight:500;border-bottom:1px solid var(--line)}
+}
 </style>
 <script>if(/[?&]code=/.test(location.search)&&/[?&]state=/.test(location.search))location.replace("/author/study-vault/"+location.search);</script>
 </head>
@@ -538,13 +548,13 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
    <div class="eyebrow">Angela Davis Live</div>
    <h2 class="title">Ask anything. <em>Get real clarity.</em></h2>
    <p class="body">Ask a real question and get a clear, Scripture-based answer. Measure where you stand, track your growth and go deeper at your own pace.</p>
-   <div style="margin-top:34px"><a class="btn btn-glow" href="https://angeladavislive.com">Open Angela Davis Live</a></div>
+   <div style="margin-top:34px"><a class="btn btn-glow" href="/ask">Open Angela Davis Live</a></div>
   </div>
   <div class="qs">
-   <a href="https://angeladavislive.com">What does God say about my identity?</a>
-   <a href="https://angeladavislive.com">How do I grow in faith consistently?</a>
-   <a href="https://angeladavislive.com">How do I understand the Word for myself?</a>
-   <a href="https://angeladavislive.com">How do I hear from God?</a>
+   <a href="/ask?q=What%20does%20God%20say%20about%20my%20identity%3F">What does God say about my identity?</a>
+   <a href="/ask?q=How%20do%20I%20grow%20in%20faith%20consistently%3F">How do I grow in faith consistently?</a>
+   <a href="/ask?q=How%20do%20I%20understand%20the%20Word%20for%20myself%3F">How do I understand the Word for myself?</a>
+   <a href="/ask?q=How%20do%20I%20hear%20from%20God%3F">How do I hear from God?</a>
   </div>
  </div>
 </section>
