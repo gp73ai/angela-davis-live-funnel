@@ -7,225 +7,132 @@
 <meta name="robots" content="noindex,nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link id="fonts" rel="stylesheet" href="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap">
 <style>
-/* VOICE: reverent, confident, editorial; a premium book launch, not a lead-gen form.
-   IDEA: a bound book on a reading table; the page opens like its own front matter.
-   PICTURE: the real cover, standing on a soft halo, with a real interior page fanned behind it.
-   COLOUR and TYPE: every value comes from the offer's tokens (per author); serif display + clean sans.
-   LAYOUT: hero, proof strip, how it works, look inside, contents, Scripture band, author, final CTA. */
-:root{color-scheme:light;--bg:#fbf7ee;--paper:#f3ebda;--band:#22201c;--bandInk:#f6efe0;--accent:#b8862b;--accentInk:#fff;--ink:#22201c;--muted:#5d564b;--line:#e2d6bd;--halo:#e9d6a8;--fT:Georgia,serif;--fB:system-ui,sans-serif}
+:root{color-scheme:light;--fT:Georgia,serif;--fB:system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--fB);overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--fT);line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
-h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px}
-[hidden]{display:none!important}
-p{margin:0}.wrap{max-width:1180px;margin:0 auto}
-.band{padding:clamp(48px,6vw,92px) max(5vw,18px)}
-.lede{color:var(--muted);font-size:18px;max-width:62ch}
-.kicker{font-weight:600;color:var(--accent);font-size:15px;margin-bottom:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;background:var(--accent);color:var(--accentInk);font:600 17px var(--fB);border:0;text-decoration:none;cursor:pointer;box-shadow:0 10px 24px -12px var(--accent)}
-.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent);box-shadow:none;margin-left:6px}
-.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+h1,h2,h3{font-family:var(--fT);line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}[hidden]{display:none!important}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto}
+.sec{padding:clamp(56px,7vw,104px) max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;background:var(--accent);color:var(--accentInk);font:600 17px var(--fB);border:0;text-decoration:none;cursor:pointer}
+.btn[disabled],.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.ticks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.ticks li{display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start}.ticks svg{margin-top:4px}
+.byline{display:flex;align-items:center;gap:12px}.byline img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--accent);background:var(--paper)}.byline span{font-size:15px;opacity:.8}.byline b{display:block;font-size:16px;opacity:1}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,640px)}dialog::backdrop{background:rgba(10,8,6,.85)}
+dialog img{width:100%;max-height:86vh;object-fit:contain;border-radius:6px;display:block}
+dialog button{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
+form#f{display:grid;gap:14px}
+label.f{display:grid;gap:6px;font-weight:600;font-size:15px}
+input[type=text],input[type=email]{min-height:52px;border:1px solid var(--line);padding:0 14px;font:16px var(--fB);background:#fff;color:#222;border-radius:10px}
+.chk{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:15px;align-items:start}.chk input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent)}
+.hp{position:absolute;left:-9999px}.privacy{font-size:13px;opacity:.75}
+.vol{display:grid;gap:10px;align-content:start;text-align:center}.vol img{width:70%;margin:0 auto;border-radius:6px;box-shadow:0 20px 40px -22px rgba(0,0,0,.55)}
+.vol small{color:var(--accent);font-weight:700;font-size:13px}.vol h3{font-size:20px}.vol p{opacity:.75;font-size:15px}
+.vols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px}
+.club{background:var(--band);color:var(--bandInk)}.club .k{color:var(--accentOnBand)}.club h2{color:var(--bandInk)}
+.clubg{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:28px;align-items:center}.clubg img{width:110px}.clubg p{opacity:.9;margin-top:10px;max-width:60ch}
+.clubg cite{display:block;margin-top:10px;font-style:italic;color:var(--accentOnBand)}
+@media(max-width:820px){.vols{grid-template-columns:1fr}.clubg{grid-template-columns:1fr;text-align:center}.clubg img{margin:0 auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+
+<!-- LAYOUT: Business Event (Seven Figure Funnel Ecosystem) adapted for CHOKED.
+     Full-bleed cinematic hero built from the cover art, centred headline, cover rising into the page, stacked solution rows, three-column lessons. -->
+<style>
+:root{--fT:'Barlow Condensed','Oswald',system-ui,sans-serif}
+h1,h2,h3{font-weight:700;letter-spacing:-.005em}
+h2{font-size:clamp(34px,4.4vw,58px);text-transform:uppercase;line-height:1}
+.k{font:700 13px var(--fB);letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.lede{opacity:.82;font-size:18px;max-width:62ch;margin-top:14px}
+.btn{border-radius:10px;text-transform:uppercase;letter-spacing:.08em;font-size:15px}
+.hero{position:relative;min-height:92vh;display:grid;align-content:center;text-align:center;color:#fff;overflow:hidden;padding:110px max(5vw,18px) 200px;background:#08090b}
+.hero .bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(14px) saturate(1.1) brightness(.45);transform:scale(1.1)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,transparent 0%,rgba(0,0,0,.65) 70%),linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.75))}
+.hero>*{position:relative;z-index:1}
+.top{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:22px max(5vw,18px);color:#fff}
+.brand{font:700 19px var(--fB)}.pill{font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35)}
+.hero .k{color:var(--accentOnBand)}
+.hero h1{font-size:clamp(64px,10vw,150px);line-height:.88;text-transform:uppercase;max-width:1100px;margin:0 auto}
+.hero .sub{font-size:clamp(20px,2.4vw,30px);margin:18px auto 14px;opacity:.92;max-width:820px}
+.hero .hook{max-width:720px;margin:0 auto 28px;opacity:.82}
+.hero .byline{justify-content:center;margin-top:26px}.hero .byline span{color:#fff}
+.rise{position:relative;z-index:3;margin:-170px auto 0;width:min(360px,70vw)}
+.rise img{width:100%;border-radius:6px;box-shadow:0 60px 100px -30px rgba(0,0,0,.75);display:block}
+.meta{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 30px;margin-top:30px;font-size:15px}.meta b{color:var(--accent);font-family:var(--fT);font-size:24px;margin-right:6px}
+.center{text-align:center}.center .lede{margin-inline:auto}
+.rows{display:grid;gap:14px;max-width:860px;margin:34px auto 0}
+.row{display:grid;grid-template-columns:28px 1fr;gap:14px;align-items:start;padding:22px 26px;border-radius:12px;background:color-mix(in srgb,var(--paper) 65%,#fff);text-align:left;font-size:18px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin-top:44px}
+.col .ic{width:56px;height:56px;border-radius:14px;background:var(--paper);display:grid;place-items:center;color:var(--accent);font:700 24px var(--fT);margin-bottom:16px}
+.col h3{font-size:26px;text-transform:uppercase;color:var(--accent)}.col p{opacity:.8;margin-top:8px}
+.dark{background:#0d0e11;color:#f2f2f2}.dark .k{color:var(--accentOnBand)}.dark h2{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;text-align:center}.stats b{display:block;font:700 clamp(44px,5vw,70px)/1 var(--fT);color:var(--accentOnBand)}.stats span{opacity:.8}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.split img{width:100%;border-radius:14px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+#testChips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}#testChips span{font-size:14px;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.25)}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 2px 18px}
+.card{flex:0 0 clamp(220px,24vw,290px);scroll-snap-align:start;margin:0}.card button{border:0;padding:0;background:none;cursor:zoom-in;width:100%}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}.card figcaption{margin-top:10px;font-size:15px}.card small{display:block;opacity:.6}
+.nav button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:20px;cursor:pointer}
+.toc{list-style:none;padding:0;margin:30px auto 0;max-width:900px;display:grid;gap:0;border-top:2px solid var(--ink)}
+.toc li{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.toc li span{font:700 15px var(--fB);color:var(--accent);text-transform:uppercase;letter-spacing:.08em}.toc li b{font:600 24px/1.2 var(--fT);text-transform:uppercase}
+.msg{background:var(--accent);color:var(--accentInk);text-align:center}.msg h2{max-width:980px;margin:0 auto;color:inherit}.msg p{max-width:760px;margin:16px auto 0;font-size:18px;opacity:.92}
+.vers{text-align:center}.vers blockquote{margin:0 auto;max-width:880px;font:italic 500 clamp(22px,2.6vw,32px)/1.4 Georgia,serif}.vers cite{display:block;margin-top:16px;color:var(--accentOnBand);font-style:normal;font-weight:700;letter-spacing:.1em}
+.author{display:grid;grid-template-columns:230px minmax(0,1fr);gap:46px;align-items:center;max-width:1000px;margin:0 auto}
+.photo{width:230px;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:12px;filter:grayscale(.15)}.mono{width:190px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--paper);font:700 60px var(--fT);color:var(--accent)}
+.author h2{font-size:clamp(30px,3.6vw,46px)}.mission{margin-top:14px}.mission b{display:block;font-family:var(--fT);font-size:22px;text-transform:uppercase}
+.fg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center}
+.fg>img{width:min(320px,80%);margin:0 auto;display:block;border-radius:6px;box-shadow:0 40px 70px -30px rgba(0,0,0,.85)}
+.fcard{background:#fff;color:var(--ink);border-radius:16px;padding:clamp(22px,3vw,34px)}.fcard h2{color:var(--ink)}
+footer{padding:24px;text-align:center;font-size:13px;background:#08090b;color:#bbb}
+@media(max-width:860px){.cols,.split,.fg,.author{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.author{text-align:center}.photo,.mono{margin:0 auto}.toc li{grid-template-columns:1fr;gap:2px}.hero{min-height:auto;padding-top:96px}}
 </style>
 </head>
 <body>
-
-<style>
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(5vw,18px);border-bottom:1px solid var(--line);flex-wrap:wrap}
-.brand{font-family:var(--fT);font-size:20px;font-weight:700}
-.pill{font-size:13px;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--muted)}
-.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(40px,4.5vw,60px);line-height:1.04}
-@media(min-width:421px){.hero h1 .keep{white-space:nowrap}}
-.sub{text-wrap:balance;font-family:var(--fT);font-style:italic;font-size:clamp(20px,2vw,25px);color:var(--muted);margin:14px 0 22px}
-.hook{font-size:18px;max-width:58ch;margin-bottom:22px}
-.ticks{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:10px}
-.ticks li{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start}
-.ticks svg{margin-top:4px}
-.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;color:var(--muted);font-size:14px}
-.byline{display:flex;align-items:center;gap:12px;margin:0 0 22px}.byline img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--accent);background:var(--paper)}.byline span{font-size:15px;color:var(--muted)}.byline b{display:block;color:var(--ink);font-size:16px}
-.meta b{color:var(--ink)}
-.art{position:relative;aspect-ratio:4/4.3;display:grid;place-items:center}
-.art::before{content:"";position:absolute;width:88%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,var(--halo),transparent 72%);}
-.art .inner{position:absolute;width:52%;right:2%;top:12%;transform:rotate(7deg);border-radius:6px;box-shadow:0 24px 50px -22px rgba(0,0,0,.45);opacity:.96}
-.art .cover{position:relative;width:62%;border-radius:6px;box-shadow:0 2px 0 rgba(255,255,255,.4) inset,0 40px 70px -28px rgba(0,0,0,.6),0 8px 18px -8px rgba(0,0,0,.35);transform:rotate(-3deg)}
-@media(max-width:820px){.hero{grid-template-columns:1fr}.art{order:-1;max-width:440px;margin:0 auto;width:100%}}
-</style>
-<header class="top"><span class="brand" id="brand"></span><span class="pill" id="status"></span></header>
-<section class="band"><div class="wrap hero">
-  <div>
-    <p class="kicker" id="kicker"></p>
-    <h1 id="title"></h1>
-    <p class="sub" id="subtitle"></p>
-    <div class="byline" id="byline" hidden><img id="bylineImg" alt=""><span><b id="bylineName"></b><span id="bylineEd"></span></span></div>
-    <p class="hook" id="hook"></p>
-    <ul class="ticks" id="benefits"></ul>
-    <a class="btn" href="#get" id="cta1"></a><a class="btn ghost" href="#get" id="cta2" hidden></a>
-    <div class="meta" id="meta"></div>
-  </div>
-  <div class="art"><img class="inner" id="heroInner" alt=""><img class="cover" id="cover" alt=""></div>
-</div></section>
-
-<style>
-.stats{background:var(--band);color:var(--bandInk)}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.stat b{display:block;font-family:var(--fT);font-size:clamp(32px,3.6vw,46px);line-height:1;color:var(--accentOnBand,var(--accent))}
-.stat span{font-size:15px;opacity:.85}
-@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<section class="band stats" style="padding-block:34px"><div class="wrap" id="stats"></div></section>
-<style>
-/* Optional sections: each renders only when the offer config provides it (Foundation provides none). */
-.msg{background:var(--paper);text-align:center}
-.msg h2{max-width:900px;margin:0 auto;font-size:clamp(28px,3.4vw,42px)}
-.msg p{max-width:720px;margin:16px auto 0;color:var(--muted);font-size:18px}
-.test{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
-.test img{width:100%;border-radius:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.55);display:block}
-.chips2{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}.chips2 span{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
-.vols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
-.vol{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:10px;align-content:start;text-align:center}
-.vol img{width:72%;margin:0 auto;border-radius:6px;box-shadow:0 20px 40px -22px rgba(0,0,0,.55)}
-.vol small{color:var(--accent);font-weight:700;font-size:13px}.vol h3{font-size:20px}.vol p{color:var(--muted);font-size:15px}
-.club{background:var(--band);color:var(--bandInk)}
-.clubg{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:28px;align-items:center;max-width:1080px;margin:0 auto}
-.clubg img{width:120px;height:auto}.clubg h2{color:var(--bandInk)}.clubg p{opacity:.9;margin-top:10px;max-width:60ch}
-.clubg cite{display:block;margin-top:10px;font-style:italic;color:var(--accentOnBand,var(--accent));font-size:15px}
-.mission{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}.mission b{display:block;font-family:var(--fT);font-size:19px;margin-bottom:6px}
-@media(max-width:820px){.test,.clubg{grid-template-columns:1fr}.vols{grid-template-columns:1fr}.clubg{text-align:center}.clubg img{margin:0 auto}.vol img{width:55%}}
-</style>
-<section class="band cab" id="cab" hidden><div class="wrap"><p class="kicker">The Poison Cabinet</p><h2 id="cabTitle"></h2>
-  <div class="cabshelf"><div class="cabrow" id="cabRow"></div></div>
-  <p class="cabnote">Seven bottles. Seven promises. Each one fills to your score in the free, private Poison Inventory.</p>
-  <a class="btn" id="cabCta" target="_blank" rel="noopener"></a></div></section>
-<style>
-.cab{background:radial-gradient(ellipse at 50% 0%,#14463a 0%,#0b2a22 55%,#071a15 100%);color:#f3ead2;text-align:center}
-.cab h2{color:#f3ead2}.cab .kicker{color:var(--accentOnBand)}
-.cabshelf{margin:28px auto 10px;max-width:980px;padding:22px 18px 0;border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(0,0,0,.25));box-shadow:inset 0 0 0 1px rgba(216,181,91,.35)}
-.cabrow{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;align-items:end;padding-bottom:14px;border-bottom:10px solid #6b4f1d;box-shadow:0 12px 0 -4px #3d2c0f}
-.cabrow figure{margin:0;opacity:0;transform:translateY(14px);animation:cabIn .9s ease forwards;animation-delay:var(--d)}
-.cabrow img{width:100%;max-height:200px;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.55))}
-.cabrow figcaption{font-size:13px;margin-top:8px;color:#e9dcb8;letter-spacing:.02em}
-.cabnote{margin:18px auto 22px;max-width:620px;color:#d9ccaa}
-@keyframes cabIn{to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.cabrow figure{animation:none;opacity:1;transform:none}}
-@media(max-width:700px){.cabrow{grid-template-columns:repeat(4,1fr);gap:8px}.cabrow img{max-height:130px}.cabrow figcaption{font-size:11px}}
-</style>
-<section class="band msg" id="cmsg" hidden><h2 id="cmsgTitle"></h2><p id="cmsgText"></p></section>
-<section class="band" id="test" hidden><div class="wrap test">
-  <img id="testImg" alt="">
-  <div><p class="kicker" id="testKicker"></p><h2 id="testTitle"></h2><p class="lede" style="margin-top:14px" id="testLede"></p>
-  <div class="chips2" id="testChips"></div><a class="btn" id="testCta" target="_blank" rel="noopener"></a><p style="margin-top:12px;font-size:14px;color:var(--muted)" id="testNote"></p></div>
-</div></section>
-
-
-<style>
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
-.step{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;gap:12px;align-content:start}
-.step .n{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--accentInk);font:700 18px var(--fT)}
-.step p{color:var(--muted)}
-@media(max-width:820px){.steps{grid-template-columns:1fr}}
-</style>
-<section class="band"><div class="wrap">
-  <p class="kicker" id="howKicker">How the interactive e-book works</p>
-  <h2 id="howTitle"></h2>
-  <div class="steps" id="steps"></div>
-  <p style="margin-top:18px;font-size:14px;color:var(--muted)" id="readerNote"></p>
-</div></section>
-
-<style>
-.look{background:var(--paper)}
-.lhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
-.nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
-.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 2px 18px;scrollbar-width:thin}
-.card{flex:0 0 clamp(230px,26vw,300px);scroll-snap-align:start;margin:0}
-.card button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
-.card img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;box-shadow:0 18px 40px -22px rgba(0,0,0,.5);background:#fff}
-.card figcaption{margin-top:12px;font-size:15px}.card figcaption small{display:block;color:var(--muted)}
-dialog{border:0;padding:0;background:transparent;max-width:min(92vw,640px)}
-dialog::backdrop{background:rgba(10,8,6,.82)}
-dialog img{width:100%;max-height:86vh;object-fit:contain;border-radius:6px;display:block}
-dialog button{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
-</style>
-<section class="band look" id="look"><div class="wrap">
-  <div class="lhead"><div><p class="kicker">Look inside</p><h2>Real pages from the book</h2></div>
-  <div class="nav"><button type="button" id="prev" aria-label="Previous page">‹</button> <button type="button" id="next" aria-label="Next page">›</button></div></div>
-  <div class="rail" id="rail" tabindex="0" aria-label="Preview pages"></div>
-  <p style="font-size:14px;color:var(--muted)" id="previewNote"></p>
-</div></section>
-<dialog id="zoom"><img id="zoomImg" alt=""><button type="button" id="zoomClose" aria-label="Close">×</button></dialog>
-
-<style>
-.toc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
-.toc ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.toc li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
-.toc li span{color:var(--accent);font-weight:600;font-size:14px;padding-top:3px}
-.toc li b{font-family:var(--fT);font-size:20px;font-weight:600;line-height:1.25}
-@media(max-width:820px){.toc{grid-template-columns:1fr}.toc li{grid-template-columns:80px 1fr}}
-</style>
-<section class="band"><div class="wrap toc">
-  <div><p class="kicker">What is inside</p><h2 id="tocTitle"></h2><p class="lede" style="margin-top:16px" id="tocLede"></p></div>
-  <ol id="toc"></ol>
-</div></section>
-
-<style>
-.verse{background:var(--band);color:var(--bandInk);text-align:center}
-.verse blockquote{margin:0 auto;max-width:860px;font-family:var(--fT);font-style:italic;font-size:clamp(22px,2.6vw,32px);line-height:1.4}
-.verse cite{display:block;margin-top:18px;font-style:normal;font-size:15px;color:var(--accentOnBand,var(--accent));font-weight:600}
-</style>
-<section class="band look" id="series" hidden><div class="wrap"><p class="kicker" id="seriesKicker"></p><h2 id="seriesTitle"></h2><p class="lede" style="margin-top:12px" id="seriesLede"></p><div class="vols" id="vols"></div></div></section>
-<section class="band club" id="club" hidden><div class="clubg"><img id="clubLogo" alt="My Iron Pen Study Club"><div><p class="kicker" style="color:var(--accentOnBand,var(--accent))" id="clubKicker"></p><h2 id="clubTitle"></h2><p id="clubText"></p><cite id="clubVerse"></cite></div><a class="btn" id="clubCta"></a></div></section>
-<section class="band verse"><blockquote id="verse"></blockquote><cite id="verseRef"></cite></section>
-
-<style>
-.author{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;max-width:980px;margin:0 auto}
-.photo{width:200px;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:16px;box-shadow:0 24px 50px -24px rgba(0,0,0,.5);background:var(--paper)}
-.mono{width:200px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--paper);border:1px solid var(--line);font:700 64px var(--fT);color:var(--accent)}
-.pending{display:inline-block;margin-top:14px;font-size:13px;padding:6px 12px;border-radius:8px;background:var(--paper);border:1px dashed var(--accent);color:var(--muted)}
-@media(max-width:700px){.author{grid-template-columns:1fr;text-align:center}.mono,.photo{width:170px;margin:0 auto}}
-</style>
-<section class="band"><div class="author">
-  <div class="mono" id="mono" aria-hidden="true"></div><img class="photo" id="photo" alt="" hidden>
-  <div><p class="kicker">About the author</p><h2 id="authorName"></h2><p class="lede" style="margin-top:14px" id="bio"></p><div class="mission" id="mission" hidden><b id="missionTitle"></b><p class="lede" id="missionText"></p></div><span class="pending" id="bioFlag" hidden>Approved biography to be inserted before release</span></div>
-</div></section>
-
-<style>
-.final{background:var(--paper)}
-.fgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.fgrid img{width:min(320px,80%);margin:0 auto;display:block;border-radius:6px;box-shadow:0 30px 60px -28px rgba(0,0,0,.55)}
-form{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,34px);display:grid;gap:14px}
-label.f{display:grid;gap:6px;font-weight:600;font-size:15px}
-input[type=text],input[type=email]{min-height:50px;border-radius:12px;border:1px solid var(--line);padding:0 14px;font:16px var(--fB);background:#fff;color:#222}
-.chk{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:15px;align-items:start}.chk input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent)}
-.hp{position:absolute;left:-9999px}
-.privacy{font-size:13px;color:var(--muted)}
-.btn[disabled]{opacity:.55;cursor:not-allowed;box-shadow:none}
-@media(max-width:820px){.fgrid{grid-template-columns:1fr}}
-</style>
-<section class="band final" id="get"><div class="wrap fgrid">
-  <img id="cover2" alt="">
-  <div>
-    <h2 id="finalTitle"></h2><p class="lede" style="margin:12px 0 22px" id="finalLede"></p>
-    <form id="f" novalidate>
-      <label class="f">First name<input type="text" name="first_name" autocomplete="given-name" maxlength="60"></label>
-      <label class="f">Email address<input type="email" name="email" autocomplete="email" required></label>
-      <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="chk"><input type="checkbox" name="consent_delivery"><span id="c1"></span></label>
-      <label class="chk"><input type="checkbox" name="consent_marketing"><span id="c2"></span></label>
-      <button class="btn" id="btn" type="submit"></button>
-      <p id="msg" role="status" style="min-height:1.4em;font-size:15px"></p>
-      <p class="privacy" id="privacy"></p>
-    </form>
-  </div>
-</div></section>
-<footer style="padding:26px max(5vw,18px);font-size:13px;color:var(--muted);text-align:center;border-top:1px solid var(--line)" id="foot"></footer>
-
+<section class="hero"><div class="bg" id="bg"></div>
+  <header class="top"><span class="brand" id="brand"></span><span class="pill" id="status"></span></header>
+  <p class="k" id="kicker"></p><h1 id="title"></h1><p class="sub" id="subtitle"></p><p class="hook" id="hook"></p>
+  <div><a class="btn" href="#get" id="cta1"></a> <a class="btn" href="#get" id="cta2" hidden style="background:transparent;border:2px solid #fff;color:#fff"></a></div>
+  <div class="byline" id="byline" hidden><img id="bylineImg" alt=""><span><b id="bylineName"></b><span id="bylineEd"></span></span></div>
+</section>
+<div class="rise"><img id="cover" alt=""></div>
+<div class="meta" id="meta"></div>
+<section class="sec center"><div class="wrap"><p class="k">What you will get</p><h2>Clear the ground. Let the Word grow.</h2><div class="rows" id="rows"></div></div></section>
+<section class="sec msg" id="cmsg" hidden><h2 id="cmsgTitle"></h2><p id="cmsgText"></p></section>
+<section class="sec center"><div class="wrap"><p class="k" id="howKicker">How it works</p><h2 id="howTitle"></h2><div class="cols" id="cols"></div><p style="margin-top:22px;font-size:14px;opacity:.7" id="readerNote"></p></div></section>
+<section class="sec dark" style="padding-block:50px"><div class="wrap stats" id="stats"></div></section>
+<section class="sec dark" id="test" hidden style="padding-top:20px"><div class="wrap split"><img id="testImg" alt=""><div><p class="k" id="testKicker"></p><h2 id="testTitle"></h2><p class="lede" id="testLede"></p><div id="testChips"></div><a class="btn" id="testCta" target="_blank" rel="noopener"></a><p style="margin-top:12px;font-size:14px;opacity:.75" id="testNote"></p></div></div></section>
+<section class="sec dark"><div class="wrap"><div style="display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap"><div><p class="k">Look inside</p><h2>Real pages</h2></div><div class="nav"><button type="button" id="prev" aria-label="Previous page">&lsaquo;</button> <button type="button" id="next" aria-label="Next page">&rsaquo;</button></div></div><div class="rail" id="rail" tabindex="0" aria-label="Preview pages"></div><p style="font-size:14px;opacity:.7" id="previewNote"></p></div></section>
+<section class="sec center"><div class="wrap"><p class="k">What is inside</p><h2 id="tocTitle"></h2><p class="lede" id="tocLede"></p><ol class="toc" id="toc"></ol></div></section>
+<section class="sec series" id="series" hidden><div class="wrap"><p class="k" id="seriesKicker"></p><h2 id="seriesTitle"></h2><p class="lede" id="seriesLede"></p><div class="vols" id="vols"></div></div></section>
+<section class="sec club" id="club" hidden><div class="wrap clubg"><img id="clubLogo" alt="My Iron Pen Study Club"><div><p class="k" id="clubKicker"></p><h2 id="clubTitle"></h2><p id="clubText"></p><cite id="clubVerse"></cite></div><a class="btn" id="clubCta"></a></div></section>
+<section class="sec"><div class="author"><div class="mono" id="mono" aria-hidden="true"></div><img class="photo" id="photo" alt="" hidden>
+<div><p class="k">About the author</p><h2 id="authorName"></h2><p class="lede" id="bio"></p><div class="mission" id="mission" hidden><b id="missionTitle"></b><p id="missionText"></p></div><span id="bioFlag" hidden></span></div></div></section>
+<section class="sec dark vers"><blockquote id="verse"></blockquote><cite id="verseRef"></cite></section>
+<section class="sec dark" id="get" style="padding-top:0"><div class="wrap fg"><img id="cover2" alt=""><div class="fcard"><h2 id="finalTitle"></h2><p class="lede" style="margin:10px 0 20px" id="finalLede"></p><form id="f" novalidate>
+  <label class="f">First name<input type="text" name="first_name" autocomplete="given-name" maxlength="60"></label>
+  <label class="f">Email address<input type="email" name="email" autocomplete="email" required></label>
+  <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <label class="chk"><input type="checkbox" name="consent_delivery"><span id="c1"></span></label>
+  <label class="chk"><input type="checkbox" name="consent_marketing"><span id="c2"></span></label>
+  <button class="btn" id="btn" type="submit"></button>
+  <p id="msg" role="status" style="min-height:1.4em;font-size:15px"></p>
+  <p class="privacy" id="privacy"></p>
+</form></div></div></section>
+<footer id="foot"></footer>
+<dialog id="zoom"><img id="zoomImg" alt=""><button type="button" id="zoomClose" aria-label="Close">&times;</button></dialog>
 <script>
 /* ===== OFFER REGISTRY ENTRY (generated from offers.json; edit content there, not here) ===== */
-var OFFER = {"slug": "choked", "title": "CHOKED", "subtitle": "When Everything Else Is Growing Except the Word", "titleKeep": "CHOKED", "kicker": "Free interactive book", "hook": "When Everything Else Is Growing Except the Word. You hear it, you receive it, you even love it, yet something keeps it from bearing fruit. Mark 4:19 names six coils that wrap around the Word: social media, outside voices, money, materialism, distractions and the cares of this world. This free 25-page interactive book shows you which ones are tightening, and how to break the grip.", "benefits": ["Six coils from Mark 4:19, each with its biblical correction from the King James Version", "Breaking the Grip: 18 honest statements and an animated serpent that tightens and loosens with your answers", "Private by design: your answers are scored on your own device and never sent"], "cta": "Get My Free Copy of CHOKED", "cta1Href": "#test", "cta1Text": "Discover What's Choking Your Growth", "cta2": {"text": "Get the Free Book", "href": "#get"}, "pages": 25, "meta": [["25", "pages"], ["6", "coils"], ["18", "statements"], ["KJV", "Scripture"]], "stats": [["6", "coils from Mark 4:19"], ["18", "statements"], ["Instant", "animated serpent"], ["7", "day action plan"]], "message": {"title": "When Everything Else Is Growing Except the Word.", "text": "The Word was received. It was not rejected. It was crowded. Like a python, the cares of this world do not strike once; they tighten a little more every time you exhale. This book is not here to condemn you. It is here to help you name the coils, give the Word room and let what God planted grow."}, "assessment": {"img": "assets/viz.png", "imgAlt": "The Breaking the Grip serpent, tightening around the coils with the highest scores", "kicker": "Breaking the Grip", "title": "Discover What's Choking Your Growth.", "lede": "Answer 18 honest statements and watch the serpent respond. Each of the six coils tightens to your score, and your highest-scoring influences are revealed right away, free, with no registration. Choose a commitment and watch that coil loosen.", "chips": ["Social Media", "Outside Voices", "Money", "Materialism", "Distractions", "Cares of This World"], "cta": "Discover What's Choking Your Growth", "url": "https://myironpen.com/tools/choked/", "note": "Private by design: your answers are scored on your device only. Nothing is sent, saved or shared. No account or email needed.", "authorParam": {"godsprisoner": "sedrick", "angela": "angela"}}, "howKicker": "How it works", "howTitle": "Name the coil. Give the Word room. Watch it grow.", "steps": [["Take the examination", "18 statements across the six coils of Mark 4:19, about 4 minutes."], ["See the grip", "The serpent tightens to your score and your highest-scoring influences are shown instantly."], ["Break the grip", "Register to unlock the biblical corrections, your commitments, the Seven-Day Plan and a private report. The book arrives by email."]], "readerNote": "The book works on any phone or computer, and the free Breaking the Grip examination scores everything for you privately.", "previewNote": "Actual pages from the book, shown as images. The complete book is delivered privately by email after registration.", "previewPages": [[3, "Introduction: Something Has a Grip on You"], [5, "Understanding the Power of the Python"], [11, "Chapter 3: Losing Sleep Over the Wrong Things"], [17, "Chapter 6: Breaking the Grip"], [19, "The Breaking the Grip examination: 18 statements"], [22, "Make Room for the Word: the Seven-Day Plan"], [24, "Keep Giving the Word Room"]], "heroInnerPage": 3, "tocTitle": "Inside the book", "tocLede": "25 pages. Six coils. One honest examination.", "contents": [["Introduction", "Something has a grip on you"], ["The Python", "Understanding the power of the python and the four levels"], ["Chapters 1 to 6", "You received it, the silent strangler, losing sleep, successful but suffocating, your own desires, breaking the grip"], ["Breaking the Grip", "18 statements, your level and your highest-scoring influences"], ["Make Room for the Word", "A seven-day action plan"]], "verse": {"text": "And the cares of this world, and the deceitfulness of riches, and the lusts of other things entering in, choke the word, and it becometh unfruitful.", "ref": "Mark 4:19 · KJV"}, "club": {"logo": "assets/ironpen-mark.png", "kicker": "My Iron Pen Study Club", "title": "You do not have to study alone", "text": "Study, write, develop and sharpen one another. Join a community of believers committed to authentic transformation through the Word of God.", "verse": "“Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.” Proverbs 27:17 (KJV)", "cta": "Join My Iron Pen Study Club", "url": "https://angeladavislive.com/study-club"}, "mission": {"title": "Our shared mission", "text": "Together, Apostles Sedrick and Angela Davis founded their ministry in 2012 with a passion for developing spiritually disciplined believers. Their mission extends beyond traditional church attendance. They are committed to equipping soldiers of God with the biblical knowledge, understanding and practical disciplines necessary to navigate and master life through His Word."}, "finalTitle": "When Everything Else Is Growing Except the Word.", "finalLede": "Discover what's choking your growth for free, then get the full interactive book by email and keep growing with My Iron Pen Study Club.", "shared": ["ironpen-mark.png", "nfc-vol1.jpg"], "extraAssets": ["viz.png"], "publisher": "Iron Pen Publishing", "endpoint": "https://n8n.srv1325780.hstgr.cloud/webhook/ironpen-chk-optin", "released": false, "bioApproved": true, "book": "choked", "theme": "chk-angela", "assetDir": "chk-ad", "author": "angela", "authorName": "Apostle Angela Davis", "monogram": "AD", "edition": "Angela Davis Edition", "brand": "Apostle Angela Davis", "bio": "Apostle Angela Davis is a devoted wife, mother, author and passionate student of God’s Word. With a fervent prayer life and a deep commitment to intimacy with God, she desires to inspire believers to pursue Him beyond traditional Christianity. Through her writings and teachings, she equips others to develop authentic faith, spiritual discipline and a meaningful relationship with the Lord.", "kitTag": "chk-angela", "sender": "members@angeladavislive.com", "series": {"kicker": "Keep growing", "title": "Go deeper after CHOKED", "lede": "My Iron Pen Study Club is the best place to keep growing. You can also choose individual Bible studies and paperbacks.", "cta": "Explore", "items": [{"img": "assets/p22.jpg", "label": "Digital · Instant access", "title": "Individual Bible Studies", "subtitle": "Interactive studies you can start today", "url": "https://cj52jm-ie.myshopify.com/collections/digital-studies?ref=angela-davis"}, {"img": "assets/nfc-vol1.jpg", "label": "Paperback", "title": "Books by Sedrick and Angela Davis", "subtitle": "Paperbacks from Iron Pen Publishing", "url": "https://cj52jm-ie.myshopify.com/collections/books?ref=angela-davis"}]}, "id": "chk-angela", "tokens": {"fontsUrl": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;600&display=swap", "fontTitle": "'Cormorant Garamond', Georgia, serif", "fontBody": "Inter, system-ui, sans-serif", "colors": {"bg": "#fbf3f5", "paper": "#f3e1e7", "band": "#4a0f24", "bandInk": "#fbecef", "accent": "#b0175f", "accentOnBand": "#e8b4a0", "accentInk": "#ffffff", "ink": "#2a0c17", "muted": "#6d4a56", "line": "#e2c3c9", "halo": "#c98f7a"}}, "cover": "assets/cover.jpg", "portrait": "assets/portrait.jpg", "heroInner": "assets/p3.jpg", "previews": [{"src": "assets/p3.jpg", "page": 3, "caption": "Introduction: Something Has a Grip on You"}, {"src": "assets/p5.jpg", "page": 5, "caption": "Understanding the Power of the Python"}, {"src": "assets/p11.jpg", "page": 11, "caption": "Chapter 3: Losing Sleep Over the Wrong Things"}, {"src": "assets/p17.jpg", "page": 17, "caption": "Chapter 6: Breaking the Grip"}, {"src": "assets/p19.jpg", "page": 19, "caption": "The Breaking the Grip examination: 18 statements"}, {"src": "assets/p22.jpg", "page": 22, "caption": "Make Room for the Word: the Seven-Day Plan"}, {"src": "assets/p24.jpg", "page": 24, "caption": "Keep Giving the Word Room"}]};
+var OFFER = {"slug": "choked", "title": "CHOKED", "subtitle": "When Everything Else Is Growing Except the Word", "titleKeep": "CHOKED", "kicker": "Free interactive book", "hook": "When Everything Else Is Growing Except the Word. You hear it, you receive it, you even love it, yet something keeps it from bearing fruit. Mark 4:19 names six coils that wrap around the Word: social media, outside voices, money, materialism, distractions and the cares of this world. This free 25-page interactive book shows you which ones are tightening, and how to break the grip.", "benefits": ["Six coils from Mark 4:19, each with its biblical correction from the King James Version", "Breaking the Grip: 18 honest statements and an animated serpent that tightens and loosens with your answers", "Private by design: your answers are scored on your own device and never sent"], "cta": "Get My Free Copy of CHOKED", "cta1Href": "#test", "cta1Text": "Discover What's Choking Your Growth", "cta2": {"text": "Get the Free Book", "href": "#get"}, "pages": 25, "meta": [["25", "pages"], ["6", "coils"], ["18", "statements"], ["KJV", "Scripture"]], "stats": [["6", "coils from Mark 4:19"], ["18", "statements"], ["Instant", "animated serpent"], ["7", "day action plan"]], "message": {"title": "When Everything Else Is Growing Except the Word.", "text": "The Word was received. It was not rejected. It was crowded. Like a python, the cares of this world do not strike once; they tighten a little more every time you exhale. This book is not here to condemn you. It is here to help you name the coils, give the Word room and let what God planted grow."}, "assessment": {"img": "assets/viz.png", "imgAlt": "The Breaking the Grip serpent, tightening around the coils with the highest scores", "kicker": "Breaking the Grip", "title": "Discover What's Choking Your Growth.", "lede": "Answer 18 honest statements and watch the serpent respond. Each of the six coils tightens to your score, and your highest-scoring influences are revealed right away, free, with no registration. Choose a commitment and watch that coil loosen.", "chips": ["Social Media", "Outside Voices", "Money", "Materialism", "Distractions", "Cares of This World"], "cta": "Discover What's Choking Your Growth", "url": "https://myironpen.com/tools/choked/", "note": "Private by design: your answers are scored on your device only. Nothing is sent, saved or shared. No account or email needed.", "authorParam": {"godsprisoner": "sedrick", "angela": "angela"}}, "howKicker": "How it works", "howTitle": "Name the coil. Give the Word room. Watch it grow.", "steps": [["Take the examination", "18 statements across the six coils of Mark 4:19, about 4 minutes."], ["See the grip", "The serpent tightens to your score and your highest-scoring influences are shown instantly."], ["Break the grip", "Register to unlock the biblical corrections, your commitments, the Seven-Day Plan and a private report. The book arrives by email."]], "readerNote": "The book works on any phone or computer, and the free Breaking the Grip examination scores everything for you privately.", "previewNote": "Actual pages from the book, shown as images. The complete book is delivered privately by email after registration.", "previewPages": [[3, "Introduction: Something Has a Grip on You"], [5, "Understanding the Power of the Python"], [11, "Chapter 3: Losing Sleep Over the Wrong Things"], [17, "Chapter 6: Breaking the Grip"], [19, "The Breaking the Grip examination: 18 statements"], [22, "Make Room for the Word: the Seven-Day Plan"], [24, "Keep Giving the Word Room"]], "heroInnerPage": 3, "tocTitle": "Inside the book", "tocLede": "25 pages. Six coils. One honest examination.", "contents": [["Introduction", "Something has a grip on you"], ["The Python", "Understanding the power of the python and the four levels"], ["Chapters 1 to 6", "You received it, the silent strangler, losing sleep, successful but suffocating, your own desires, breaking the grip"], ["Breaking the Grip", "18 statements, your level and your highest-scoring influences"], ["Make Room for the Word", "A seven-day action plan"]], "verse": {"text": "And the cares of this world, and the deceitfulness of riches, and the lusts of other things entering in, choke the word, and it becometh unfruitful.", "ref": "Mark 4:19 · KJV"}, "club": {"logo": "assets/ironpen-mark.png", "kicker": "My Iron Pen Study Club", "title": "You do not have to study alone", "text": "Study, write, develop and sharpen one another. Join a community of believers committed to authentic transformation through the Word of God.", "verse": "“Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.” Proverbs 27:17 (KJV)", "cta": "Join My Iron Pen Study Club", "url": "https://angeladavislive.com/study-club"}, "mission": {"title": "Our shared mission", "text": "Together, Apostles Sedrick and Angela Davis founded their ministry in 2012 with a passion for developing spiritually disciplined believers. Their mission extends beyond traditional church attendance. They are committed to equipping soldiers of God with the biblical knowledge, understanding and practical disciplines necessary to navigate and master life through His Word."}, "finalTitle": "When Everything Else Is Growing Except the Word.", "finalLede": "Discover what's choking your growth for free, then get the full interactive book by email and keep growing with My Iron Pen Study Club.", "shared": ["ironpen-mark.png", "nfc-vol1.jpg"], "extraAssets": ["viz.png"], "publisher": "Iron Pen Publishing", "endpoint": "https://n8n.srv1325780.hstgr.cloud/webhook/ironpen-chk-optin", "released": false, "bioApproved": true, "book": "choked", "theme": "chk-angela", "assetDir": "chk-ad", "author": "angela", "authorName": "Apostle Angela Davis", "monogram": "AD", "edition": "Angela Davis Edition", "brand": "Apostle Angela Davis", "bio": "Apostle Angela Davis is a devoted wife, mother, author and passionate student of God’s Word. With a fervent prayer life and a deep commitment to intimacy with God, she desires to inspire believers to pursue Him beyond traditional Christianity. Through her writings and teachings, she equips others to develop authentic faith, spiritual discipline and a meaningful relationship with the Lord.", "kitTag": "chk-angela", "sender": "members@angeladavislive.com", "series": {"kicker": "Keep growing", "title": "Go deeper after CHOKED", "lede": "My Iron Pen Study Club is the best place to keep growing. You can also choose individual Bible studies and paperbacks.", "cta": "Explore", "items": [{"img": "assets/p22.jpg", "label": "Digital · Instant access", "title": "Individual Bible Studies", "subtitle": "Interactive studies you can start today", "url": "https://cj52jm-ie.myshopify.com/collections/digital-studies?ref=angela-davis"}, {"img": "assets/nfc-vol1.jpg", "label": "Paperback", "title": "Books by Sedrick and Angela Davis", "subtitle": "Paperbacks from Iron Pen Publishing", "url": "https://cj52jm-ie.myshopify.com/collections/books?ref=angela-davis"}]}, "id": "chk-angela", "tokens": {"fontsUrl": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;600&display=swap", "fontTitle": "'Barlow Condensed', Oswald, Impact, sans-serif", "fontBody": "Inter, system-ui, sans-serif", "colors": {"bg": "#fbf3f5", "paper": "#f3e1e7", "band": "#4a0f24", "bandInk": "#fbecef", "accent": "#b0175f", "accentOnBand": "#e8b4a0", "accentInk": "#ffffff", "ink": "#2a0c17", "muted": "#6d4a56", "line": "#e2c3c9", "halo": "#c98f7a"}}, "cover": "assets/cover.jpg", "portrait": "assets/portrait.jpg", "heroInner": "assets/p3.jpg", "previews": [{"src": "assets/p3.jpg", "page": 3, "caption": "Introduction: Something Has a Grip on You"}, {"src": "assets/p5.jpg", "page": 5, "caption": "Understanding the Power of the Python"}, {"src": "assets/p11.jpg", "page": 11, "caption": "Chapter 3: Losing Sleep Over the Wrong Things"}, {"src": "assets/p17.jpg", "page": 17, "caption": "Chapter 6: Breaking the Grip"}, {"src": "assets/p19.jpg", "page": 19, "caption": "The Breaking the Grip examination: 18 statements"}, {"src": "assets/p22.jpg", "page": 22, "caption": "Make Room for the Word: the Seven-Day Plan"}, {"src": "assets/p24.jpg", "page": 24, "caption": "Keep Giving the Word Room"}]};
 var TRACKING = { onSubmit: function (e) { if (window.fbq) fbq('track', 'Lead', { content_name: e.booklet, content_category: e.author }); } };
 {
-  const O = OFFER, $ = id => document.getElementById(id), T = O.tokens, root = document.documentElement.style;
+  const O = OFFER, __n = document.createElement('div'), $ = id => document.getElementById(id) || (__n.style || (__n.style={}), __n), T = O.tokens, root = document.documentElement.style;
   Object.keys(T.colors).forEach(k => root.setProperty('--' + k, T.colors[k]));
   root.setProperty('--fT', T.fontTitle); root.setProperty('--fB', T.fontBody); $('fonts').href = T.fontsUrl;
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -249,7 +156,7 @@ var TRACKING = { onSubmit: function (e) { if (window.fbq) fbq('track', 'Lead', {
   $('verse').textContent = '“' + O.verse.text + '”'; $('verseRef').textContent = O.verse.ref;
   $('mono').textContent = O.monogram; if (O.portrait) { $('photo').src = O.portrait; $('photo').alt = O.authorName; $('photo').hidden = false; $('mono').hidden = true; } $('authorName').textContent = O.authorName; $('bio').textContent = O.bio; $('bioFlag').hidden = O.bioApproved;
   $('finalTitle').textContent = O.finalTitle; $('finalLede').textContent = O.finalLede;
-  $('c1').textContent = 'Email me this free e-book (required to receive it).';
+  $('c1').textContent = O.c1Text || 'Email me this free e-book (required to receive it).';
   $('c2').textContent = 'Also send me future teaching and updates from ' + O.authorName + '. Optional. Unsubscribe anytime.';
   $('privacy').textContent = 'Privacy: your email is used to deliver this e-book and, only if you tick the second box, for updates from ' + O.authorName + '. Each author keeps a separate list. We never sell or share your information. To be removed, use the unsubscribe link in any email from us.';
   $('foot').textContent = '© ' + new Date().getFullYear() + ' ' + O.publisher + ' · ' + O.title + ', ' + O.edition;
@@ -264,7 +171,8 @@ var TRACKING = { onSubmit: function (e) { if (window.fbq) fbq('track', 'Lead', {
     $('testLede').textContent = A.lede; $('testChips').innerHTML = A.chips.map(c => '<span>' + esc(c) + '</span>').join('');
     $('testCta').textContent = A.cta; $('testCta').href = A.url + (A.authorParam ? '?author=' + A.authorParam[O.author] : ''); 
     if (A.bottles) { $('testChips').hidden = true; $('cabRow').innerHTML = A.bottles.map((b, i) => '<figure style="--d:' + (i * 0.14) + 's"><img src="' + esc(b.img) + '" alt="' + esc(b.name) + ' bottle" loading="lazy"><figcaption>' + esc(b.name) + '</figcaption></figure>').join(''); $('cab').hidden = false; $('cabCta').href = $('testCta').href; $('cabCta').textContent = A.cta; $('cabTitle').textContent = A.title; }
-    $('testNote').textContent = A.note; $('test').hidden = false; }
+    $('testNote').textContent = A.note; $('test').hidden = false;
+    if (A.live === false) { const c = $('testCta'); c.removeAttribute('href'); c.setAttribute('aria-disabled', 'true'); c.style.opacity = '.55'; c.style.cursor = 'default'; c.textContent = A.ctaPending || 'Available soon'; } }
   if (O.series) { const S = O.series; $('seriesKicker').textContent = S.kicker; $('seriesTitle').textContent = S.title; $('seriesLede').textContent = S.lede;
     $('vols').innerHTML = S.items.map(v => '<div class="vol"><img src="' + esc(v.img) + '" alt="' + esc(v.title) + ' cover"><small>' + esc(v.label) + '</small><h3>' + esc(v.title) + '</h3><p>' + esc(v.subtitle) + '</p><a class="btn" href="' + esc(v.url) + '">' + esc(S.cta) + '</a></div>').join('');
     $('series').hidden = false; }
@@ -274,11 +182,11 @@ var TRACKING = { onSubmit: function (e) { if (window.fbq) fbq('track', 'Lead', {
   const btn = $('btn'); btn.textContent = O.released ? O.cta : 'Registration opens soon'; btn.disabled = !O.released;
   if (!O.released) $('msg').textContent = 'Preview only. Registration is closed until release is authorized.';
   // Look-inside rail: buttons, arrow keys, zoom
-  const rail = $('rail'), step = d => rail.scrollBy({ left: d * (rail.querySelector('.card').offsetWidth + 22), behavior: 'smooth' });
+  const rail = $('rail'), step = d => { const c = rail.querySelector && rail.querySelector('.card'); if (c) rail.scrollBy({ left: d * (c.offsetWidth + 22), behavior: 'smooth' }); };
   $('prev').onclick = () => step(-1); $('next').onclick = () => step(1);
-  rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+  rail.addEventListener && rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
   const dlg = $('zoom');
-  rail.addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (!b) return; const p = O.previews[b.dataset.i]; $('zoomImg').src = p.src; $('zoomImg').alt = p.caption; if (dlg.showModal) dlg.showModal(); });
+  rail.addEventListener && rail.addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (!b) return; const p = O.previews[b.dataset.i]; $('zoomImg').src = p.src; $('zoomImg').alt = p.caption; if (dlg.showModal) dlg.showModal(); });
   $('zoomClose').onclick = () => dlg.close(); dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
   // Registration: same payload and endpoint as the live booklet page (n8n -> Kit -> tokenized delivery). No new CRM.
   const utm = {}; new URLSearchParams(location.search).forEach((v, k) => { if (/^utm_/.test(k)) utm[k] = v.slice(0, 100); });
@@ -291,10 +199,16 @@ var TRACKING = { onSubmit: function (e) { if (window.fbq) fbq('track', 'Lead', {
     btn.disabled = true; m.textContent = 'Sending...';
     fetch(O.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
       .then(r => r.json().then(j => { if (!r.ok || !j.ok) throw 0; TRACKING.onSubmit({ booklet: d.booklet, author: d.author }); }))
-      .then(() => { m.textContent = "Your free e-book is on its way! Check your inbox. If you don't see it, check your Promotions, Spam or Junk folder." + (O.sender ? ' It comes from ' + O.sender + '.' : ''); f.reset(); })
+      .then(() => { m.textContent = (O.successLead || "Your free e-book is on its way!") + " Check your inbox. If you don't see it, check your Promotions, Spam or Junk folder." + (O.sender ? ' It comes from ' + O.sender + '.' : ''); f.reset(); })
       .catch(() => { btn.disabled = false; m.textContent = 'Something went wrong. Please try again.'; });
   });
 }
 </script>
-</body>
-</html>
+<script>
+{const O=OFFER,$=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tk='<svg width="24" height="24" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--accent)"/><path d="M5.5 10.5l3 3 6-6.5" stroke="var(--accentInk)" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>';
+$('bg').style.backgroundImage='url("'+O.cover+'")';
+$('rows').innerHTML=O.benefits.map(b=>'<div class="row">'+tk+'<span>'+e(b)+'</span></div>').join('');
+$('cols').innerHTML=O.steps.map((s,i)=>'<div class="col"><div class="ic">'+(i+1)+'</div><h3>'+e(s[0])+'</h3><p>'+e(s[1])+'</p></div>').join('');}
+</script>
+</body></html>
