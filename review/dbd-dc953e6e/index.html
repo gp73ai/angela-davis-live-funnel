@@ -27,7 +27,7 @@ img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .wrap{width:min(1240px,100% - 2*max(5vw,20px));margin-inline:auto}
 h1,h2,h3{font-family:var(--fH);font-weight:600;line-height:1.05;color:var(--wine-d)}
-.kick{font:600 12.5px/1.4 var(--fC);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-d)}
+.kick{font:600 12.5px/1.4 var(--fC);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-d);text-wrap:balance}
 .gold{background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
 em.w{font-style:italic;color:var(--wine)}
 .pad{padding:clamp(80px,11vw,140px) 0}
@@ -142,7 +142,7 @@ em.w{font-style:italic;color:var(--wine)}
 .look .viewer{position:relative;margin:clamp(34px,4vw,52px) auto 0;max-width:1000px}
 .look .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;border-radius:14px;background:#fffdf9;border:1px solid var(--line);box-shadow:var(--shadow)}
 .look .track::-webkit-scrollbar{display:none}
-.look .slide{flex:0 0 100%;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(22px,3.4vw,44px) clamp(14px,5vw,70px) 22px;margin:0}
+.look .slide{flex:0 0 100%;min-width:0;box-sizing:border-box;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(22px,3.4vw,44px) clamp(14px,5vw,70px) 22px;margin:0}
 .look .slide img{width:auto;max-width:100%;max-height:min(620px,70vh);border-radius:3px;box-shadow:0 22px 44px -24px rgba(74,13,32,.45),0 0 0 1px rgba(74,13,32,.06);user-select:none;-webkit-user-drag:none}
 .look .slide figcaption{margin-top:18px;text-align:center;font:500 12px/1.5 var(--fB);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d)}
 .look .slide figcaption span{display:block;margin-top:4px;font:italic 500 18px/1.4 var(--fH);letter-spacing:0;text-transform:none;color:var(--muted)}
@@ -154,9 +154,20 @@ em.w{font-style:italic;color:var(--wine)}
 .look .dots button{width:10px;height:10px;border-radius:50%;border:1px solid var(--gold-d);background:transparent;padding:0;cursor:pointer}
 .look .dots button[aria-current=true]{background:var(--gold-d)}
 .look .note{margin-top:14px;font-size:14px;color:var(--muted);text-align:center}
+.look .slide img[data-zoom]{cursor:zoom-in}
+.look .zoom-btn{margin-top:12px;border:1px solid var(--line);background:#fffdf9;color:var(--wine);border-radius:999px;padding:7px 16px;font:500 12px/1 var(--fB);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.lightbox{padding:0;border:0;width:100vw;height:100vh;max-width:100vw;max-height:100vh;background:rgba(43,26,30,.94)}
+.lightbox::backdrop{background:rgba(43,26,30,.9)}
+.lightbox .lb-bar{position:sticky;top:0;display:flex;justify-content:space-between;gap:10px;padding:12px 14px;z-index:2}
+.lightbox .lb-bar button{border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.08);color:#fff;border-radius:999px;padding:10px 18px;font:500 14px/1 var(--fB);cursor:pointer}
+.lightbox .lb-scroll{height:calc(100vh - 66px);overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom;text-align:center}
+.lightbox img{width:min(100%,1100px);height:auto;display:inline-block;background:#fff}
+.lightbox.zoomed img{width:200%;max-width:none}
+@media (min-width:900px){.lightbox.zoomed img{width:150%}}
+.bal span{display:block;text-wrap:balance;margin:0 auto;max-width:34ch}
 .look .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
 .nw{white-space:nowrap}
-@media (max-width:760px){.look .arw{width:44px;height:44px;font-size:22px;top:auto;bottom:-17px;transform:none}.look .prev{left:calc(50% - 118px)}.look .next{right:calc(50% - 118px)}.look .dots{margin-top:30px}.look .note{margin-top:30px}.look .slide{padding:18px 10px 16px}.look .slide img{max-height:62vh}}
+@media (max-width:760px){.look .arw{width:44px;height:44px;font-size:22px;top:auto;bottom:-17px;transform:none}.look .prev{left:4px}.look .next{right:4px}.look .dots{margin-top:30px;gap:7px}.look .dots button{width:9px;height:9px}.look .note{margin-top:30px}.look .slide{padding:14px 6px 16px}.look .slide img{max-height:none;width:100%}}
 /* 06 TEASER */
 .teaser{background:linear-gradient(180deg,#fbf3e8,#f6ead9)}
 .teaser .box{background:#fffdf9;border:1px solid var(--line);border-radius:14px;padding:clamp(36px,5vw,64px);box-shadow:var(--shadow);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,70px);align-items:center}
@@ -274,7 +285,7 @@ footer a{color:var(--gold-l);text-decoration:none}
 </style>
 </head>
 <body>
-<div class="review" role="note"><b>PRIVATE REVIEW BUILD</b> · Not public, not indexed. Checkout and free-preview sign-up are switched off until Chief releases them; prices shown are proposals. Dashed outlines mark items that stay hidden until Chief approves or Iron Pen Opus verifies them.</div>
+<div class="review" role="note"><b>PRIVATE REVIEW BUILD</b> · Not public, not indexed. Checkout and free-preview sign-up are switched off until Chief releases them. Prices approved by Chief. Dashed outlines mark items that stay hidden until Chief approves or Iron Pen Opus verifies them.</div>
 
 <header class="top">
   <div class="wrap">
@@ -332,7 +343,7 @@ footer a{color:var(--gold-l);text-decoration:none}
       <img class="ringimg" src="assets/dbd-ring.webp" width="250" height="230" alt="" loading="lazy">
       <p class="kick">The question at the heart of the book</p>
       <h2>Is the diamond <span class="gold">worth the price?</span></h2>
-      <p class="lede" style="margin-top:18px">A ring can be bought in an afternoon. A destiny is not something you get to buy back.</p>
+      <p class="lede bal" style="margin-top:18px"><span>A ring can be bought in an afternoon.</span> <span>A destiny is not something you get to buy&nbsp;back.</span></p>
     </div>
     <div class="truths">
       <div class="truth"><small>DESIRE OR DESPERATION</small><h3>Desiring marriage is not the same as being desperate for it.</h3><p>Singleness is not rejection, and being alone does not make you incomplete.</p></div>
@@ -464,21 +475,26 @@ footer a{color:var(--gold-l);text-decoration:none}
     <div class="center">
       <p class="kick">Preview the book</p>
       <h2 id="look-h">Look Inside <em class="w">Destiny Before Diamonds</em></h2>
-      <p class="lede">Take a quick look inside Apostle <span class="nw">Angela Davis's</span> book and preview selected pages from the teaching and interactive experience.</p>
+      <p class="lede">Step inside Apostle <span class="nw">Angela Davis's</span> book: illustrated chapter openings, teaching pages, Destiny Checks and the interactive activities you'll complete.</p>
     </div>
     <div class="viewer" data-look>
-      <div class="track" tabindex="0" aria-roledescription="carousel" aria-label="Selected pages from Destiny Before Diamonds">
-        <figure class="slide" aria-roledescription="slide" aria-label="1 of 5"><img src="assets/dbd-cover.webp" width="700" height="990" alt="Front cover of Destiny Before Diamonds by Apostle Angela Davis" loading="lazy" draggable="false"><figcaption>Front cover<span>Don't sacrifice your destiny just to say “I do.”</span></figcaption></figure>
-        <figure class="slide" aria-roledescription="slide" aria-label="2 of 5"><img src="assets/look-how-to-use.webp" width="840" height="1260" alt="Sample page: How to Use This Book. Read, reflect, test, apply." loading="lazy" draggable="false"><figcaption>How to use this book<span>Read. Reflect. Test. Apply.</span></figcaption></figure>
-        <figure class="slide" aria-roledescription="slide" aria-label="3 of 5"><img src="assets/look-ch1-spread.webp" width="1600" height="1196" alt="Sample spread: two teaching pages from Chapter 1, Desperate to Be Chosen" loading="lazy" draggable="false"><figcaption>Chapter 1 teaching<span>Desperate to Be Chosen</span></figcaption></figure>
-        <figure class="slide" aria-roledescription="slide" aria-label="4 of 5"><img src="assets/look-destiny-check.webp" width="840" height="1260" alt="Sample page: the Chapter 1 Destiny Check with questions and a reflection prompt" loading="lazy" draggable="false"><figcaption>Destiny Check worksheet<span>Questions and reflection at the end of every chapter</span></figcaption></figure>
-        <figure class="slide" aria-roledescription="slide" aria-label="5 of 5"><img src="assets/look-which-d.webp" width="840" height="1260" alt="Sample page: Which D Is Deciding? self-rating exercise" loading="lazy" draggable="false"><figcaption>Interactive reflection<span>Which D Is Deciding? Rate yourself honestly</span></figcaption></figure>
+      <div class="track" tabindex="0" aria-roledescription="carousel" aria-label="Selected pages and artwork from Destiny Before Diamonds">
+        <figure class="slide" aria-roledescription="slide" aria-label="1 of 10"><img src="assets/dbd-cover.webp" width="700" height="990" alt="Front cover of Destiny Before Diamonds by Apostle Angela Davis" loading="eager" draggable="false"><figcaption>Front cover<span>Don’t sacrifice your destiny just to say “I do.”</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="2 of 10"><img src="assets/look-art-il02.webp" width="1200" height="552" alt="Illustration: a woman lifted in two great hands of light in a sunlit garden" loading="lazy" draggable="false" data-zoom="assets/look-art-il02-lg.webp"><button class="zoom-btn" type="button" data-zoom-src="assets/look-art-il02-lg.webp" aria-label="Enlarge: Chapter 1 artwork">Tap to enlarge</button><figcaption>Chapter 1 artwork<span>Before Adam, there was God</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="3 of 10"><img src="assets/look-ch1-opener.webp" width="840" height="1260" alt="Chapter 1 opening page, Desperate to Be Chosen, with its illustration" loading="lazy" draggable="false" data-zoom="assets/look-ch1-opener-lg.webp"><button class="zoom-btn" type="button" data-zoom-src="assets/look-ch1-opener-lg.webp" aria-label="Enlarge: Illustrated chapter opening">Tap to enlarge</button><figcaption>Illustrated chapter opening<span>Chapter 1 · Desperate to Be Chosen</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="4 of 10"><img src="assets/look-ch1-spread.webp" width="1600" height="1197" alt="Sample spread: two teaching pages from Chapter 1, Desperate to Be Chosen" loading="lazy" draggable="false" data-zoom="assets/look-ch1-spread-lg.webp"><button class="zoom-btn" type="button" data-zoom-src="assets/look-ch1-spread-lg.webp" aria-label="Enlarge: Chapter 1 teaching">Tap to enlarge</button><figcaption>Chapter 1 teaching<span>Desperate to Be Chosen</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="5 of 10"><img src="assets/look-destiny-check.webp" width="840" height="1260" alt="Sample page: the Chapter 1 Destiny Check with questions and a reflection prompt" loading="lazy" draggable="false" data-zoom="assets/look-destiny-check-lg.webp"><button class="zoom-btn" type="button" data-zoom-src="assets/look-destiny-check-lg.webp" aria-label="Enlarge: Destiny Check">Tap to enlarge</button><figcaption>Destiny Check<span>Questions and reflection at the end of every chapter</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="6 of 10"><img src="assets/look-art-il06.webp" width="1200" height="675" alt="Illustration: a woman at a desk weighing a red flag, a ring box and a Bible marked Destiny" loading="lazy" draggable="false" data-zoom="assets/look-art-il06-lg.webp"><button class="zoom-btn" type="button" data-zoom-src="assets/look-art-il06-lg.webp" aria-label="Enlarge: Chapter 3 artwork">Tap to enlarge</button><figcaption>Chapter 3 artwork<span>Is it a red flag or pink paint?</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="7 of 10"><img src="assets/look-ch3-opener.webp" width="840" height="1260" alt="Chapter 3 opening page, RED FLAGS, with its illustration" loading="lazy" draggable="false" data-zoom="assets/look-ch3-opener-lg.webp"><button class="zoom-btn" type="button" data-zoom-src="assets/look-ch3-opener-lg.webp" aria-label="Enlarge: Illustrated chapter opening">Tap to enlarge</button><figcaption>Illustrated chapter opening<span>Chapter 3 · Red Flags</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="8 of 10"><img src="assets/look-red-flag.webp" width="840" height="1260" alt="Interactive activity: Red Flag or Pink Paint? Sort each situation" loading="lazy" draggable="false" data-zoom="assets/look-red-flag-lg.webp"><button class="zoom-btn" type="button" data-zoom-src="assets/look-red-flag-lg.webp" aria-label="Enlarge: Interactive activity">Tap to enlarge</button><figcaption>Interactive activity<span>Red Flag or Pink Paint? Sort each situation</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="9 of 10"><img src="assets/look-which-d.webp" width="840" height="1260" alt="Interactive activity: Which D Is Deciding? self-rating exercise" loading="lazy" draggable="false" data-zoom="assets/look-which-d-lg.webp"><button class="zoom-btn" type="button" data-zoom-src="assets/look-which-d-lg.webp" aria-label="Enlarge: Interactive self-assessment">Tap to enlarge</button><figcaption>Interactive self-assessment<span>Which D Is Deciding? Rate yourself honestly</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="10 of 10"><img src="assets/look-do-i.webp" width="840" height="1260" alt="Interactive activity: the Do I? Conversation Checklist" loading="lazy" draggable="false" data-zoom="assets/look-do-i-lg.webp"><button class="zoom-btn" type="button" data-zoom-src="assets/look-do-i-lg.webp" aria-label="Enlarge: Interactive checklist">Tap to enlarge</button><figcaption>Interactive checklist<span>Do I? Conversations to have before you say “I do”</span></figcaption></figure>
       </div>
       <button class="arw prev" type="button" aria-label="Previous page" hidden>&#8249;</button>
       <button class="arw next" type="button" aria-label="Next page" hidden>&#8250;</button>
       <div class="dots" role="group" aria-label="Choose a page" hidden></div>
     </div>
-    <p class="note">A few selected pages. The full book includes twelve chapters, a Destiny Check after every chapter and a final assessment.</p>
+    <p class="note">Tap any page to enlarge it. A few selected pages. The full book includes twelve chapters, a Destiny Check after every chapter and a final assessment.</p>
     <div class="ctas"><a class="btn btn-gold" href="#teaser">Try the Free Sample</a><a class="btn btn-line" href="#choose">Get Your Copy</a></div>
   </div>
 </section>
@@ -503,7 +519,7 @@ footer a{color:var(--gold-l);text-decoration:none}
           <li>Printed on demand and shipped to your door. Shipping is calculated at checkout</li>
         </ul>
         <p class="pr" data-price="paperback">$13.99</p>
-        <p class="tbd review-only">Proposed price, pending Chief's approval · plus shipping</p>
+        <p class="tbd">Plus applicable tax and shipping</p>
         <a class="btn btn-wine" href="#choose" data-edition="paperback">Order paperback</a>
       </article>
       <article class="card dig">
@@ -518,7 +534,7 @@ footer a{color:var(--gold-l);text-decoration:none}
           <li>Clickable contents and chapter links</li>
         </ul>
         <p class="pr" data-price="interactive">$9.99</p>
-        <p class="tbd review-only">Proposed price, pending Chief's approval</p>
+        <p class="tbd">Plus applicable tax</p>
         <a class="btn btn-gold" href="#choose" data-edition="interactive">Purchase &amp; download</a>
       </article>
     </div>
@@ -533,7 +549,7 @@ footer a{color:var(--gold-l);text-decoration:none}
         </tbody>
       </table>
     </div>
-    <div class="bundle"><div><span class="rtag review-only">Proposed bundle, pending Chief's approval</span><h3>Paperback + Interactive Edition</h3><p>Read the printed book and keep the digital edition on your phone. The PDF arrives right after payment; the paperback ships when printed.</p></div><div class="bb"><p class="pr" data-price="bundle">$19.99</p><a class="btn btn-wine" href="#choose" data-edition="bundle">Get both</a></div></div>
+    <div class="bundle"><div><p class="tag">COMPLETE BUNDLE</p><h3>Paperback + Interactive Edition</h3><p>Read the printed book and keep the digital edition on your phone. The PDF arrives right after payment; the paperback ships when printed. Plus applicable tax and shipping.</p></div><div class="bb"><p class="pr" data-price="bundle">$19.99</p><a class="btn btn-wine" href="#choose" data-edition="bundle">Get both</a></div></div>
   </div>
 </section>
 
@@ -568,6 +584,7 @@ footer a{color:var(--gold-l);text-decoration:none}
 </section>
 
 <footer><div class="wrap"><span>© 2026 Iron Pen Publishing. All rights reserved.</span><span><a href="https://angeladavislive.com/author">Angela Davis Live</a> · <a href="https://angeladavislive.com/author/study-vault/">Study Vault</a></span></div></footer>
+<dialog class="lightbox" aria-label="Enlarged page"><div class="lb-bar"><button type="button" class="lb-zoom">Zoom in</button><button type="button" class="lb-close" aria-label="Close">Close ×</button></div><div class="lb-scroll"><img alt=""></div></dialog>
 <script src="assets/look.js" defer></script>
 <script src="assets/dbd-release.js" defer></script>
 </body>
