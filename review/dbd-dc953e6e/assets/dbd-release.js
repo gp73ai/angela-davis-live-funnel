@@ -2,7 +2,7 @@
    One file to change at launch. Nothing below goes live until Chief flips a switch.
    - sales: false  -> buttons explain that checkout opens at release; no cart is created.
    - teaser: false -> the sign-up form shows a review notice; nothing is sent.
-   Prices are PROPOSED for private review and must match Shopify at release.
+   Prices approved by Chief 2026-12-08 and set on the Shopify products (taxes and shipping additional).
    Revised book files are swapped in Shopify / private storage under the same names,
    so this page never needs rebuilding for a new manuscript version. */
 window.DBD = {
@@ -13,6 +13,9 @@ window.DBD = {
     interactive: { variant: '53840614850871', price: '9.99',  label: 'Interactive digital edition' },
     bundle:      { variant: '53840648896823', price: '19.99', label: 'Paperback + Interactive edition' }
   },
+  // Reserved for future Printify merchandise bundles (not active, not rendered). Add entries here as
+  // { variant: '<Shopify variant id>', price: '0.00', label: '...' } and a matching card with data-edition.
+  merch: {},
   teaserEndpoint: 'https://n8n.srv1325780.hstgr.cloud/webhook/ironpen-dbd-teaser-optin'
 };
 
@@ -33,7 +36,7 @@ window.DBD = {
       btn.dataset.gated = 'sales';
       btn.addEventListener('click', function (ev) {
         ev.preventDefault();
-        note(btn, 'Checkout opens when this edition is released (' + e.label + ', $' + e.price + ' proposed).');
+        note(btn, 'Checkout opens when this edition is released (' + e.label + ', $' + e.price + ').');
       });
     }
   });

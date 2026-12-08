@@ -1,0 +1,99 @@
+{
+  "production_version": "v003",
+  "manuscript": "DBD_PREMIUM_INTERACTIVE_CURRENT.pdf",
+  "sha256": "9f38cc8595a7607756fe1a8698cb4b77ed50a5c1cc4443eec96087d2e619e46a",
+  "pages": 132,
+  "checked_at": "2026-12-08T17:01:36",
+  "previews": [
+    {
+      "file": "look-art-il02.webp",
+      "art": "IL-02",
+      "sha256": "c6865d3cffd3882ae0b76ce216a26f25a23c40790f56c9acf63792f98e883eac"
+    },
+    {
+      "file": "look-ch1-opener.webp",
+      "pages": [
+        11
+      ],
+      "art_placed": "IL-02",
+      "sha256": "93afdc22ca513bed2e202eec346654586cbf2f4a4db5b2ff660608c8b0790d65"
+    },
+    {
+      "file": "look-ch1-spread.webp",
+      "pages": [
+        12,
+        13
+      ],
+      "sha256": "9e23d358d08486c301437724d452c9e82fa1481936b86d7d426162749f9e913e"
+    },
+    {
+      "file": "look-destiny-check.webp",
+      "pages": [
+        19
+      ],
+      "sha256": "9c0973f83a9e0125794c4a50f3f4b2cb301526a559c7b2f2c07d28f0edd78d8d"
+    },
+    {
+      "file": "look-art-il06.webp",
+      "art": "IL-06",
+      "sha256": "ddf4a2dc1f8c60d3b373bf368edb3299e1b785e4b07434e9db69c5bbe503e32a"
+    },
+    {
+      "file": "look-ch3-opener.webp",
+      "pages": [
+        31
+      ],
+      "art_placed": "IL-06",
+      "sha256": "13908294469842e10a48cb03b76bed443f60bc88d6ae9f3da3674a66d9ffd086"
+    },
+    {
+      "file": "look-red-flag.webp",
+      "pages": [
+        40
+      ],
+      "sha256": "d9cb18c7bf11a521459c6e8e985add7415adac5df3028521fb410163c7c2eee2"
+    },
+    {
+      "file": "look-which-d.webp",
+      "pages": [
+        29
+      ],
+      "sha256": "a0712f825ff14e33b14473a63b302ca514f027695299e66f7998cd82e8585d5f"
+    },
+    {
+      "file": "look-currency.webp",
+      "pages": [
+        103
+      ],
+      "sha256": "4886f2dff37aa942f7fa3829dc49fecad0c112adc93a4d07aaee2d9f9346533b"
+    },
+    {
+      "file": "look-do-i.webp",
+      "pages": [
+        113
+      ],
+      "sha256": "2f5ee22ee31533ffc8da3fbab8d44ce18d70233abc73f8fa5d9c4842d38a912b"
+    },
+    {
+      "file": "preview-red-flag.webp",
+      "pages": [
+        40
+      ],
+      "sha256": "23af71c3e3a1e24f8bd5ad378afa4f53c9826675aea3dcee77800057d00ed490"
+    },
+    {
+      "file": "preview-do-i.webp",
+      "pages": [
+        113
+      ],
+      "sha256": "e1ba9705c83c93eb5f3fb9f83849e8edb6467005a028ce88c11ddac13ab4b716"
+    },
+    {
+      "file": "preview-final-assessment.webp",
+      "pages": [
+        125
+      ],
+      "sha256": "7e98c259af1fcfd59e8e1f8da4a32d6e0c58d0d5d55c79c51ab5d7f5b6d53c45"
+    }
+  ]
+}
