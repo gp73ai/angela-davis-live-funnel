@@ -136,6 +136,27 @@ em.w{font-style:italic;color:var(--wine)}
 .ex blockquote{font:500 clamp(22px,1.9vw,25px)/1.45 var(--fH);color:var(--ink)}
 .ex cite{display:block;margin-top:16px;font:600 11.5px var(--fC);letter-spacing:.22em;color:var(--gold-d);font-style:normal}
 
+/* LOOK INSIDE */
+.look{background:linear-gradient(180deg,var(--cream),var(--champ))}
+.look h2{font-size:clamp(38px,4.2vw,58px);margin:14px 0 16px}
+.look .viewer{position:relative;margin:clamp(34px,4vw,52px) auto 0;max-width:1000px}
+.look .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;border-radius:14px;background:#fffdf9;border:1px solid var(--line);box-shadow:var(--shadow)}
+.look .track::-webkit-scrollbar{display:none}
+.look .slide{flex:0 0 100%;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(22px,3.4vw,44px) clamp(14px,5vw,70px) 22px;margin:0}
+.look .slide img{width:auto;max-width:100%;max-height:min(620px,70vh);border-radius:3px;box-shadow:0 22px 44px -24px rgba(74,13,32,.45),0 0 0 1px rgba(74,13,32,.06);user-select:none;-webkit-user-drag:none}
+.look .slide figcaption{margin-top:18px;text-align:center;font:500 12px/1.5 var(--fB);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d)}
+.look .slide figcaption span{display:block;margin-top:4px;font:italic 500 18px/1.4 var(--fH);letter-spacing:0;text-transform:none;color:var(--muted)}
+.look .arw{position:absolute;top:45%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:#fffdf9;color:var(--wine);font:400 26px/1 var(--fH);cursor:pointer;box-shadow:0 12px 26px -14px rgba(74,13,32,.5);display:grid;place-items:center;z-index:2}
+.look .arw:hover{background:var(--wine);color:#fff}
+.look .arw[disabled]{opacity:.35;cursor:default;background:#fffdf9;color:var(--wine)}
+.look .prev{left:-26px}.look .next{right:-26px}
+.look .dots{display:flex;justify-content:center;gap:10px;margin-top:22px}
+.look .dots button{width:10px;height:10px;border-radius:50%;border:1px solid var(--gold-d);background:transparent;padding:0;cursor:pointer}
+.look .dots button[aria-current=true]{background:var(--gold-d)}
+.look .note{margin-top:14px;font-size:14px;color:var(--muted);text-align:center}
+.look .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.nw{white-space:nowrap}
+@media (max-width:760px){.look .arw{width:44px;height:44px;font-size:22px;top:auto;bottom:-17px;transform:none}.look .prev{left:calc(50% - 118px)}.look .next{right:calc(50% - 118px)}.look .dots{margin-top:30px}.look .note{margin-top:30px}.look .slide{padding:18px 10px 16px}.look .slide img{max-height:62vh}}
 /* 06 TEASER */
 .teaser{background:linear-gradient(180deg,#fbf3e8,#f6ead9)}
 .teaser .box{background:#fffdf9;border:1px solid var(--line);border-radius:14px;padding:clamp(36px,5vw,64px);box-shadow:var(--shadow);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,70px);align-items:center}
@@ -259,13 +280,13 @@ footer a{color:var(--gold-l);text-decoration:none}
 <section class="hero" id="top">
   <div class="wrap grid">
     <div>
-      <p class="kick">The new book from Apostle Angela Davis</p>
+      <p class="kick">The new book from Apostle <span class="nw">Angela Davis</span></p>
       <h1>You are somebody <em class="w">before</em> you become somebody's wife.</h1>
       <p class="say">Before you say “I do,” make sure you understand what you're agreeing to.</p>
-      <p class="lead"><i>Destiny Before Diamonds</i> is Apostle Angela Davis's bold, honest conversation with women about love, loneliness, relationships, discernment and protecting their God-given purpose.</p>
+      <p class="lead"><i>Destiny Before Diamonds</i> is Apostle <span class="nw">Angela Davis</span>'s bold, honest conversation with women about love, loneliness, relationships, discernment and protecting their God-given purpose.</p>
       <div class="ctas"><a class="btn btn-gold" href="#choose">Get your copy</a><a class="btn btn-line" href="#inside">Explore what's inside</a></div>
       <div class="formats"><span><i class="dia"></i>Premium paperback</span><span><i class="dia"></i>Interactive digital edition</span></div>
-      <div class="byline"><b>APOSTLE ANGELA DAVIS</b><span>Author · Speaker · Founder of InfluencHer Women's Conference</span></div>
+      <div class="byline"><b>APOSTLE <span class="nw">ANGELA DAVIS</span></b><span>Author · Speaker · Founder of InfluencHer Women's Conference</span></div>
     </div>
     <div class="hero-art">
       <div class="photo"><img src="assets/angela-emerald.webp" width="1100" height="1366" alt="Apostle Angela Davis in an emerald executive suit with gold accessories"></div>
@@ -325,7 +346,7 @@ footer a{color:var(--gold-l);text-decoration:none}
       <p class="big">“I wrote this book because I wanted to share some of my experiences and the wisdom the Lord began developing in me as a young woman.”</p>
       <p>I met my husband in 1996, while I was a senior in high school. Looking back, I realize that God was teaching me how to approach marriage long before I understood the significance of the decisions I was making.</p>
       <p>I'm not here to discourage you from wanting a husband. I'm here to encourage you to become a woman who understands her worth, recognizes her purpose and refuses to negotiate her destiny.</p>
-      <p class="sig">Apostle Angela Davis<small>FROM THE INTRODUCTION</small></p>
+      <p class="sig">Apostle <span class="nw">Angela Davis</span><small>FROM THE INTRODUCTION</small></p>
     </div>
   </div>
 </section>
@@ -419,12 +440,36 @@ footer a{color:var(--gold-l);text-decoration:none}
     <div class="frame"><img src="assets/angela-cream.webp" width="1000" height="1241" alt="Apostle Angela Davis in a cream executive blazer" loading="lazy"></div>
     <div>
       <p class="kick">Meet the author</p>
-      <h2>Apostle Angela Davis</h2>
-      <p>Apostle Angela Davis is an author, speaker and the founder and host of the InfluencHer Women's Conference. Through Angela Davis Live she helps women understand the Word for themselves and grow with purpose, depth and clarity.</p>
+      <h2>Apostle <span class="nw">Angela Davis</span></h2>
+      <p>Apostle <span class="nw">Angela Davis</span> is an author, speaker and the founder and host of the InfluencHer Women's Conference. Through Angela Davis Live she helps women understand the Word for themselves and grow with purpose, depth and clarity.</p>
       <p>She teaches with real-life insight, biblical truth and practical wisdom, equipping women to make wiser decisions, strengthen their relationships and walk boldly in the destiny God has for their lives.</p>
       <div class="roles"><span>Author, Iron Pen Publishing</span><span>Founder, InfluencHer Women's Conference</span><span>Host, Angela Davis Live</span></div>
-      <div class="video review-only" data-release="optional"><div><span class="rtag">Review only · Reserved</span><br>Optional author introduction video. Shown only if Chief supplies a recording.</div></div>
     </div>
+  </div>
+</section>
+
+<!-- 08b LOOK INSIDE (replaces the reserved author video box) -->
+<section class="look pad" id="look-inside" aria-labelledby="look-h">
+  <div class="wrap">
+    <div class="center">
+      <p class="kick">Preview the book</p>
+      <h2 id="look-h">Look Inside <em class="w">Destiny Before Diamonds</em></h2>
+      <p class="lede">Take a quick look inside Apostle <span class="nw">Angela Davis's</span> book and preview selected pages from the teaching and interactive experience.</p>
+    </div>
+    <div class="viewer" data-look>
+      <div class="track" tabindex="0" aria-roledescription="carousel" aria-label="Selected pages from Destiny Before Diamonds">
+        <figure class="slide" aria-roledescription="slide" aria-label="1 of 5"><img src="assets/dbd-cover.webp" width="700" height="990" alt="Front cover of Destiny Before Diamonds by Apostle Angela Davis" loading="lazy" draggable="false"><figcaption>Front cover<span>Don't sacrifice your destiny just to say “I do.”</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="2 of 5"><img src="assets/look-how-to-use.webp" width="840" height="1260" alt="Sample page: How to Use This Book. Read, reflect, test, apply." loading="lazy" draggable="false"><figcaption>How to use this book<span>Read. Reflect. Test. Apply.</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="3 of 5"><img src="assets/look-ch1-spread.webp" width="1600" height="1196" alt="Sample spread: the opening pages of Chapter 1, Desperate to Be Chosen" loading="lazy" draggable="false"><figcaption>Chapter 1 teaching<span>Desperate to Be Chosen</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="4 of 5"><img src="assets/look-destiny-check.webp" width="840" height="1260" alt="Sample page: the Chapter 1 Destiny Check with questions and a reflection prompt" loading="lazy" draggable="false"><figcaption>Destiny Check worksheet<span>Questions and reflection at the end of every chapter</span></figcaption></figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="5 of 5"><img src="assets/look-which-d.webp" width="840" height="1260" alt="Sample page: Which D Is Deciding? self-rating exercise" loading="lazy" draggable="false"><figcaption>Interactive reflection<span>Which D Is Deciding? Rate yourself honestly</span></figcaption></figure>
+      </div>
+      <button class="arw prev" type="button" aria-label="Previous page" hidden>&#8249;</button>
+      <button class="arw next" type="button" aria-label="Next page" hidden>&#8250;</button>
+      <div class="dots" role="group" aria-label="Choose a page" hidden></div>
+    </div>
+    <p class="note">A few selected pages. The full book includes twelve chapters, a Destiny Check after every chapter and a final assessment.</p>
+    <div class="ctas"><a class="btn btn-gold" href="#teaser">Try the Free Sample</a><a class="btn btn-line" href="#choose">Get Your Copy</a></div>
   </div>
 </section>
 
@@ -511,5 +556,6 @@ footer a{color:var(--gold-l);text-decoration:none}
 </section>
 
 <footer><div class="wrap"><span>© 2026 Iron Pen Publishing. All rights reserved.</span><span><a href="https://angeladavislive.com/author">Angela Davis Live</a> · <a href="https://angeladavislive.com/author/study-vault/">Study Vault</a></span></div></footer>
+<script src="assets/look.js" defer></script>
 </body>
 </html>
