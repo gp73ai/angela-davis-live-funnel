@@ -280,6 +280,27 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
  .mobile-menu.open{display:grid;gap:4px;padding:10px 32px 24px;background:var(--ivory);border-bottom:1px solid var(--line)}
  .mobile-menu a{padding:12px 0;font-size:1.1rem;font-weight:500;border-bottom:1px solid var(--line)}
 }
+
+/* Owner review final: Let's Grow Together social section */
+.grow .wrap{grid-template-columns:.85fr 1.15fr;gap:64px}
+.grow-photo{border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(90,20,50,.45);max-width:460px;justify-self:center;width:100%}
+.grow-photo img{display:block;width:100%;height:auto}
+.grow-slogan{font-family:var(--serif);font-style:italic;font-size:clamp(1.35rem,2.2vw,1.7rem);color:var(--pink-deep);margin:6px 0 14px}
+.soc{display:grid;gap:12px;margin-top:26px}
+.soc-card{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 20px;transition:border-color .15s,transform .15s,box-shadow .15s}
+.soc-card:hover{border-color:var(--pink);transform:translateX(4px);box-shadow:0 12px 26px -18px rgba(90,20,50,.5)}
+.soc-ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--blush);display:grid;place-items:center}
+.soc-ic svg{width:26px;height:26px}
+.soc-t{flex:1;min-width:0;display:grid;gap:2px}
+.soc-t b{font-size:1.08rem;font-weight:700}
+.soc-t b i{font-style:normal;font-weight:500;font-size:.9rem;color:var(--pink-deep);margin-left:6px}
+.soc-t>span{font-size:.95rem;opacity:.8}
+.soc-go{color:var(--pink-deep);font-size:1.2rem}
+.ft-soc{display:flex;gap:10px;margin-top:12px}
+.ft-soc a{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;border:1px solid var(--line)}
+.ft-soc svg{width:20px;height:20px}
+@media (max-width:1000px){.grow .wrap{grid-template-columns:1fr}.grow-photo{max-width:380px}}
+@media (max-width:480px){.soc-t b i{display:block;margin:2px 0 0}}
 </style>
 <script>if(/[?&]code=/.test(location.search)&&/[?&]state=/.test(location.search))location.replace("/author/study-vault/"+location.search);</script>
 </head>
@@ -542,19 +563,20 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
  </div>
 </section>
 
-<section class="live bg-blush" id="live">
+<section class="live grow bg-blush" id="live">
  <div class="wrap">
+  <div class="grow-photo"><picture><source type="image/webp" srcset="/author/assets/angela-grow-together.webp"><img src="/author/assets/angela-grow-together.jpg" width="800" height="1000" alt="Apostle Angela Davis" loading="lazy" decoding="async"></picture></div>
   <div>
-   <div class="eyebrow">Angela Davis Live</div>
-   <h2 class="title">Ask anything. <em>Get real clarity.</em></h2>
-   <p class="body">Ask a real question and get a clear, Scripture-based answer. Measure where you stand, track your growth and go deeper at your own pace.</p>
-   <div style="margin-top:34px"><a class="btn btn-glow" href="/ask">Open Angela Davis Live</a></div>
-  </div>
-  <div class="qs">
-   <a href="/ask?q=What%20does%20God%20say%20about%20my%20identity%3F">What does God say about my identity?</a>
-   <a href="/ask?q=How%20do%20I%20grow%20in%20faith%20consistently%3F">How do I grow in faith consistently?</a>
-   <a href="/ask?q=How%20do%20I%20understand%20the%20Word%20for%20myself%3F">How do I understand the Word for myself?</a>
-   <a href="/ask?q=How%20do%20I%20hear%20from%20God%3F">How do I hear from God?</a>
+   <div class="eyebrow">Connect with Angela</div>
+   <h2 class="title">Let's Grow Together.</h2>
+   <p class="grow-slogan">Empowering Women. Transforming Lives.</p>
+   <p class="body">Connect with me for biblical teaching, encouragement, personal development and conversations that help you become who God called you to be.</p>
+   <div class="soc">
+    <a class="soc-card" href="https://www.facebook.com/iamangeladavis" target="_blank" rel="noopener" aria-label="Facebook: @iamangeladavis"><span class="soc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></span><span class="soc-t"><b>Facebook <i>@iamangeladavis</i></b><span>Connect with my community</span></span><span class="soc-go" aria-hidden="true">&rarr;</span></a>
+    <a class="soc-card" href="https://www.instagram.com/_iamangeladavis/" target="_blank" rel="noopener" aria-label="Instagram: @_iamangeladavis"><span class="soc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".6" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="url(#igg)" stroke-width="2.2"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="url(#igg)" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.4" fill="#D62976"/></svg></span><span class="soc-t"><b>Instagram <i>@_iamangeladavis</i></b><span>Daily inspiration and encouragement</span></span><span class="soc-go" aria-hidden="true">&rarr;</span></a>
+    <a class="soc-card" href="https://www.youtube.com/@angeladavislive" target="_blank" rel="noopener" aria-label="YouTube: @angeladavislive"><span class="soc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8z"/><path fill="#fff" d="M9.6 15.6 15.8 12 9.6 8.4z"/></svg></span><span class="soc-t"><b>YouTube <i>@angeladavislive</i></b><span>Watch my teachings and conversations</span></span><span class="soc-go" aria-hidden="true">&rarr;</span></a>
+    <a class="soc-card" href="https://www.tiktok.com/@angeladavislive" target="_blank" rel="noopener" aria-label="TikTok: @angeladavislive"><span class="soc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25F4EE" d="M9.4 9.6v-1a7.6 7.6 0 0 0-1 0 7 7 0 1 0 4.9 12V13.3a9 9 0 0 0 5.2 1.7v-3.4a5.3 5.3 0 0 1-1-.1z" transform="translate(-.8 -.6)"/><path fill="#FE2C55" d="M9.4 9.6v-1a7.6 7.6 0 0 0-1 0 7 7 0 1 0 4.9 12V13.3a9 9 0 0 0 5.2 1.7v-3.4a5.3 5.3 0 0 1-1-.1z" transform="translate(.8 .6)"/><path fill="#111" d="M16.6 5.6A4.4 4.4 0 0 1 15.5 2.6h-3.3v13.3a2.8 2.8 0 1 1-2-2.7V9.8a6.2 6.2 0 1 0 5.3 6.1V9.1a8 8 0 0 0 4.6 1.5V7.3a4.6 4.6 0 0 1-3.5-1.7z"/></svg></span><span class="soc-t"><b>TikTok <i>@angeladavislive</i></b><span>Short teachings and powerful reminders</span></span><span class="soc-go" aria-hidden="true">&rarr;</span></a>
+   </div>
   </div>
  </div>
 </section>
@@ -654,7 +676,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
   <div class="grid">
    <div><div class="brand">Angela <em>Davis</em></div><p>Apostle, author, speaker and founder of InfluencHer. Scripture-based teaching for women who want to grow with purpose, depth and clarity.</p></div>
    <div><h4>Explore</h4><a href="#books">Books</a><a class="nav-vault" href="/author/study-vault/">Study Vault</a><a href="/study-club">Study Club</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#watch">Watch</a></div>
-   <div><h4>Connect</h4><a href="https://angeladavislive.com">Angela Davis Live</a><a href="https://angeladavislive.com/influencHer">InfluencHer Conference</a><a href="https://www.youtube.com/@angeladavislive" target="_blank" rel="noopener">YouTube</a><a href="mailto:AngelaDavisLive@gmail.com">AngelaDavisLive@gmail.com</a></div>
+   <div><h4>Connect</h4><a href="https://angeladavislive.com">Angela Davis Live</a><a href="https://angeladavislive.com/influencHer">InfluencHer Conference</a><a href="https://www.youtube.com/@angeladavislive" target="_blank" rel="noopener">YouTube</a><a href="mailto:AngelaDavisLive@gmail.com">AngelaDavisLive@gmail.com</a><div class="ft-soc"><a href="https://www.facebook.com/iamangeladavis" target="_blank" rel="noopener" aria-label="Facebook @iamangeladavis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a><a href="https://www.instagram.com/_iamangeladavis/" target="_blank" rel="noopener" aria-label="Instagram @_iamangeladavis"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igf" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".6" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="url(#igf)" stroke-width="2.2"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="url(#igf)" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.4" fill="#D62976"/></svg></a><a href="https://www.youtube.com/@angeladavislive" target="_blank" rel="noopener" aria-label="YouTube @angeladavislive"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8z"/><path fill="#fff" d="M9.6 15.6 15.8 12 9.6 8.4z"/></svg></a><a href="https://www.tiktok.com/@angeladavislive" target="_blank" rel="noopener" aria-label="TikTok @angeladavislive"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25F4EE" d="M9.4 9.6v-1a7.6 7.6 0 0 0-1 0 7 7 0 1 0 4.9 12V13.3a9 9 0 0 0 5.2 1.7v-3.4a5.3 5.3 0 0 1-1-.1z" transform="translate(-.8 -.6)"/><path fill="#FE2C55" d="M9.4 9.6v-1a7.6 7.6 0 0 0-1 0 7 7 0 1 0 4.9 12V13.3a9 9 0 0 0 5.2 1.7v-3.4a5.3 5.3 0 0 1-1-.1z" transform="translate(.8 .6)"/><path fill="#111" d="M16.6 5.6A4.4 4.4 0 0 1 15.5 2.6h-3.3v13.3a2.8 2.8 0 1 1-2-2.7V9.8a6.2 6.2 0 1 0 5.3 6.1V9.1a8 8 0 0 0 4.6 1.5V7.3a4.6 4.6 0 0 1-3.5-1.7z"/></svg></a></div></div>
   </div>
   <div class="legal"><span>© 2026 Angela Davis</span><span class="imprint"><picture><source type="image/webp" srcset="/author/assets/ironpen-mark-64.webp 1x, /author/assets/ironpen-mark-128.webp 2x"><img src="/author/assets/ironpen-mark-64.png" width="31" height="32" alt="" loading="lazy" decoding="async"></picture><span>Published by Iron Pen Publishing</span></span></div>
  </div>
