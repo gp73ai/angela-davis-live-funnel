@@ -163,7 +163,7 @@ blockquote cite{display:block;margin-top:10px;font-family:var(--sans);font-style
 
 /* footer */
 footer{background:var(--blush-2);color:var(--plum);padding:80px 0 36px;border-top:1px solid var(--line)}
-footer .grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:50px}
+footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
 footer .brand{font-size:1.8rem}
 footer p{color:var(--plum-soft);margin-top:12px;max-width:380px}
 footer h4{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--pink-deep);margin-bottom:14px}
@@ -301,10 +301,15 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
 .ft-soc svg{width:20px;height:20px}
 @media (max-width:1000px){.grow .wrap{grid-template-columns:1fr}.grow-photo{max-width:380px}}
 @media (max-width:480px){.soc-t b i{display:block;margin:2px 0 0}}
+
+/* Member Login entrance (Owner review): private My Vault, separate from the public Study Vault catalog */
+.mbar{background:#14213d;color:#e9dcb8;font-size:.86rem}.mbar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:14px;min-height:36px}.mbar a{color:#fff;font-weight:700;border:1px solid rgba(230,192,106,.6);border-radius:999px;padding:4px 14px;white-space:nowrap}.mbar a:hover{background:rgba(230,192,106,.15)}.mobile-menu a.mm-login{color:#14213d;font-weight:700}
+@media(max-width:480px){.mbar span{display:none}.mbar .wrap{justify-content:center}}
 </style>
 <script>if(/[?&]code=/.test(location.search)&&/[?&]state=/.test(location.search))location.replace("/author/study-vault/"+location.search);</script>
 </head>
 <body>
+<div class="mbar"><div class="wrap"><span>Iron Pen Study Club members</span><a href="https://members.myironpen.com/api/member/enter?from=angela">Member Login &rarr; My Vault</a></div></div>
 <header>
  <div class="wrap nav">
   <a class="brand" href="#top">Angela <em>Davis</em></a>
@@ -315,7 +320,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
   <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('mm').classList.toggle('open')">&#9776;</button>
  </div>
  <nav class="mobile-menu" id="mm" onclick="this.classList.remove('open')">
-  <a href="#books">Books</a><a class="nav-vault" href="/author/study-vault/">Study Vault</a><a class="mm-club" href="/study-club"><img src="https://godsprisoner.com/study-club/assets/ironpen-mark.png" alt="" width="22" height="22">My Iron Pen Study Club</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#live">Angela Davis Live</a>
+  <a class="mm-login" href="https://members.myironpen.com/api/member/enter?from=angela">Member Login</a>  <a href="#books">Books</a><a class="nav-vault" href="/author/study-vault/">Study Vault</a><a class="mm-club" href="/study-club"><img src="https://godsprisoner.com/study-club/assets/ironpen-mark.png" alt="" width="22" height="22">My Iron Pen Study Club</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#live">Angela Davis Live</a>
  </nav>
 </header>
 
@@ -676,6 +681,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
   <div class="grid">
    <div><div class="brand">Angela <em>Davis</em></div><p>Apostle, author, speaker and founder of InfluencHer. Scripture-based teaching for women who want to grow with purpose, depth and clarity.</p></div>
    <div><h4>Explore</h4><a href="#books">Books</a><a class="nav-vault" href="/author/study-vault/">Study Vault</a><a href="/study-club">Study Club</a><a href="#about">About Angela</a><a href="#influencher">InfluencHer</a><a href="#speaking">Speaking</a><a href="#watch">Watch</a></div>
+   <div><h4>Members</h4><a href="https://members.myironpen.com/api/member/enter?from=angela">Member Login</a><a href="/study-club">Join My Iron Pen Study Club</a><a href="/author/study-vault/">Study Vault (buy individual studies)</a></div>
    <div><h4>Connect</h4><a href="https://angeladavislive.com">Angela Davis Live</a><a href="https://angeladavislive.com/influencHer">InfluencHer Conference</a><a href="https://www.youtube.com/@angeladavislive" target="_blank" rel="noopener">YouTube</a><a href="mailto:AngelaDavisLive@gmail.com">AngelaDavisLive@gmail.com</a><div class="ft-soc"><a href="https://www.facebook.com/iamangeladavis" target="_blank" rel="noopener" aria-label="Facebook @iamangeladavis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a><a href="https://www.instagram.com/_iamangeladavis/" target="_blank" rel="noopener" aria-label="Instagram @_iamangeladavis"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igf" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".6" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="url(#igf)" stroke-width="2.2"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="url(#igf)" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.4" fill="#D62976"/></svg></a><a href="https://www.youtube.com/@angeladavislive" target="_blank" rel="noopener" aria-label="YouTube @angeladavislive"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8z"/><path fill="#fff" d="M9.6 15.6 15.8 12 9.6 8.4z"/></svg></a><a href="https://www.tiktok.com/@angeladavislive" target="_blank" rel="noopener" aria-label="TikTok @angeladavislive"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25F4EE" d="M9.4 9.6v-1a7.6 7.6 0 0 0-1 0 7 7 0 1 0 4.9 12V13.3a9 9 0 0 0 5.2 1.7v-3.4a5.3 5.3 0 0 1-1-.1z" transform="translate(-.8 -.6)"/><path fill="#FE2C55" d="M9.4 9.6v-1a7.6 7.6 0 0 0-1 0 7 7 0 1 0 4.9 12V13.3a9 9 0 0 0 5.2 1.7v-3.4a5.3 5.3 0 0 1-1-.1z" transform="translate(.8 .6)"/><path fill="#111" d="M16.6 5.6A4.4 4.4 0 0 1 15.5 2.6h-3.3v13.3a2.8 2.8 0 1 1-2-2.7V9.8a6.2 6.2 0 1 0 5.3 6.1V9.1a8 8 0 0 0 4.6 1.5V7.3a4.6 4.6 0 0 1-3.5-1.7z"/></svg></a></div></div>
   </div>
   <div class="legal"><span>© 2026 Angela Davis</span><span class="imprint"><picture><source type="image/webp" srcset="/author/assets/ironpen-mark-64.webp 1x, /author/assets/ironpen-mark-128.webp 2x"><img src="/author/assets/ironpen-mark-64.png" width="31" height="32" alt="" loading="lazy" decoding="async"></picture><span>Published by Iron Pen Publishing</span></span></div>
