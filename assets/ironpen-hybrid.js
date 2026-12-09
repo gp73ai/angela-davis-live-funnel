@@ -14,6 +14,8 @@
     'nfc-1': { asin: 'B0HF1Q4KLG', live: true },
     'nfc-2': { asin: 'B0HSFDSD9J', live: true }
     /* 'nfc-3': { asin: '...', live: true }  HOLD: add only after Muse confirms Vol. 3 is LIVE */
+    /* 'dbd': { asin: '...', live: true }  Destiny Before Diamonds (Angela only). Add the ASIN and live:true only after
+       Muse/Chief confirm the Amazon paperback is LIVE; the button then appears on /author/ and the homepage automatically. */
   };
   function amazonUrl(key) {
     var b = BOOKS[key];
