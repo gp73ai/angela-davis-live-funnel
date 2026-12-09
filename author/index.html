@@ -711,7 +711,7 @@ const grid=document.getElementById('bookGrid');
 grid.innerHTML=BOOKS.map((b,i)=>{
  const isGreatestShowHold = b.pb === 'the-greatest-show-on-earth-paperback';
  const buy=isGreatestShowHold
-  ? `<span class="status">COMING SOON</span><button type="button" class="btn btn-glow btn-sm" data-waitlist-book="greatest-show-on-earth" data-waitlist-author="angela" data-waitlist-title="The Greatest Show on Earth">JOIN THE WAITING LIST</button>`
+  ? `<span class="status" style="display:inline-flex">COMING SOON</span><button type="button" class="btn btn-glow btn-sm" data-waitlist-book="greatest-show-on-earth" data-waitlist-author="angela" data-waitlist-title="The Greatest Show on Earth">JOIN THE WAITING LIST</button>`
   : STORE_LIVE
   ? `<a class="btn btn-glow btn-sm" href="${STORE}/products/${b.pb}${REF}">Buy Paperback</a>`
   : `<button class="btn btn-plum btn-sm" data-i="${i}">Book Details</button><span class="status">Coming to the bookstore</span>`;
@@ -720,7 +720,7 @@ grid.innerHTML=BOOKS.map((b,i)=>{
   <div class="series">${b.series}</div>
   <h3>${b.t}</h3><div class="sub">${b.s}</div><div class="by">By ${b.by}</div>
   <div class="row">${buy}${(window.IronPenHybrid&&b.amz&&!isGreatestShowHold)?IronPenHybrid.amazonButton(b.amz,'btn btn-plum btn-sm ip-amz'):''}</div>
-  <div class="formats" style="margin-top:10px">Paperback${b.price?` $${b.price}`:''}</div>
+  <div class="formats" style="margin-top:10px">${isGreatestShowHold?'Paperback: coming soon':`Paperback${b.price?` $${b.price}`:''}`}</div>
  </article>`;}).join('');
 document.getElementById('storeNote').textContent = STORE_LIVE
  ? 'Checkout is handled securely by the Iron Pen Publishing bookstore. You can return here anytime from the store menu.' + (window.IronPenHybrid && BOOKS.some(b=>b.amz&&IronPenHybrid.amazonUrl(b.amz)) ? ' ' + IronPenHybrid.NOTE : '')
