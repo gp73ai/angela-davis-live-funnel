@@ -305,7 +305,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
 /* Member Login entrance (Owner review): private My Vault, separate from the public Study Vault catalog */
 .mbar{background:#14213d;color:#e9dcb8;font-size:.86rem}.mbar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:14px;min-height:36px}.mbar a{color:#fff;font-weight:700;border:1px solid rgba(230,192,106,.6);border-radius:999px;padding:4px 14px;white-space:nowrap}.mbar a:hover{background:rgba(230,192,106,.15)}.mobile-menu a.mm-login{color:#14213d;font-weight:700}
 @media(max-width:480px){.mbar span{display:none}.mbar .wrap{justify-content:center}}
-.ip-amz{display:inline-block;margin-left:12px;color:var(--pink-deep);font-weight:600;font-size:.92rem;text-decoration:underline;text-underline-offset:3px;align-self:center}</style>
+.ip-amz{margin-left:0}</style>
 <script>if(/[?&]code=/.test(location.search)&&/[?&]state=/.test(location.search))location.replace("/author/study-vault/"+location.search);</script>
 </head>
 <body>
@@ -691,6 +691,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
 <dialog id="dlg"><div class="dlg"><img id="dImg" alt=""><div><h3 id="dTitle"></h3><p id="dBody"></p><button class="btn btn-plum btn-sm close" onclick="document.getElementById('dlg').close()">Close</button></div></div></dialog>
 
 <script src="/assets/ironpen-hybrid.js"></script>
+<script src="/assets/ironpen-waitlist.js" defer></script>
 <script>
 // One Iron Pen store serves both author sites.
 // STORE_LIVE stays false until Chief approves publishing; then each "Buy" goes to the real Shopify product page.
@@ -710,7 +711,7 @@ const grid=document.getElementById('bookGrid');
 grid.innerHTML=BOOKS.map((b,i)=>{
  const isGreatestShowHold = b.pb === 'the-greatest-show-on-earth-paperback';
  const buy=isGreatestShowHold
-  ? `<span class="status">Coming Soon</span>`
+  ? `<span class="status">COMING SOON</span><button type="button" class="btn btn-glow btn-sm" data-waitlist-book="greatest-show-on-earth" data-waitlist-author="angela" data-waitlist-title="The Greatest Show on Earth">JOIN THE WAITING LIST</button>`
   : STORE_LIVE
   ? `<a class="btn btn-glow btn-sm" href="${STORE}/products/${b.pb}${REF}">Buy Paperback</a>`
   : `<button class="btn btn-plum btn-sm" data-i="${i}">Book Details</button><span class="status">Coming to the bookstore</span>`;
@@ -718,7 +719,7 @@ grid.innerHTML=BOOKS.map((b,i)=>{
   <div class="cover"><img src="/author/assets/${b.img}" alt="${b.t} cover" loading="lazy"></div>
   <div class="series">${b.series}</div>
   <h3>${b.t}</h3><div class="sub">${b.s}</div><div class="by">By ${b.by}</div>
-  <div class="row">${buy}${(window.IronPenHybrid&&b.amz&&!isGreatestShowHold)?IronPenHybrid.amazonButton(b.amz,'ip-amz'):''}</div>
+  <div class="row">${buy}${(window.IronPenHybrid&&b.amz&&!isGreatestShowHold)?IronPenHybrid.amazonButton(b.amz,'btn btn-plum btn-sm ip-amz'):''}</div>
   <div class="formats" style="margin-top:10px">Paperback${b.price?` $${b.price}`:''}</div>
  </article>`;}).join('');
 document.getElementById('storeNote').textContent = STORE_LIVE
