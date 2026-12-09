@@ -319,6 +319,28 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
 .dbd-spot .soon{display:inline-flex;align-items:center;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#8a6a1f;border:1px solid #d9b866;border-radius:999px;padding:7px 14px;background:#fff8e6}
 .dbd-spot a.more{color:var(--pink-deep);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor}
 @media (max-width:820px){.dbd-spot{grid-template-columns:1fr;padding:28px 22px;gap:26px;text-align:center}.dbd-spot .cover{max-width:250px;margin:0 auto}.dbd-spot p.desc{margin-left:auto;margin-right:auto}.dbd-spot .row{justify-content:center}}
+/* Destiny Before Diamonds feature (Angela only). Waiting list until Chief authorizes sales. */
+.dbd-home{--angela-blush:#fdf0f5;--angela-plum:#2a0a1e;--angela-muted:#5a3a4c;--angela-pink:#d81b72;--angela-line:#efd4df;max-width:1180px;margin:0 auto;padding:56px 20px 64px}
+.dbd-home-wrap{background:#fffaf8}
+.dbd-home-in{position:relative;display:grid;grid-template-columns:250px 1fr 200px;gap:40px;align-items:center;overflow:hidden;background:radial-gradient(circle at 12% 30%,#ffe3ef 0,rgba(255,227,239,0) 55%),linear-gradient(140deg,#fff 0%,var(--angela-blush) 60%,#fbe6ee 100%);border:1px solid var(--angela-line);border-radius:26px;padding:34px 40px 0;box-shadow:0 18px 42px rgba(42,10,30,.09)}
+.dbd-home-in::after{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#c4a052,#e8cf8e,#c4a052)}
+.dbd-home .ph{align-self:end}
+.dbd-home .ph img{display:block;width:100%;height:auto}
+.dbd-home .cv{padding-bottom:34px}
+.dbd-home .cv img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 18px 34px rgba(42,10,30,.3);transform:rotate(2deg)}
+.dbd-home .tx{padding-bottom:34px}
+.dbd-home .k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--angela-pink)}
+.dbd-home h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(30px,4.2vw,46px);line-height:1.05;color:var(--angela-plum);margin:10px 0 8px}
+.dbd-home h2 em{color:#9c7a30;font-style:italic}
+.dbd-home .t{font-family:Georgia,serif;font-style:italic;color:var(--angela-muted);font-size:18px}
+.dbd-home p.d{color:var(--angela-muted);font-size:15px;line-height:1.65;margin:12px 0 0;max-width:52ch}
+.dbd-home .r{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+.dbd-home .cs{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#8a6a1f;border:1px solid #d9b866;background:#fff8e6;border-radius:999px;padding:7px 13px}
+.dbd-home button.wl,.dbd-home a.wl{display:inline-block;background:var(--angela-pink);color:#fff;border:0;border-radius:12px;padding:13px 22px;font:700 14px/1 Arial,sans-serif;letter-spacing:.06em;cursor:pointer;text-decoration:none}
+.dbd-home button.wl:hover{background:#b91661}
+.dbd-home a.more{color:var(--angela-pink);font-weight:700;font-size:14px;text-decoration:none;border-bottom:1px solid currentColor}
+.dbd-home .by{margin-top:6px;font-size:14px;font-weight:700;color:var(--angela-plum);letter-spacing:.04em}
+@media (max-width:900px){.dbd-home-in{grid-template-columns:1fr 1fr;gap:18px;padding:26px 20px 0;text-align:center}.dbd-home .tx{grid-column:1/-1;grid-row:1;padding-bottom:0}.dbd-home .ph{grid-row:2;max-width:200px;justify-self:end}.dbd-home .cv{grid-row:2;max-width:160px;justify-self:start;align-self:center;padding-bottom:20px}.dbd-home p.d{margin-left:auto;margin-right:auto}.dbd-home .r{justify-content:center}}
 </style>
 <script>if(/[?&]code=/.test(location.search)&&/[?&]state=/.test(location.search))location.replace("/author/study-vault/"+location.search);</script>
 </head>
@@ -353,6 +375,28 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
   </div>
  </div>
 </section>
+
+<div class="dbd-home-wrap" id="new-book">
+<section class="dbd-home" aria-labelledby="dbd-feature-title">
+  <div class="dbd-home-in">
+    <div class="ph"><img src="/author/assets/angela-dbd-feature.webp" alt="Apostle Angela Davis" width="760" height="950" loading="eager"></div>
+    <div class="tx">
+      <div class="k">The new book from Apostle Angela Davis</div>
+      <h2 id="dbd-feature-title">Destiny Before <em>Diamonds</em></h2>
+      <div class="t">Don&rsquo;t Sacrifice Your Destiny Just to Say &ldquo;I Do&rdquo;</div>
+      <div class="by">By Apostle Angela Davis</div>
+      <p class="d">You are somebody before you become somebody&rsquo;s wife. Destiny Before Diamonds is Apostle Angela Davis&rsquo;s bold, honest conversation with women about love, loneliness, relationships, discernment and protecting their God-given purpose.</p>
+      <div class="r">
+        <span class="cs">Coming soon</span>
+        <button type="button" class="wl" data-waitlist-book="destiny-before-diamonds" data-waitlist-author="angela" data-waitlist-title="Destiny Before Diamonds">JOIN THE WAITING LIST</button>
+        <a class="more" href="/destiny-before-diamonds/">Discover the book &rarr;</a>
+      </div>
+      <div id="dbdAmazonFeature"></div>
+    </div>
+    <div class="cv"><a href="/destiny-before-diamonds/"><img src="/author/assets/destiny-before-diamonds.webp" alt="Destiny Before Diamonds book cover" width="700" height="990" loading="eager"></a></div>
+  </div>
+</section>
+</div>
 
 <section class="bg-blush" id="books">
  <div class="wrap">
@@ -738,6 +782,7 @@ const BOOKS=[
  {t:'The Greatest Show on Earth',s:"God's Calling His Church Out of Performance and Back into Power",series:'',img:'the-greatest-show-on-earth.jpg',pb:'the-greatest-show-on-earth-paperback',wl:'greatest-show-on-earth',price:'14.99',by:'Sedrick &amp; Angela Davis'}
 ];
 (function(){var a=document.getElementById('dbdAmazon');if(a&&window.IronPenHybrid)a.innerHTML=IronPenHybrid.amazonButton('dbd','btn btn-plum ip-amz');})();
+(function(){var a=document.getElementById('dbdAmazonFeature');if(a&&window.IronPenHybrid)a.innerHTML=IronPenHybrid.amazonButton('dbd','wl');})();
 const grid=document.getElementById('bookGrid');
 grid.innerHTML=BOOKS.map((b,i)=>{
  const isGreatestShowHold = !!b.wl; // HOLD books: waiting list only (Greatest Show; Smarter Than God per Chief 2026-12-08). Shopify products preserved.
