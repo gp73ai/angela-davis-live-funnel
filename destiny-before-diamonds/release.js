@@ -8,7 +8,7 @@
 window.DBD = {
   shop: 'https://cj52jm-ie.myshopify.com',
   ref: 'angela-davis',
-  teaser: false,
+  teaser: true,
   editions: {
     interactive: { live: true,  variant: '53840614850871', price: '9.99',  label: 'Interactive digital edition' },
     paperback:   { live: false, variant: '53840548659511', price: '13.99', label: 'Paperback' },
