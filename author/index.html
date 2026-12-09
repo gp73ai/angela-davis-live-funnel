@@ -305,7 +305,21 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
 /* Member Login entrance (Owner review): private My Vault, separate from the public Study Vault catalog */
 .mbar{background:#14213d;color:#e9dcb8;font-size:.86rem}.mbar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:14px;min-height:36px}.mbar a{color:#fff;font-weight:700;border:1px solid rgba(230,192,106,.6);border-radius:999px;padding:4px 14px;white-space:nowrap}.mbar a:hover{background:rgba(230,192,106,.15)}.mobile-menu a.mm-login{color:#14213d;font-weight:700}
 @media(max-width:480px){.mbar span{display:none}.mbar .wrap{justify-content:center}}
-.ip-amz{margin-left:0}</style>
+.ip-amz{margin-left:0}
+/* Destiny Before Diamonds spotlight (Angela only). Waiting list until Chief authorizes sales. */
+.dbd-spot{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:48px;align-items:center;background:linear-gradient(150deg,#fff,#fbeef3);border:1px solid #efd4df;border-radius:28px;padding:48px;margin:0 auto 72px;box-shadow:0 18px 40px rgba(42,10,30,.08)}
+.dbd-spot .cover{display:block;border-radius:6px;overflow:hidden;box-shadow:0 22px 40px rgba(42,10,30,.3)}
+.dbd-spot .cover img{display:block;width:100%;height:auto}
+.dbd-spot .new{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--pink-deep);font-weight:700}
+.dbd-spot h3{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,4vw,3rem);line-height:1.05;margin:10px 0 8px}
+.dbd-spot .tag{font-family:var(--serif);font-style:italic;font-size:1.2rem;color:var(--plum-soft)}
+.dbd-spot .by{margin-top:10px;font-weight:600}
+.dbd-spot p.desc{margin:16px 0 0;max-width:52ch}
+.dbd-spot .row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:24px}
+.dbd-spot .soon{display:inline-flex;align-items:center;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#8a6a1f;border:1px solid #d9b866;border-radius:999px;padding:7px 14px;background:#fff8e6}
+.dbd-spot a.more{color:var(--pink-deep);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor}
+@media (max-width:820px){.dbd-spot{grid-template-columns:1fr;padding:28px 22px;gap:26px;text-align:center}.dbd-spot .cover{max-width:250px;margin:0 auto}.dbd-spot p.desc{margin-left:auto;margin-right:auto}.dbd-spot .row{justify-content:center}}
+</style>
 <script>if(/[?&]code=/.test(location.search)&&/[?&]state=/.test(location.search))location.replace("/author/study-vault/"+location.search);</script>
 </head>
 <body>
@@ -347,6 +361,22 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
    <h2 class="title">Read it privately. <em>Examine it honestly.</em></h2>
    <p class="body" style="margin:0 auto">Written with Sedrick Davis and published by Iron Pen Publishing. Paperbacks are printed on demand and shipped to your door.</p>
   </div>
+  <article class="dbd-spot" id="destiny-before-diamonds" aria-labelledby="dbd-spot-title">
+   <a class="cover" href="/destiny-before-diamonds/"><img src="/author/assets/destiny-before-diamonds.webp" alt="Destiny Before Diamonds by Apostle Angela Davis, book cover" width="700" height="990" loading="lazy"></a>
+   <div>
+    <div class="new">New from Apostle Angela Davis</div>
+    <h3 id="dbd-spot-title">Destiny Before Diamonds</h3>
+    <div class="tag">Don&rsquo;t Sacrifice Your Destiny Just to Say &ldquo;I Do&rdquo;</div>
+    <div class="by">By Apostle Angela Davis</div>
+    <p class="desc body">Destiny Before Diamonds is Apostle Angela Davis&rsquo;s bold, honest conversation with women about love, loneliness, relationships, discernment and protecting their God-given purpose. Before you say &ldquo;I do,&rdquo; make sure you understand what you&rsquo;re agreeing to.</p>
+    <div class="row">
+     <span class="soon">Coming soon</span>
+     <button type="button" class="btn btn-glow" data-waitlist-book="destiny-before-diamonds" data-waitlist-author="angela" data-waitlist-title="Destiny Before Diamonds">JOIN THE WAITING LIST</button>
+     <span id="dbdAmazon"></span>
+    </div>
+    <p style="margin-top:16px"><a class="more" href="/destiny-before-diamonds/">Discover the book &rarr;</a></p>
+   </div>
+  </article>
   <div class="books" id="bookGrid"></div>
   <p class="store-note" id="storeNote"></p>
  </div>
@@ -707,6 +737,7 @@ const BOOKS=[
  {t:'50 Shades of Christianity',s:"Identifying the Real from the Religious in Today's Church",series:'',img:'50-shades-of-christianity.jpg',pb:'50-shades-of-christianity-paperback',price:'14.99',by:'Sedrick &amp; Angela Davis'},
  {t:'The Greatest Show on Earth',s:"God's Calling His Church Out of Performance and Back into Power",series:'',img:'the-greatest-show-on-earth.jpg',pb:'the-greatest-show-on-earth-paperback',wl:'greatest-show-on-earth',price:'14.99',by:'Sedrick &amp; Angela Davis'}
 ];
+(function(){var a=document.getElementById('dbdAmazon');if(a&&window.IronPenHybrid)a.innerHTML=IronPenHybrid.amazonButton('dbd','btn btn-plum ip-amz');})();
 const grid=document.getElementById('bookGrid');
 grid.innerHTML=BOOKS.map((b,i)=>{
  const isGreatestShowHold = !!b.wl; // HOLD books: waiting list only (Greatest Show; Smarter Than God per Chief 2026-12-08). Shopify products preserved.
