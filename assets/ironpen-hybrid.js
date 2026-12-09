@@ -22,8 +22,8 @@
   function amazonButton(key, cls) {
     var u = amazonUrl(key);
     if (!u) return '';
-    return '<a class="' + (cls || 'ip-amz') + '" href="' + u + '" target="_blank" rel="noopener noreferrer" data-buy="amazon">Buy on Amazon ↗</a>';
+    return '<a class="' + (cls || 'ip-amz') + '" href="' + u + '" target="_blank" rel="noopener noreferrer" data-buy="amazon">Buy the Paperback on Amazon ↗</a>';
   }
-  var NOTE = 'Prefer Amazon delivery? The Amazon paperback ships from Amazon, which sets its own delivery times.';
+  var NOTE = 'Order the paperback on Amazon for fast delivery, or order direct from Iron Pen Publishing right here on our site. Amazon sets its own delivery times.';
   window.IronPenHybrid = { AUTHORS: AUTHORS, amazonUrl: amazonUrl, amazonButton: amazonButton, NOTE: NOTE };
 })();
