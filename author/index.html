@@ -703,15 +703,15 @@ const BOOKS=[
  {t:'No Fake Christians, Vol. 1',s:'Not Everyone That Says, Lord, Lord',series:'No Fake Christians · Vol. 1',img:'no-fake-christians-vol1.jpg',pb:'no-fake-christians-vol-1-paperback',amz:'nfc-1',price:'12.99',by:'Sedrick &amp; Angela Davis'},
  {t:'No Fake Christians, Vol. 2',s:'Progressive Confrontation',series:'No Fake Christians · Vol. 2',img:'no-fake-christians-vol2.jpg',pb:'no-fake-christians-vol-2-paperback',amz:'nfc-2',price:'12.99',by:'Sedrick &amp; Angela Davis'},
  {t:'No Fake Christians, Vol. 3',s:'Rising from the Rubble',series:'No Fake Christians · Vol. 3',img:'no-fake-christians-vol3.jpg',pb:'no-fake-christians-vol-3-paperback',amz:'nfc-3',price:'12.99',by:'Sedrick &amp; Angela Davis'},
- {t:'Smarter Than God',s:"When Man's Logic Replaces God's Law",series:'',img:'smarter-than-god.jpg',pb:'smarter-than-god-paperback',price:'12.99',by:'Sedrick &amp; Angela Davis'},
+ {t:'Smarter Than God',s:"When Man's Logic Replaces God's Law",series:'',img:'smarter-than-god.jpg',pb:'smarter-than-god-paperback',wl:'smarter-than-god',price:'12.99',by:'Sedrick &amp; Angela Davis'},
  {t:'50 Shades of Christianity',s:"Identifying the Real from the Religious in Today's Church",series:'',img:'50-shades-of-christianity.jpg',pb:'50-shades-of-christianity-paperback',price:'14.99',by:'Sedrick &amp; Angela Davis'},
- {t:'The Greatest Show on Earth',s:"God's Calling His Church Out of Performance and Back into Power",series:'',img:'the-greatest-show-on-earth.jpg',pb:'the-greatest-show-on-earth-paperback',price:'14.99',by:'Sedrick &amp; Angela Davis'}
+ {t:'The Greatest Show on Earth',s:"God's Calling His Church Out of Performance and Back into Power",series:'',img:'the-greatest-show-on-earth.jpg',pb:'the-greatest-show-on-earth-paperback',wl:'greatest-show-on-earth',price:'14.99',by:'Sedrick &amp; Angela Davis'}
 ];
 const grid=document.getElementById('bookGrid');
 grid.innerHTML=BOOKS.map((b,i)=>{
- const isGreatestShowHold = b.pb === 'the-greatest-show-on-earth-paperback';
+ const isGreatestShowHold = !!b.wl; // HOLD books: waiting list only (Greatest Show; Smarter Than God per Chief 2026-12-08). Shopify products preserved.
  const buy=isGreatestShowHold
-  ? `<span class="status" style="display:inline-flex">COMING SOON</span><button type="button" class="btn btn-glow btn-sm" data-waitlist-book="greatest-show-on-earth" data-waitlist-author="angela" data-waitlist-title="The Greatest Show on Earth">JOIN THE WAITING LIST</button>`
+  ? `<span class="status" style="display:inline-flex">COMING SOON</span><button type="button" class="btn btn-glow btn-sm" data-waitlist-book="${b.wl}" data-waitlist-author="angela" data-waitlist-title="${b.t}">JOIN THE WAITING LIST</button>`
   : STORE_LIVE
   ? `<a class="btn btn-glow btn-sm" href="${STORE}/products/${b.pb}${REF}">Buy Paperback</a>`
   : `<button class="btn btn-plum btn-sm" data-i="${i}">Book Details</button><span class="status">Coming to the bookstore</span>`;
