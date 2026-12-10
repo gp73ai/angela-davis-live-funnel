@@ -60,8 +60,9 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,250,248,.92);backdro
 /* hero */
 .hero{position:relative;background:#f9e1eb url('/author/assets/hero-atelier-blush.jpg') left center/cover no-repeat;overflow:hidden;padding:0}
 .hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:24px;min-height:min(88vh,820px);max-width:1360px}
-.hero-photo{align-self:end;display:flex;justify-content:center;position:relative}
-.hero-photo img{position:relative;height:min(84vh,790px);width:auto;filter:drop-shadow(0 34px 44px rgba(90,10,50,.22))}
+.hero-photo{align-self:center;display:flex;justify-content:center;position:relative;padding:40px 0}
+.hero-photo picture{display:block;width:100%}
+.hero-photo img{position:relative;display:block;width:100%;height:min(78vh,720px);object-fit:cover;object-position:69% 30%;border-radius:22px;box-shadow:0 34px 60px rgba(90,10,50,.22)}
 .hero-copy{padding:70px 0 80px 8px}
 .pill{display:inline-block;background:#fff;color:var(--pink-deep);border:1px solid var(--line);font-weight:700;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;padding:9px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(216,27,114,.12)}
 .hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(3rem,5.4vw,5.4rem);line-height:1.04;letter-spacing:-.015em;margin:26px 0 24px;color:var(--plum)}
@@ -189,7 +190,8 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
  .mobile-menu a{padding:12px 0;font-size:1.1rem;font-weight:500;border-bottom:1px solid var(--line)}
  .hero{background-position:25% center}
  .hero .wrap{grid-template-columns:1fr;min-height:auto;gap:0;padding-top:8px}
- .hero-photo img{height:auto;width:min(84vw,380px)}
+ .hero-photo{padding:18px 0 0}
+ .hero-photo img{height:auto;width:100%;max-width:640px;aspect-ratio:4/5;margin:0 auto}
  .hero-copy{padding:10px 0 56px}
  .hero h1{font-size:clamp(2.5rem,10.5vw,3.4rem);margin:18px 0 16px}
  .hero .lead{font-size:1.1rem}
@@ -206,8 +208,8 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
  body{font-size:17px}
  .wrap{padding:0 22px}
  .nav{height:70px}.brand{font-size:1.4rem}
- .hero-photo{height:318px;overflow:hidden;align-items:flex-start}
- .hero-photo img{width:min(76vw,296px);filter:none}
+ .hero-photo{padding:12px 0 0}
+ .hero-photo img{aspect-ratio:1/1;border-radius:18px;object-position:69% 28%}
  .hero-copy{padding-top:14px}
  .pill{font-size:.66rem;padding:7px 14px;letter-spacing:.16em}
  .hero .lead{font-size:1.02rem;line-height:1.55}
@@ -362,7 +364,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
 
 <section class="hero" id="top">
  <div class="wrap">
-  <div class="hero-photo"><img src="/author/assets/angela-hero-cutout.png" alt="Apostle Angela Davis" width="575" height="1039"></div>
+  <div class="hero-photo"><picture><source srcset="/author/assets/angela-hero-office.webp" type="image/webp"><img src="/author/assets/angela-hero-office.jpg" alt="Apostle Angela Davis seated at her desk" width="1672" height="941" fetchpriority="high"></picture></div>
   <div class="hero-copy">
    <span class="pill">Apostle · Author · Speaker</span>
    <h1>Step Into Who God <em>Called You</em> to Be.</h1>
