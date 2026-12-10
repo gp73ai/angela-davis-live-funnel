@@ -51,9 +51,23 @@ window.DBD = {
         consent_delivery: f.querySelector('[name=consent_delivery]').checked,
         consent_marketing: f.querySelector('[name=consent_marketing]').checked,
         website: f.querySelector('[name=website]').value };
+      var btn = f.querySelector('[type=submit]'); if (btn) btn.disabled = true;
+      note(f, 'Sending your preview...');
+      // Success is shown only when the backend explicitly confirms enrollment (2xx AND no ok:false / error in the reply).
       fetch(D.teaserEndpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })
-        .then(function (r) { note(f, r.ok ? 'Check your email for your free preview.' : 'Please check your email address and try again.'); })
-        .catch(function () { note(f, 'Something went wrong. Please try again in a moment.'); });
+        .then(function (r) {
+          return r.text().then(function (t) {
+            var j = null; try { j = t ? JSON.parse(t) : null; } catch (e) { j = null; }
+            var rejected = !r.ok || (j && (j.ok === false || j.success === false || j.error || j.status === 'error'));
+            if (rejected) {
+              note(f, (j && j.message && typeof j.message === 'string' && j.message.length < 160) ? j.message : 'We could not send your preview. Please check your email address and try again.');
+              if (btn) btn.disabled = false;
+            } else {
+              note(f, 'Your preview is on its way. Check your inbox for an email from Apostle Angela Davis. If you do not see it in a few minutes, look in your Promotions or Updates tab.');
+            }
+          });
+        })
+        .catch(function () { note(f, 'Something went wrong. Please try again in a moment.'); if (btn) btn.disabled = false; });
     });
   }
 })();
