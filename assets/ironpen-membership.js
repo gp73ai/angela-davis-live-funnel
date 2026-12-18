@@ -1,5 +1,5 @@
 /* Iron Pen Study Club membership: the one public pricing source for both author websites.
-   Authoritative record: Supabase ironpen.tiers (Reader 799c/3cr, Student 1499c/6cr, Disciple 2499c/9cr)
+   Authoritative record: Supabase ironpen.tiers (Reader 799c/3cr, Student 1499c/6cr, Disciple 2499c/9cr, Disciple Duo 3999c/12cr shared)
    and ironpen.features. Change prices there first, then here; this file is copied unchanged to
    godsprisoner.com and angeladavislive.com. Enrollment OPEN per Chief order 2026-12-08: each card goes to its
    tested checkout (godsprisoner.com/study-club/join/?tier=...). Bonus = selected bonus studies (ironpen.tiers). */
@@ -19,7 +19,10 @@
       { code: 'student', name: 'Student', price: '$14.99', credits: 6, featured: true,
         benefits: ['6 study credits every month', 'Everything in Reader', '1 bonus study each month', 'Extended sessions, teaching archive and behind-the-scenes content'] },
       { code: 'disciple', name: 'Disciple', price: '$24.99', credits: 9,
-        benefits: ['9 study credits every month', 'Everything in Student', '2 bonus studies each month', 'Early access, publication previews and priority questions'] }
+        benefits: ['9 study credits every month', 'Everything in Student', '2 bonus studies each month', 'Early access, publication previews and priority questions'] },
+      { code: 'disciple_duo', name: 'Disciple Duo', price: '$39.99', credits: 12, creditsLabel: '12 shared study credits a month',
+        benefits: ['Two individually registered student accounts on one monthly payment', '12 shared study credits and 15 shared Pen Pal Credits a month', '2 shared bonus studies a month',
+                   'Full Foundations 110 and Writing Room access for both', 'Credits are shared; each member keeps their own academic progress and records'] }
     ]
   };
   window.IRONPEN_MEMBERSHIP = IRONPEN_MEMBERSHIP;
@@ -48,7 +51,7 @@
       h += '<div class="ipm-card' + (t.featured ? ' featured' : '') + '" data-tier="' + t.code + '">' +
         '<div class="ipm-name">' + t.name + '</div>' +
         '<div class="ipm-price">' + t.price + '<span>/month</span></div>' +
-        '<div class="ipm-credits">' + t.credits + ' study credits a month</div><ul>';
+        '<div class="ipm-credits">' + (t.creditsLabel || (t.credits + ' study credits a month')) + '</div><ul>';
       t.benefits.forEach(function (b) { h += '<li>' + b + '</li>'; });
       h += '</ul>' + (m.enrollmentOpen
         ? '<a class="ipm-btn" href="' + m.joinUrl(t.code) + '" data-tier="' + t.code + '">Become a ' + t.name + '</a>'
