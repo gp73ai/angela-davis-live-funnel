@@ -420,6 +420,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
     <p class="sf-p">A free three-page interactive preview from the book. Rate yourself honestly, right in the PDF, on your phone or computer.</p>
     <form class="sf-signup" id="sf-dbd" aria-label="Free preview sign-up">
      <input type="email" name="email" required placeholder="Your email address" aria-label="Email address" autocomplete="email">
+     <input type="tel" name="phone" placeholder="Phone (optional)" aria-label="Phone number, optional" autocomplete="tel" inputmode="tel" maxlength="20">
      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
      <button class="btn btn-glow" type="submit">Send my free preview</button>
      <label class="ck"><input type="checkbox" name="consent_delivery" required> Email me the free preview</label>
@@ -467,7 +468,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
   f.addEventListener('submit',function(ev){
     ev.preventDefault();
     if(!f.checkValidity()){f.reportValidity();return;}
-    var body={email:f.querySelector('[name=email]').value.trim(),author:'angela',edition:'Angela Davis Edition',booklet:'dbd-teaser',
+    var ph=f.querySelector('[name=phone]');var body={email:f.querySelector('[name=email]').value.trim(),phone:ph?ph.value.replace(/[^0-9+]/g,'').slice(0,16):'',sms_consent:false,author:'angela',edition:'Angela Davis Edition',booklet:'dbd-teaser',
       consent_delivery:f.querySelector('[name=consent_delivery]').checked,consent_marketing:f.querySelector('[name=consent_marketing]').checked,
       website:f.querySelector('[name=website]').value};
     var btn=f.querySelector('[type=submit]'); btn.disabled=true; note('Sending your preview...');

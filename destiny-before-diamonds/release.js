@@ -47,7 +47,7 @@ window.DBD = {
   if (f && D.teaser) {
     f.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      var body = { email: f.querySelector('[name=email]').value.trim(), author: 'angela', edition: 'Angela Davis Edition', booklet: 'dbd-teaser',
+      var ph = f.querySelector('[name=phone]'); var body = { email: f.querySelector('[name=email]').value.trim(), phone: ph ? ph.value.replace(/[^0-9+]/g, '').slice(0, 16) : '', sms_consent: false, author: 'angela', edition: 'Angela Davis Edition', booklet: 'dbd-teaser',
         consent_delivery: f.querySelector('[name=consent_delivery]').checked,
         consent_marketing: f.querySelector('[name=consent_marketing]').checked,
         website: f.querySelector('[name=website]').value };

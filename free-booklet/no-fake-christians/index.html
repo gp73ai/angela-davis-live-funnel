@@ -126,6 +126,7 @@ footer{padding:24px;text-align:center;font-size:13px;background:var(--night);col
 <section class="sec dark" id="get" style="padding-top:0"><div class="wrap fg"><img id="cover2" alt=""><div class="fcard"><h2 id="finalTitle"></h2><p class="lede" style="margin:10px 0 20px" id="finalLede"></p><form id="f" novalidate>
   <label class="f">First name<input type="text" name="first_name" autocomplete="given-name" maxlength="60"></label>
   <label class="f">Email address<input type="email" name="email" autocomplete="email" required></label>
+  <label class="f">Phone <span style="font-weight:400;opacity:.75">(optional)</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="20"></label>
   <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
   <label class="chk"><input type="checkbox" name="consent_delivery"><span id="c1"></span></label>
   <label class="chk"><input type="checkbox" name="consent_marketing"><span id="c2"></span></label>
@@ -204,7 +205,7 @@ var TRACKING = { onSubmit: function (e) { if (window.fbq) fbq('track', 'Lead', {
     e.preventDefault(); const f = e.target, m = $('msg');
     if (!O.released) return; if (f.company.value) return;
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value) || !f.consent_delivery.checked) { m.textContent = 'Please add your email and tick the first box.'; return; }
-    const d = { first_name: f.first_name.value.trim().slice(0, 60), email: f.email.value.trim(), consent_delivery: true, consent_marketing: !!f.consent_marketing.checked,
+    const d = { first_name: f.first_name.value.trim().slice(0, 60), email: f.email.value.trim(), phone: (f.phone ? f.phone.value : '').replace(/[^0-9+]/g, '').slice(0, 16), sms_consent: false, consent_delivery: true, consent_marketing: !!f.consent_marketing.checked,
       author: O.author, edition: O.edition, booklet: O.slug, kit_tag: O.kitTag, source_url: location.href.split('?')[0], utm: utm };
     btn.disabled = true; m.textContent = 'Sending...';
     fetch(O.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
