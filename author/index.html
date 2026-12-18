@@ -425,6 +425,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
      <button class="btn btn-glow" type="submit">Send my free preview</button>
      <label class="ck"><input type="checkbox" name="consent_delivery" required> Email me the free preview</label>
      <label class="ck"><input type="checkbox" name="consent_marketing"> Also send me occasional teaching from Apostle Angela Davis (optional)</label>
+     <label class="ck"><input type="checkbox" name="sms_consent"> Yes, text me about my book and new studies from Iron Pen Publishing. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Not required to get the book.</label>
     </form>
     <p class="sf-fine">Your answers stay in your copy of the PDF. We only use your email to send the preview, plus teaching if you opt in.</p>
    </div>
@@ -468,7 +469,7 @@ dialog::backdrop{background:rgba(42,10,30,.45)}
   f.addEventListener('submit',function(ev){
     ev.preventDefault();
     if(!f.checkValidity()){f.reportValidity();return;}
-    var ph=f.querySelector('[name=phone]');var body={email:f.querySelector('[name=email]').value.trim(),phone:ph?ph.value.replace(/[^0-9+]/g,'').slice(0,16):'',sms_consent:false,author:'angela',edition:'Angela Davis Edition',booklet:'dbd-teaser',
+    var ph=f.querySelector('[name=phone]');var body={email:f.querySelector('[name=email]').value.trim(),phone:ph?ph.value.replace(/[^0-9+]/g,'').slice(0,16):'',sms_consent:!!(f.querySelector('[name=sms_consent]')&&f.querySelector('[name=sms_consent]').checked&&ph&&ph.value.replace(/[^0-9]/g,'').length>=10),author:'angela',edition:'Angela Davis Edition',booklet:'dbd-teaser',
       consent_delivery:f.querySelector('[name=consent_delivery]').checked,consent_marketing:f.querySelector('[name=consent_marketing]').checked,
       website:f.querySelector('[name=website]').value};
     var btn=f.querySelector('[type=submit]'); btn.disabled=true; note('Sending your preview...');

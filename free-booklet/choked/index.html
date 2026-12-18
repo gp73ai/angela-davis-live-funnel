@@ -122,6 +122,7 @@ footer{padding:24px;text-align:center;font-size:13px;background:#08090b;color:#b
   <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
   <label class="chk"><input type="checkbox" name="consent_delivery"><span id="c1"></span></label>
   <label class="chk"><input type="checkbox" name="consent_marketing"><span id="c2"></span></label>
+  <label class="chk"><input type="checkbox" name="sms_consent"><span style="font-size:13px;line-height:1.45">Yes, text me about my book and new studies from Iron Pen Publishing. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Not required to get the book.</span></label>
   <button class="btn" id="btn" type="submit"></button>
   <p id="msg" role="status" style="min-height:1.4em;font-size:15px"></p>
   <p class="privacy" id="privacy"></p>
@@ -195,7 +196,7 @@ var TRACKING = { onSubmit: function (e) { if (window.fbq) fbq('track', 'Lead', {
     e.preventDefault(); const f = e.target, m = $('msg');
     if (!O.released) return; if (f.company.value) return;
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value) || !f.consent_delivery.checked) { m.textContent = 'Please add your email and tick the first box.'; return; }
-    const d = { first_name: f.first_name.value.trim().slice(0, 60), email: f.email.value.trim(), phone: (f.phone ? f.phone.value : '').replace(/[^0-9+]/g, '').slice(0, 16), sms_consent: false, consent_delivery: true, consent_marketing: !!f.consent_marketing.checked,
+    const d = { first_name: f.first_name.value.trim().slice(0, 60), email: f.email.value.trim(), phone: (f.phone ? f.phone.value : '').replace(/[^0-9+]/g, '').slice(0, 16), sms_consent: !!(f.sms_consent && f.sms_consent.checked && f.phone && f.phone.value.replace(/[^0-9]/g, '').length >= 10), consent_delivery: true, consent_marketing: !!f.consent_marketing.checked,
       author: O.author, edition: O.edition, booklet: O.slug, kit_tag: O.kitTag, source_url: location.href.split('?')[0], utm: utm };
     btn.disabled = true; m.textContent = 'Sending...';
     fetch(O.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
