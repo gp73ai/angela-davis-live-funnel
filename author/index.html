@@ -862,16 +862,17 @@ const BOOKS=[
  {t:'No Fake Christians, Vol. 1',s:'Not Everyone That Says, Lord, Lord',series:'No Fake Christians · Vol. 1',img:'no-fake-christians-vol1.jpg',pb:'no-fake-christians-vol-1-paperback',amz:'nfc-1',price:'12.99',by:'Sedrick &amp; Angela Davis'},
  {t:'No Fake Christians, Vol. 2',s:'Progressive Confrontation',series:'No Fake Christians · Vol. 2',img:'no-fake-christians-vol2.jpg',pb:'no-fake-christians-vol-2-paperback',amz:'nfc-2',price:'12.99',by:'Sedrick &amp; Angela Davis'},
  {t:'No Fake Christians, Vol. 3',s:'Rising from the Rubble',series:'No Fake Christians · Vol. 3',img:'no-fake-christians-vol3.jpg',pb:'no-fake-christians-vol-3-paperback',amz:'nfc-3',price:'12.99',by:'Sedrick &amp; Angela Davis'},
- {t:'Smarter Than God',s:"When Man's Logic Replaces God's Law",series:'',img:'smarter-than-god.jpg',pb:'smarter-than-god-paperback',wl:'smarter-than-god',price:'12.99',by:'Sedrick &amp; Angela Davis'},
+ {t:'Smarter Than GOD',s:"When Man's Logic Replaces God's Law (Edition 2)",series:'',img:'smarter-than-god.jpg',amz:'stg',amzOnly:true,price:'13.99',by:'Sedrick &amp; Angela Davis'},
  {t:'50 Shades of Christianity',s:"Identifying the Real from the Religious in Today's Church",series:'',img:'50-shades-of-christianity.jpg',pb:'50-shades-of-christianity-paperback',amz:'fifty-shades',price:'14.99',by:'Sedrick &amp; Angela Davis'},
- {t:'The Greatest Show on Earth',s:"God's Calling His Church Out of Performance and Back into Power",series:'',img:'the-greatest-show-on-earth.jpg',pb:'the-greatest-show-on-earth-paperback',wl:'greatest-show-on-earth',price:'14.99',by:'Sedrick &amp; Angela Davis'}
+ {t:'The Greatest Show on Earth',s:"When the Church Becomes a Circus",series:'',img:'the-greatest-show-on-earth.jpg',amz:'gsoe',amzOnly:true,price:'12.99',by:'Sedrick &amp; Angela Davis'}
 ];
 (function(){var a=document.getElementById('dbdAmazon');if(a&&window.IronPenHybrid)a.innerHTML=IronPenHybrid.amazonButton('dbd','btn btn-plum ip-amz');})();
 (function(){var a=document.getElementById('dbdAmazonFeature');if(a&&window.IronPenHybrid)a.innerHTML=IronPenHybrid.amazonButton('dbd','wl');})();
 const grid=document.getElementById('bookGrid');
 grid.innerHTML=BOOKS.map((b,i)=>{
  const isGreatestShowHold = !!b.wl; // HOLD books: waiting list only (Greatest Show; Smarter Than God per Chief 2026-12-08). Shopify products preserved.
- const buy=isGreatestShowHold
+ const buy=b.amzOnly ? '' /* Amazon only until the Iron Pen direct editions open (Chief 2026-12-20) */
+  : isGreatestShowHold
   ? `<span class="status" style="display:inline-flex">COMING SOON</span><button type="button" class="btn btn-glow btn-sm" data-waitlist-book="${b.wl}" data-waitlist-author="angela" data-waitlist-title="${b.t}">JOIN THE WAITING LIST</button>`
   : STORE_LIVE
   ? `<a class="btn btn-glow btn-sm" href="${STORE}/products/${b.pb}${REF}">Buy Paperback</a>`
@@ -881,7 +882,7 @@ grid.innerHTML=BOOKS.map((b,i)=>{
   <div class="series">${b.series}</div>
   <h3>${b.t}</h3><div class="sub">${b.s}</div><div class="by">By ${b.by}</div>
   <div class="row">${buy}${(window.IronPenHybrid&&b.amz&&!isGreatestShowHold)?IronPenHybrid.amazonButton(b.amz,'btn btn-plum btn-sm ip-amz'):''}</div>
-  <div class="formats" style="margin-top:10px">${isGreatestShowHold?'Paperback: coming soon':`Paperback${b.price?` $${b.price}`:''}`}</div>
+  <div class="formats" style="margin-top:10px">${isGreatestShowHold?'Paperback: coming soon':`Paperback${b.price?` $${b.price}`:''}${b.amzOnly?' on Amazon':''}`}</div>
  </article>`;}).join('');
 document.getElementById('storeNote').textContent = STORE_LIVE
  ? 'Checkout is handled securely by the Iron Pen Publishing bookstore. You can return here anytime from the store menu.' + (window.IronPenHybrid && BOOKS.some(b=>b.amz&&IronPenHybrid.amazonUrl(b.amz)) ? ' ' + IronPenHybrid.NOTE : '')

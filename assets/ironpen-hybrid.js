@@ -13,7 +13,9 @@
   var BOOKS = {
     'nfc-1': { asin: 'B0HF1Q4KLG', live: true },
     'nfc-2': { asin: 'B0HSFDSD9J', live: true },
-    'dbd': { asin: 'B0HVD3NHSM', live: true }  /* Destiny Before Diamonds paperback (Angela only). Chief relayed the live link 2026-12-09. */
+    'dbd': { asin: 'B0HVD3NHSM', live: true },  /* Destiny Before Diamonds paperback (Angela only). Chief relayed the live link 2026-12-09. */
+    'gsoe': { asin: 'B0HWZFXB1K', live: true },  /* The Greatest Show on Earth, live on Amazon (Chief 2026-12-20) */
+    'stg': { asin: 'B0HWZ4XYG6', live: true }    /* Smarter Than GOD, Edition 2, live on Amazon (Chief 2026-12-20) */
     /* 'nfc-3': { asin: '...', live: true }  HOLD: add only after Muse confirms Vol. 3 is LIVE */
     /* 'fifty-shades': { asin: '...', live: true }  50 Shades of Christianity: add only after Muse confirms the KDP listing is LIVE */
   };
