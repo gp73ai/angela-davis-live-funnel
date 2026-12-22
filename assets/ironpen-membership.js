@@ -127,7 +127,7 @@
         : '<span class="ipm-btn" aria-disabled="true">Enrollment opens soon</span>') + '</div>';
     });
     h += '</div><p class="ipm-note">One membership across Apostle Sedrick Davis and Apostle Angela Davis. Studies you redeem are yours to keep. Billed monthly through secure checkout.</p>' +
-      (/angeladavislive\.com$/.test(location.hostname) ? '' : '<p class="ipm-note">Renews monthly; cancel any time. 7-day refund on your first payment, minus the days or membership benefits used (whichever is greater). Renewals are not refunded. <a href="https://godsprisoner.com/terms/#refunds" style="color:inherit;text-decoration:underline">Refund policy</a></p>') +
+      '<p class="ipm-note">Renews monthly; cancel any time. 7-day refund on your first payment, minus the days or membership benefits used (whichever is greater). Renewals are not refunded. <a href="https://godsprisoner.com/terms/#refunds" style="color:inherit;text-decoration:underline">Refund policy</a></p>' +
       '<p class="ipm-login">Already a member? <a href="' + m.loginUrl() + '">Member Login</a> to open your Study Vault.</p></div>';
     mount.innerHTML = h;
   }
