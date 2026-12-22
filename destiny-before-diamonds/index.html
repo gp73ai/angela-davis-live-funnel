@@ -41,6 +41,12 @@ em.w{font-style:italic;color:var(--wine)}
 .btn-line{border:1.5px solid var(--wine);color:var(--wine)}
 .btn-line:hover{background:var(--wine);color:#fff}
 .btn-wine{background:var(--wine);color:#fff}
+.btn-amazon{background:#ffd814;color:#0f1111;font-weight:600;flex-direction:column;gap:2px;line-height:1.1;box-shadow:0 16px 34px -16px rgba(120,90,0,.6)}
+.btn-amazon .prime{font-size:10px;letter-spacing:.12em;opacity:.8}
+.btn-amazon:hover{background:#f7ca00;transform:translateY(-2px)}
+.amz-top{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;max-width:760px;margin:30px auto 0;padding:20px 24px;border:1px solid rgba(156,122,48,.45);border-radius:18px;background:#fff}
+.amz-top .tag{margin:0}.amz-top .t{margin:4px 0 0;font-size:18px}
+@media (max-width:560px){.amz-top .btn{width:100%}}
 .btn[aria-disabled=true]{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
 .dia{display:inline-block;width:12px;height:12px;transform:rotate(45deg);background:linear-gradient(135deg,#fff,#e3e9f0 45%,#b9c3cf 60%,#fff);box-shadow:0 0 12px rgba(196,160,82,.55)}
 .rule{display:flex;align-items:center;justify-content:center;gap:16px;margin:24px auto}
@@ -304,7 +310,7 @@ footer a{color:var(--gold-l);text-decoration:none}
       <h1>You are somebody <em class="w">before</em> you become somebody's wife.</h1>
       <p class="say">Before you say “I do,” make sure you understand what you're agreeing to.</p>
       <p class="lead"><i>Destiny Before Diamonds</i> is Apostle <span class="nw">Angela Davis</span>'s bold, honest conversation with women about love, loneliness, relationships, discernment and protecting their God-given purpose.</p>
-      <div class="ctas"><a class="btn btn-gold" href="#choose">Get your copy</a><a class="btn btn-line" href="#inside">Explore what's inside</a></div>
+      <div class="ctas"><a class="btn btn-amazon" href="https://www.amazon.com/dp/B0HVD3NHSM" target="_blank" rel="noopener noreferrer" data-buy="amazon">Buy on Amazon<span class="prime">Fast Prime shipping</span></a><a class="btn btn-gold" href="#choose">Get your copy</a><a class="btn btn-line" href="#inside">Explore what's inside</a></div>
       <div class="formats"><span><i class="dia"></i>Premium paperback</span><span><i class="dia"></i>Interactive digital edition</span></div>
       <div class="byline"><b>APOSTLE <span class="nw">ANGELA DAVIS</span></b><span>Author · Speaker · Founder of InfluencHer Women's Conference</span></div>
     </div>
@@ -509,6 +515,7 @@ footer a{color:var(--gold-l);text-decoration:none}
       <h2>Choose your edition</h2>
       <p class="lede">The same message and the same twelve chapters. Choose the format that fits the way you read.</p>
     </div>
+    <div class="amz-top"><div><p class="tag">PAPERBACK ON AMAZON</p><p class="t">Ships fast with Amazon Prime</p></div><a class="btn btn-amazon" href="https://www.amazon.com/dp/B0HVD3NHSM" target="_blank" rel="noopener noreferrer" data-buy="amazon">Buy on Amazon</a></div>
     <div class="cards">
       <article class="card">
         <p class="tag">PHYSICAL PAPERBACK</p>

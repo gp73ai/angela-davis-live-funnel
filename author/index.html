@@ -881,7 +881,7 @@ grid.innerHTML=BOOKS.map((b,i)=>{
   <div class="cover"><img src="/author/assets/${b.img}" alt="${b.t} cover" loading="lazy"></div>
   <div class="series">${b.series}</div>
   <h3>${b.t}</h3><div class="sub">${b.s}</div><div class="by">By ${b.by}</div>
-  <div class="row">${buy}${(window.IronPenHybrid&&b.amz&&!isGreatestShowHold)?IronPenHybrid.amazonButton(b.amz,'btn btn-plum btn-sm ip-amz'):''}</div>
+  <div class="row">${(window.IronPenHybrid&&b.amz&&!isGreatestShowHold)?IronPenHybrid.amazonButton(b.amz,'btn btn-plum btn-sm ip-amz'):''}${buy}</div>
   <div class="formats" style="margin-top:10px">${isGreatestShowHold?'Paperback: coming soon':`Paperback${b.price?` $${b.price}`:''}${b.amzOnly?' on Amazon':''}`}</div>
  </article>`;}).join('');
 document.getElementById('storeNote').textContent = STORE_LIVE
