@@ -86,9 +86,7 @@
           "Separate academic records and learning progress for each member",
           "Individual Writing Room access for each member"
         ],
-        "soon": [
-          "Foundations 110 for both members when the classroom opens"
-        ]
+        "soon": []
       }
     ]
   };
