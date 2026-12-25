@@ -86,7 +86,6 @@
           "Separate academic records and learning progress for each member",
           "Individual Writing Room access for each member"
         ],
-        "enrollmentPaused": true,
         "soon": []
       }
     ]
@@ -121,7 +120,7 @@
       t.benefits.forEach(function (b) { h += '<li>' + b + '</li>'; });
       h += '</ul>';
       if (t.soon && t.soon.length) { h += '<p class="ipm-soon-h">Coming soon</p><ul class="ipm-soon">'; t.soon.forEach(function (b) { h += '<li>' + b + '</li>'; }); h += '</ul>'; }
-      h += '</div>' + (t.enrollmentPaused ? '<span class="ipm-btn" aria-disabled="true" style="opacity:.55;cursor:default">Enrollment temporarily unavailable</span>' : m.enrollmentOpen
+      h += '</div>' + (m.enrollmentOpen
         ? '<a class="ipm-btn" href="' + m.joinUrl(t.code) + '" data-tier="' + t.code + '">Become a ' + t.name + '</a>'
         : '<span class="ipm-btn" aria-disabled="true">Enrollment opens soon</span>') + '</div>';
     });
